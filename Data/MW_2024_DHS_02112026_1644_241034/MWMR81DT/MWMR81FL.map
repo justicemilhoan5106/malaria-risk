@@ -1,0 +1,2797 @@
+                                                   MWMR81FL                                                   
+                                                MWMR81FL_DICT                                                 
+
+                                             MWMR81FL.DCF                                                     
+                                    Last Modified:  1/13/2026  12:44:01 PM                                    
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+HOUSEHOLD                     HOUSEHOLD                                                                       
+  RECORD1                       RECORD1                                                          Yes    1  851
+Level: HOUSEHOLD                                       Record: RECORD1
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+MCASEID           (id) Case Identification                                1   15   AN    I    1    0   No   No
+                         (record type)                                    0    0   AN    I    1    0   No   No
+MV000                  Country code and phase                            16    3   AN    I    1    0   No   No
+MV001                  Cluster number                                    19    6    N    I    1    0   No   No
+MV002                  Household number                                  25    6    N    I    1    0   No   No
+MV003                  Respondent's line number                          31    3    N    I    1    0   No   No
+MV004                  Ultimate area unit                                34    4    N    I    1    0   No   No
+MV005                  Men's sample weight (6 decimals)                  38    8    N    I    1    0   No   No
+MV006                  Month of interview                                46    2    N    I    1    0   No   No
+                               1:12  
+MV007                  Year of interview                                 48    4    N    I    1    0   No   No
+                               2024  
+MV008                  Date of interview (CMC)                           52    4    N    I    1    0   No   No
+                               1320:1540  
+MV008A                 Date of interview Century Day Code (CDC)          56    5    N    I    1    0   No   No
+MV009                  Month of birth                                    61    2    N    I    1    0   No   No
+                               1:12  
+MV010                  Year of birth                                     63    4    N    I    1    0   No   No
+                               1969:2009  
+MV011                  Date of birth (CMC)                               67    4    N    I    1    0   No   No
+                               740:1500  
+MV012                  Current age                                       71    2    N    I    1    0   No   No
+                               15:54  
+MV013                  Age in 5-year groups                              73    2    N    I    1    0   No   No
+                               1  15-19
+                               2  20-24
+                               3  25-29
+                               4  30-34
+                               5  35-39
+                               6  40-44
+                               7  45-49
+                               8  50-54
+MV014                  Completeness of age information                   75    1    N    I    1    0   No   No
+                               1  Month and year - information complete
+                               2  Month and age - year imputed
+                               3  Year and age - month imputed
+                               4  Year and age - year ignored
+                               5  Year - age/month imputed
+                               6  Age - year/month imputed
+                               7  Month - age/year imputed
+                               8  None - all imputed
+MV015                  Result of interview                               76    1    N    I    1    0   No   No
+                               1  Completed
+                               2  Not at home
+                               3  Postponed
+                               4  Refused
+                               5  Partly completed
+                               6  Incapacitated
+                               7  Other
+                           (m) 9  Missing
+MV016                  Day of interview                                  77    2    N    I    1    0   No   No
+                               1:31  
+MV021                  Primary sampling unit                             79    4    N    I    1    0   No   No
+MV022                  Sample stratum number                             83    4    N    I    1    0   No   No
+MV023                  Sample domain                                     87    4    N    I    1    0   No   No
+MV024                  Region                                            91    2    N    I    1    0   No   No
+                               1  Northern
+                               2  Central
+                               3  Southern
+MV025                  Type of place of residence                        93    1    N    I    1    0   No   No
+                               1  Urban
+                               2  Rural
+MV026                  NA - De facto place of residence                  94    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  Small city
+                               2  Town
+                               3  Countryside
+                           (m) 9  Missing
+MV027                  Number of visits                                  95    1    N    I    1    0   No   No
+                               1:8  
+                           (m) 9    Missing
+MV028                  Interviewer identification                        96    5    N    I    1    0   No   No
+MV029                  NA - Keyer identification                        101    3    N    I    1    0   No   No
+                               1:50  
+                           (m) 999   Missing
+MV030                  Field supervisor                                 104    5    N    I    1    0   No   No
+MV031                  NA - Field editor                                109    5    N    I    1    0   No   No
+MV032                  NA - Office editor                               114    3    N    I    1    0   No   No
+MV034                  Line number of wife/partner                      117    2    N    I    8    0   No   No
+                               0     Wife not in household
+                               1:90  
+                           (m) 99    Missing
+MV034A                 NA - Wife or partner                             133    1    N    I    8    0   No   No
+                               1  Wife
+                               2  Partner
+                           (m) 9  Missing
+MV034B                 Age of wife/partner                              141    2    N    I    8    0   No   No
+                               5:90  
+                               98    Don't know
+                           (m) 99    Missing
+MV035                  Number of wives/partners                         157    1    N    I    1    0   No   No
+                               0    No wives/partners
+                               1:8  
+                           (m) 9    Missing
+MV045A                 Language of questionnaire                        158    3    N    I    1    0   No   No
+                               1  English
+                               2  Chichewa
+                               3  Tumbuka
+                               4  Swahili
+MV045B                 Language of interview                            161    3    N    I    1    0   No   No
+                               1  English
+                               2  Chichewa
+                               3  Tumbuka
+                               4  Swahili
+MV045C                 Native language of respondent                    164    3    N    I    1    0   No   No
+                               1  English
+                               2  Chichewa
+                               3  Tumbuka
+                               4  Swahili
+MV046                  Translator used                                  167    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+MV047                  Team number                                      168    5    N    I    1    0   No   No
+MV048                  Team supervisor                                  173    5    N    I    1    0   No   No
+MV801                  Time interview started (hhmm - 24 hour clock)    178    4    N    I    1    0   No   No
+                               500:2330  
+                           (m) 9999      Missing
+MV802                  Time interview ended (hhmm - 24 hour clock)      182    4    N    I    1    0   No   No
+                               500:2330  
+                           (m) 9999      Missing
+MV803                  Length of interview in minutes                   186    2    N    I    1    0   No   No
+                               0:94  
+                               95    95+
+                               96    2+ visits
+                               97    Inconsistent
+                           (m) 99    Missing
+MV101                  Region                                           188    2    N    I    1    0   No   No
+                               1  Northern
+                               2  Central
+                               3  Southern
+MV102                  Type of place of residence                       190    1    N    I    1    0   No   No
+                               1  Urban
+                               2  Rural
+MV103                  NA - Childhood place of residence                191    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  City
+                               2  Town
+                               3  Countryside
+                               4  Abroad
+                           (m) 9  Missing
+MV104                  Years lived in place of residence                192    2    N    I    1    0   No   No
+                               0:90  
+                               95    Always
+                               96    Visitor
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+MV105                  Type of place of previous residence              194    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  City
+                               2  Town
+                               3  Countryside
+                               4  Abroad
+                           (m) 9  Missing
+MV105A                 Region of previous residence                     195    2    N    I    1    0   No   No
+                               1   Northern
+                               2   Central
+                               3   Southern
+                               96  Abroad
+                           (m) 99  Missing
+MV106                  Educational level                                197    1    N    I    1    0   No   No
+                               0  No education
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+                           (m) 9  Missing
+MV107                  Highest year of education (at level in MV106)    198    2    N    I    1    0   No   No
+                               0     No years completed at level MV106
+                               1:15  
+                           (m) 99    Missing
+MV130                  Religion                                         200    2    N    I    1    0   No   No
+                               1   Catholic
+                               2   CCAP
+                               3   Anglican
+                               4   Seven days/Baptist
+                               5   Pentecostal
+                               6   Other Christian
+                               7   Muslim
+                               8   No religion
+                               96  Other
+                           (m) 99  Missing
+MV131                  Ethnicity                                        202    3    N    I    1    0   No   No
+                               1    Chewa
+                               2    Tumbuka
+                               3    Lomwe
+                               4    Tonga
+                               5    Yao
+                               6    Sena
+                               7    Nkhonde
+                               8    Ngoni
+                               9    Mang'anja
+                               10   Lambia
+                               11   Ndali
+                               94   Other Malawian
+                               95   Other countries ethnicity
+                               96   Other
+                               98   Don't know
+                           (m) 999  Missing
+MV133                  Total number of years of education               205    2    N    I    1    0   No   No
+                               0:25  
+                               97    Inconsistent
+                           (m) 99    Missing
+MV134                  NA - De facto place of residence                 207    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  Small city
+                               2  Town
+                               3  Countryside
+                           (m) 9  Missing
+MV135                  Usual resident or visitor                        208    1    N    I    1    0   No   No
+                               1  Usual resident
+                               2  Visitor
+                           (m) 9  Missing
+MV136                  Number of household members (total listed)       209    2    N    I    1    0   No   No
+                               1:90  
+MV138                  Number of eligible men in household (de facto)   211    2    N    I    1    0   No   No
+MV149                  Educational attainment                           213    1    N    I    1    0   No   No
+                               0  No education
+                               1  Incomplete primary
+                               2  Complete primary
+                               3  Incomplete secondary
+                               4  Complete secondary
+                               5  Higher
+                           (m) 9  Missing
+MV150                  Relationship to household head                   214    2    N    I    1    0   No   No
+                               1   Head
+                               2   Husband
+                               3   Son
+                               4   Son-in-law
+                               5   Grandson
+                               6   Father
+                               7   Father-in-law
+                               8   Brother
+                               10  Other relative
+                               11  Adopted/foster child
+                               12  Not related
+                               98  Don't know
+                           (m) 99  Missing
+MV151                  Sex of household head                            216    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+MV152                  Age of household head                            217    2    N    I    1    0   No   No
+                               0:96  
+                               97    97+
+                               98    Don't know
+                           (m) 99    Missing
+MV155                  Literacy                                         219    1    N    I    1    0   No   No
+                               0  Cannot read at all
+                               1  Able to read only parts of sentence
+                               2  Able to read whole sentence
+                               3  No card with required language
+                               4  Blind/visually impaired
+                           (m) 9  Missing
+MV156                  NA - Ever participated in a literacy program (e  220    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV157                  Frequency of reading newspaper or magazine       221    1    N    I    1    0   No   No
+                               0  Not at all
+                               1  Less than once a week
+                               2  At least once a week
+                               3  Almost every day
+                           (m) 9  Missing
+MV158                  Frequency of listening to radio                  222    1    N    I    1    0   No   No
+                               0  Not at all
+                               1  Less than once a week
+                               2  At least once a week
+                               3  Almost every day
+                           (m) 9  Missing
+MV159                  Frequency of watching television                 223    1    N    I    1    0   No   No
+                               0  Not at all
+                               1  Less than once a week
+                               2  At least once a week
+                               3  Almost every day
+                           (m) 9  Missing
+MV167                  NA - Times away from home in last 12 months      224    2    N    I    1    0   No   No
+                               0     None
+                               1:89  
+                               90    90+
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+MV168                  NA - Away for more than one month in last 12 mo  226    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV169A                 Owns a mobile telephone                          227    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV169B                 Last 12 months use mobile telephone for financi  228    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV169C                 Is respondent's mobile phone a smart phone       229    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV170                  Has an account in a bank or other financial ins  230    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV171A                 Use of internet                                  231    1    N    I    1    0   No   No
+                               0  Never
+                               1  Yes, last 12 months
+                               2  Yes, before last 12 months
+                               3  Yes, can't establish when
+                           (m) 9  Missing
+MV171B                 Frequency of using internet last month           232    1    N    I    1    0   No   No
+                               0  Not at all
+                               1  Less than once a week
+                               2  At least once a week
+                               3  Almost every day
+                           (m) 9  Missing
+MV172                  Respondent district of birth                     233    2    N    I    1    0   No   No
+                               1   Chitipa
+                               2   Karonga
+                               3   Nkhatabay
+                               4   Rumphi
+                               5   Mzimba
+                               6   Likoma
+                               7   Mzuzu City
+                               8   Kasungu
+                               9   Nkhotakota
+                               10  Ntchisi
+                               11  Dowa
+                               12  Salima
+                               13  Lilongwe
+                               14  Mchinji
+                               15  Dedza
+                               16  Ntcheu
+                               17  Lilongwe City
+                               18  Mangochi
+                               19  Machinga
+                               20  Zomba
+                               21  Chiradzulu
+                               22  Blantyre
+                               23  Mwanza
+                               24  Thyolo
+                               25  Mulanje
+                               26  Phalombe
+                               27  Chikwawa
+                               28  Nsanje
+                               29  Balaka
+                               30  Neno
+                               31  Zomba City
+                               32  Blantyre City
+                               96  Outside of Malawi
+MV173                  Respondent country of birth                      235    2    N    I    1    0   No   No
+                               1   Botswana
+                               2   Mozambique
+                               3   Namibia
+                               4   South Africa
+                               5   Tanzania
+                               6   Zambia
+                               7   Zimbabwe
+                               8   Canada
+                               9   China
+                               10  Australia
+                               11  United Kingdom
+                               12  United States of America
+                               13  Asian Countries
+                               14  Other American Countries
+                               15  Other European Countries
+                               96  Other Countries
+MV174M                 Month move to current place of residence         237    2    N    I    1    0   No   No
+                               1:12  
+                               98    Don't know month
+MV174Y                 Year move to current place of residence          239    4    N    I    1    0   No   No
+                               2019:2024  
+                               9998       Don't know year
+MV175                  Reason for moving to current place of residence  243    2    N    I    1    0   No   No
+                               1   Employment
+                               2   Education/training
+                               3   Marriage formation
+                               4   Family reunification/other family-related reason
+                               5   Forced displacement
+                               6   Business
+                               7   Resettlement
+                               96  Other
+MV176                  Self reported health status                      245    1    N    I    1    0   No   No
+                               1  Very good
+                               2  Good
+                               3  Moderate
+                               4  Bad
+                               5  Very bad
+MV177                  Money put/taken from bank account last 12 month  246    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+MV190                  Wealth index combined                            247    1    N    I    1    0   No   No
+                               1  Poorest
+                               2  Poorer
+                               3  Middle
+                               4  Richer
+                               5  Richest
+MV191                  Wealth index factor score combined (5 decimals)  248    8    N    I    1    0   No   No
+MV190A                 Wealth index for urban/rural                     256    1    N    I    1    0   No   No
+                               1  Poorest
+                               2  Poorer
+                               3  Middle
+                               4  Richer
+                               5  Richest
+MV191A                 Wealth index factor score for urban/rural (5 de  257    8    N    I    1    0   No   No
+MV201                  Total children ever born                         265    2    N    I    1    0   No   No
+                               0:50  
+MV202                  Sons at home                                     267    2    N    I    1    0   No   No
+                               0:40  
+MV203                  Daughters at home                                269    2    N    I    1    0   No   No
+                               0:40  
+MV204                  Sons elsewhere                                   271    2    N    I    1    0   No   No
+                               0:40  
+MV205                  Daughters elsewhere                              273    2    N    I    1    0   No   No
+                               0:40  
+MV206                  Sons who have died                               275    2    N    I    1    0   No   No
+                               0:20  
+MV207                  Daughters who have died                          277    2    N    I    1    0   No   No
+                               0:20  
+MV212                  Age of respondent at 1st birth                   279    2    N    I    1    0   No   No
+                               10:54  
+                           (m) 99     Missing
+MV213                  Partner currently pregnant                       281    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Unsure
+                           (m) 9  Missing
+MV217                  Knowledge of ovulatory cycle                     282    1    N    I    1    0   No   No
+                               1  During her period
+                               2  After period ended
+                               3  Middle of the cycle
+                               4  Before period begins
+                               5  At any time
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+MV218                  Number of living children                        283    2    N    I    1    0   No   No
+                               0:40  
+MV225                  NA - Most recent pregnancy wanted                285    1    N    I    1    0   No   No
+                               1  Then
+                               2  Later
+                               3  Not at all
+                           (m) 9  Missing
+MV245                  Number of women fathered children with           286    2    N    I    1    0   No   No
+                               0:20  
+                               95    More than one woman, but unknown number
+                           (m) 99    Missing
+MV246                  NA - Married to mother when first child was bor  288    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV247                  Age of most recent child                         289    2    N    I    1    0   No   No
+                               0:41  
+                           (m) 99    Missing
+MV248                  Antenatal check-ups for the mother of most rece  291    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV249                  Respondent present during check-ups for most re  292    1    N    I    1    0   No   No
+                               0  Not present
+                               1  Present
+                           (m) 9  Missing
+MV250                  Place of birth of most recent child              293    1    N    I    1    0   No   No
+                               1  Hospital, health facility
+                               2  Other
+                           (m) 9  Missing
+MV251                  NA - Reason for not delivering most recent chil  294    2    N    I    1    0   No   No
+                               1   Cost too much
+                               2   Facility closed
+                               3   Too far/no transportation
+                               4   Don't trust facility/poor quality service
+                               5   No female provider
+                               6   Not the first child
+                               7   Mother did not think it necessary
+                               8   Respondent did not think it necessary
+                               9   Family did not think it necessary
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+MV252                  NA - Amount a child should drink, when that chi  296    1    N    I    1    0   No   No
+                               0  Nothing to drink
+                               2  Less than usual/much less
+                               3  Somewhat less
+                               4  About the same
+                               5  More
+                               8  Don't know
+                           (m) 9  Missing
+MV253                  Did go with child's mother to health facility f  297    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV301                  Knowledge of any contraceptive method            298    1    N    I    1    0   No   No
+                               0  Knows no method
+                               1  Knows only folkloric method
+                               2  Knows only traditional method
+                               3  Knows modern method
+MV302                  NA - Ever use of any contraceptive method        299    1    N    I    1    0   No   No
+                               0  Never used
+                               1  Used only folkloric method
+                               2  Used only traditional method
+                               3  Used modern method
+M304A                  Type of contraceptive method                     300    1    N    I   20    0   No   No
+                               1  Modern method
+                               2  Traditional method
+                               3  Folkloric method
+MV304                  Knows contraceptive method                       320    1    N    I   20    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not in contraception table, but as a current method
+                               8  Not asked
+                           (m) 9  Missing
+MV305                  NA - Ever used contraceptive method              340    1    N    I   20    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV307                  Contraceptive method currently used              360    1    N    I   20    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV312                  Current contraceptive method                     380    2    N    I    1    0   No   No
+                               0   Not using
+                               1   Pill
+                               2   IUD
+                               3   Injections
+                               4   Diaphragm
+                               5   Male condom
+                               6   Female sterilization
+                               7   Male sterilization
+                               8   Periodic abstinence
+                               9   Withdrawal
+                               10  Other traditional
+                               11  Implants/Norplant
+                               12  Prolonged abstinence
+                               13  Lactational amenorrhea (LAM)
+                               14  Female condom
+                               15  Foam or jelly
+                               16  Emergency contraception
+                               17  Other modern method
+                               18  Standard days method (SDM)
+                           (m) 99  Missing
+MV312A                 You/your partner used any method to avoid pregn  382    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+MV313                  Current contraceptive by method type             383    1    N    I    1    0   No   No
+                               0  No method
+                               1  Folkloric method
+                               2  Traditional method
+                               3  Modern method
+                               8  Don't know
+                           (m) 9  Missing
+MV323A                 NA - Brand of condom used                        384    2    N    I    1    0   No   No
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+MV325B                 NA - Cost of condoms (in CURRENCY) last time ob  386    7    N    I    1    0   No   No
+                               1:2000   
+                               9999995  Free
+                               9999998  Don't know
+                           (m) 9999999  Missing
+MV372A                 NA - Interviewer shown condom package            393    1    N    I    1    0   No   No
+                               0  Package not seen
+                               1  Package seen
+                           (m) 9  Missing
+MV384A                 On radio heard about Family Planning in the las  394    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384B                 On TV saw about Family Planning in the last few  395    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384C                 In newspaper read about Family Planning in the   396    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384D                 Heard family planning by text messages on mobil  397    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384E                 Seen about family planning on facebook, twitter  398    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384F                 Seen about family planning on poster, brochure   399    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384G                 Seen about family planning on outdoor sign, bil  400    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384H                 Heard family planning at community meetings eve  401    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384I                 NA - Heard/seen family planning CS               402    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384J                 NA - Heard/seen family planning CS               403    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV384K                 NA - Heard/seen family planning CS               404    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV395                  Discussed Family Planning with health worker in  405    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               2  Depends
+                               8  Don't know
+                           (m) 9  Missing
+MV396                  NA - Possible for a breastfeeding woman to get   406    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               2  Depends
+                               8  Don't know
+                           (m) 9  Missing
+MV396A                 Can women get pregnant after birth of a child b  407    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV3A00Y                Source of family planning for non-users: no sou  408    1    N    I    1    0   No   No
+                               0  No: knows a source
+                               1  Yes: knows no source
+                           (m) 9  Missing
+MV3A00Z                Source of family planning for non-users: any so  409    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV3A09B                NA - Number of condoms did get last time         410    3    N    I    1    0   No   No
+                               1:300  
+                               998    Don't know
+                           (m) 999    Missing
+MV3B17                 NA - Source of condoms                           413    2    N    I    1    0   No   No
+                               10     PUBLIC SECTOR
+                               11     Government hospital
+                               12:19  Government sector
+                               20     PRIVATE SECTOR
+                               21     Private hospital
+                               22:29  Private sector
+                               30     NGO
+                               31     NGO hospital
+                               32:39  NGO sector
+                               40     OTHER SOURCE
+                               41:46  
+                               96     Other
+                               98     Don't know
+                           (m) 99     Missing
+MV3B25A                Contraception is woman's business, man should n  415    1    N    I    1    0   No   No
+                               0  Disagree
+                               1  Agree
+                               8  Don't know
+                           (m) 9  Missing
+MV3B25B                Women who use contraception become promiscuous   416    1    N    I    1    0   No   No
+                               0  Disagree
+                               1  Agree
+                               8  Don't know
+                           (m) 9  Missing
+MV463A                 NA - Smokes cigarettes                           417    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463B                 NA - Smokes pipe                                 418    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463C                 NA - Uses chewing tobacco                        419    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463D                 NA - Uses snuff                                  420    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463E                 NA - Smokes/uses CS                              421    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463F                 NA - Smokes/uses CS                              422    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463G                 NA - Smokes/uses CS                              423    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463X                 NA - Smokes/uses other                           424    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463Z                 NA - Smokes nothing                              425    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, smokes nothing
+                           (m) 9  Missing
+MV463AA                Frequency currently smokes tobacco               426    1    N    I    1    0   No   No
+                               0  Does not smoke
+                               1  Every day
+                               2  Some days
+                           (m) 9  Missing
+MV463AB                Frequency currently uses smokeless tobacco       427    1    N    I    1    0   No   No
+                               0  Does not smoke
+                               1  Every day
+                               2  Some days
+                           (m) 9  Missing
+MV463AC                In the past smoked tobacco every day             428    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV463AD                Frequency in the past smoked tobacco             429    1    N    I    1    0   No   No
+                               0  Does not smoke
+                               1  Every day
+                               2  Some days
+                           (m) 9  Missing
+MV464                  NA - Number of cigarettes in last 24 hours       430    2    N    I    1    0   No   No
+                               0:95  
+                               98    Don't know
+                           (m) 99    Missing
+MV464A                 On average respondent smokes daily: manufacture  432    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464B                 On average respondent smokes daily: hand roll c  435    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464C                 On average respondent smokes daily: kreteks      438    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464D                 On average respondent smokes daily: pipes full   441    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464E                 On average respondent smokes daily: cigars, che  444    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464F                 On average respondent smokes daily: water pipe   447    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464G                 On average respondent smokes daily: others       450    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464H                 On average respondent uses daily: snuff by mout  453    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464I                 On average respondent uses daily: snuff by nose  456    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464J                 On average respondent uses daily: chewing tobac  459    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464K                 On average respondent uses daily: betel quid wi  462    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV464L                 On average respondent uses daily: any others     465    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every day
+                           (m) 999    Missing
+MV477                  NA - Number of injections in last 12 months      468    2    N    I    1    0   No   No
+                               0     None
+                               1:89  
+                               90    90+
+                               98    Don't know
+                           (m) 99    Missing
+MV478                  NA - Number of injections administered by a hea  470    2    N    I    1    0   No   No
+                               0     None
+                               1:89  
+                               90    90+
+                               98    Don't know
+                           (m) 99    Missing
+MV479                  NA - Place where given injection by health work  472    2    N    I    1    0   No   No
+                               10     PUBLIC SECTOR
+                               11:19  [ list public sector locations here ]
+                               20     PRIVATE SECTOR
+                               21:29  [ list private sector locations here ]
+                               30     OTHER
+                               31:35  [ list other locations here ]
+                               96     Other
+                           (m) 99     Missing
+MV480                  NA - Syringe and needle from new, unopened pack  474    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV481                  Covered by health insurance                      475    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481A                 Health insurance type: mutual/community organiz  476    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481B                 Health insurance type: provided by employer      477    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481C                 Health insurance type: social security           478    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481D                 Health insurance type: private/commercially pur  479    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481E                 NA - Health insurance type: CS                   480    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481F                 NA - Health insurance type: CS                   481    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481G                 NA - Health insurance type: CS                   482    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481H                 NA - Health insurance type: CS                   483    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV481X                 Health insurance type: other                     484    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV482A                 NA - Arrange care of biological children under   485    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Unsure
+                           (m) 9  Missing
+MV482B                 NA - Primary caregiver of children under age 18  486    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV482C                 NA - Arrange care of non-biological children <   487    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Unsure
+                           (m) 9  Missing
+MV483                  Respondent circumcised                           488    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV483A                 Age at traditional circumcision                  489    2    N    I    1    0   No   No
+                               0:49  
+                               95    During childhood <5 years
+                               98    Don't know
+                           (m) 99    Missing
+MV483B                 NA - Who performed the circumcision              491    2    N    I    1    0   No   No
+                               1   Traditional practitioner / family friend
+                               2   Health worker / professional
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+MV483C                 NA - Place where circumcision was done           493    2    N    I    1    0   No   No
+                               1   Health facility
+                               2   Home of a health worker / professional
+                               3   Circumcision done at home
+                               4   Ritual site
+                               96  Other home / place
+                               98  Don't know
+                           (m) 99  Missing
+MV483D                 Is respondent traditionally circumcised          495    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV483E                 Is respondent medically circumcised              496    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV483F                 Age at medical circumcision                      497    2    N    I    1    0   No   No
+                               5:49  
+                               95    During childhood (<5 years)
+                               98    Don't know
+                           (m) 99    Missing
+MV484A                 On average respondent smokes weekly: manufactur  499    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484B                 On average respondent smokes weekly: hand roll   502    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484C                 On average respondent smokes weekly: kreteks     505    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484D                 On average respondent smokes weekly: pipes full  508    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484E                 On average respondent smokes weekly: cigars, ch  511    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484F                 On average respondent smokes weekly: water pipe  514    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484G                 On average respondent smokes weekly: others      517    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484H                 On average respondent uses weekly: snuff by mou  520    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484I                 On average respondent uses weekly: snuff by nos  523    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484J                 On average respondent uses weekly: chewing toba  526    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484K                 On average respondent uses weekly: betel quid w  529    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV484L                 On average respondent uses weekly: any others    532    3    N    I    1    0   No   No
+                               0      Product not used
+                               1:300  
+                               888    Not every week
+                           (m) 999    Missing
+MV485A                 Number of days respondent drank alcoholic drink  535    2    N    I    1    0   No   No
+                               0     Did not have even one drink
+                               1:31  
+                               95    Every day/almost every day
+                               96    Never have consumed alcohol
+                           (m) 99    Missing
+MV485B                 Number of alcoholic drinks per day               537    2    N    I    1    0   No   No
+                               1:39  
+                               40    40+
+                           (m) 99    Missing
+MV501                  Current marital status                           539    1    N    I    1    0   No   No
+                               0  Never in union
+                               1  Married
+                               2  Living with partner
+                               3  Widowed
+                               4  Divorced
+                               5  No longer living together/separated
+                               6  Nullified
+                           (m) 9  Missing
+MV502                  Currently/formerly/never in union                540    1    N    I    1    0   No   No
+                               0  Never in union
+                               1  Currently in union/living with a woman
+                               2  Formerly in union/living with a woman
+                               3  Nullified
+                           (m) 9  Missing
+MV503                  Number of unions                                 541    1    N    I    1    0   No   No
+                               1  Once
+                               2  More than once
+                           (m) 9  Missing
+MV504                  Currently residing with wife/partner             542    1    N    I    1    0   No   No
+                               1  Living with him
+                               2  Staying elsewhere
+                           (m) 9  Missing
+MV505                  Number of wives/partners                         543    2    N    I    1    0   No   No
+                               0:20  
+                           (m) 99    Missing
+MV507                  Month of first cohabitation                      545    2    N    I    1    0   No   No
+                               1:12  
+MV508                  Year of first cohabitation                       547    4    N    I    1    0   No   No
+                               1965:2030  
+MV509                  Date of first cohabitation (CMC)                 551    4    N    I    1    0   No   No
+                               600:1600  
+MV510                  Completeness of date information in MV509        555    1    N    I    1    0   No   No
+                               1  Month and year - information complete
+                               2  Month and age - year imputed
+                               3  Year and age - month imputed
+                               5  Year - age/month imputed
+                               6  Age - year/month imputed
+                               7  Month - age/year imputed
+                               8  None - all imputed
+MV511                  Age at first cohabitation                        556    2    N    I    1    0   No   No
+                               10:64  
+MV512                  Years since first cohabitation                   558    2    N    I    1    0   No   No
+                               0:54  
+MV513                  Cohabitation duration (grouped)                  560    1    N    I    1    0   No   No
+                               0  Never married
+                               1  0-4
+                               2  5-9
+                               3  10-14
+                               4  15-19
+                               5  20-24
+                               6  25-29
+                               7  30+
+MV525                  Age at first sex                                 561    2    N    I    1    0   No   No
+                               0     Not had sex
+                               7:49  
+                               96    At first union
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+MV527                  Time since last sex                              563    3    N    I    1    0   No   No
+                               100      <1 day ago
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Weeks: 1
+                               202:298  
+                               299      Weeks: number missing
+                               301      Months: 1
+                               302:398  
+                               399      Months: number missing
+                               401      Years: 1
+                               402:498  
+                               499      Years: number missing
+                               995      Within last 4 weeks
+                               996      Before last birth
+                               997      Inconsistent
+                               998      Don't know
+                           (m) 999      Missing
+MV528                  Time since last sex (in days)                    566    2    N    I    1    0   No   No
+                               0:30  
+                               31    31+ days
+                               95    Within last 4 weeks
+                               96    Before last birth
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+MV529                  Time since last sex (in months)                  568    3    N    I    1    0   No   No
+                               0:600  
+                               995    Within last 4 weeks
+                               996    Before last birth
+                               997    Inconsistent
+                               998    Don't know
+                           (m) 999    Missing
+MV531                  Age at first sex (imputed)                       571    2    N    I    1    0   No   No
+                               0     Not had sex
+                               7:64  
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+MV532                  Flag for MV531                                   573    1    N    I    1    0   No   No
+                               0  No flag
+                               1  After interview
+                               2  After conception >= 1 year
+                               3  After conception < 1 year
+                               4  At marriage, but never married
+                               5  At marriage, but after conception
+                               6  After marriage
+MV535                  Ever been married or in union                    574    1    N    I    1    0   No   No
+                               0  No
+                               1  Formerly married
+                               2  Formerly lived with a woman
+                               3  Both, formerly married and lived with a woman
+                           (m) 9  Missing
+MV536                  Recent sexual activity                           575    1    N    I    1    0   No   No
+                               0  Never had sex
+                               1  Active in last 4 weeks
+                               3  Not active in last 4 weeks
+                           (m) 9  Missing
+MV541                  NA - Intends to wait until marriage to have sex  576    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV602                  Fertility preference                             577    1    N    I    1    0   No   No
+                               1  Have another
+                               2  Undecided
+                               3  No more
+                               4  Respondent sterilized
+                               5  Declared infecund (respondent or partner(s))
+                               6  Never had sex
+                               7  Man declared infecund
+                               8  Man has no partner
+                           (m) 9  Missing
+MV603                  Preferred waiting time for birth of a/another c  578    3    N    I    1    0   No   No
+                               100      Wanted now
+                               101      Months: 1
+                               102:198  
+                               199      Months: number missing
+                               201      Years: 1
+                               202:298  
+                               299      Years: number missing
+                               993      After marriage
+                               994      Soon, now
+                               996      Other, non-numeric
+                               997      Inconsistent
+                               998      Don't know
+                           (m) 999      Missing
+MV604                  Preferred waiting time for birth of a/another c  581    1    N    I    1    0   No   No
+                               0  <12 months
+                               1  1 year
+                               2  2 years
+                               3  3 years
+                               4  4 years
+                               5  5 years
+                               6  6+ years
+                               7  Non-numeric
+                               8  Don't know
+                           (m) 9  Missing
+MV605                  Desire for more children                         582    1    N    I    1    0   No   No
+                               1  Wants within 2 years
+                               2  Wants after 2+ years
+                               3  Wants, unsure timing
+                               4  Undecided
+                               5  Wants no more
+                               6  Sterilized (respondent or partner(s))
+                               7  Declared infecund (respondent or partner(s))
+                               8  Never had sex
+                           (m) 9  Missing
+MV613                  Ideal number of children                         583    2    N    I    1    0   No   No
+                               0:50  
+                               96    Non-numeric response
+                               98    Don't know
+                           (m) 99    Missing
+MV614                  Ideal number of children (grouped)               585    1    N    I    1    0   No   No
+                               0:5  
+                               6    6+
+                               7    Non-numeric response
+MV616                  Desired time for future birth                    586    3    N    I    1    0   No   No
+                               100      Wanted now
+                               101      Months: 1
+                               102:198  
+                               199      Months: number missing
+                               201      Years: 1
+                               202:298  
+                               299      Years: number missing
+                               993      After marriage
+                               994      Soon/now
+                               995      Can't get pregnant
+                               996      Other
+                               998      Don't know
+                           (m) 999      Missing
+MV621                  NA - Wife's desire for children                  589    1    N    I    1    0   No   No
+                               1  Both want same
+                               2  Wife wants more
+                               3  Wife wants fewer
+                               8  Don't know
+                           (m) 9  Missing
+MV627                  Ideal number of boys                             590    2    N    I    1    0   No   No
+                               0:50  
+                               96    Other
+                               98    Don't know
+                           (m) 99    Missing
+MV628                  Ideal number of girls                            592    2    N    I    1    0   No   No
+                               0:50  
+                               96    Other
+                               98    Don't know
+                           (m) 99    Missing
+MV629                  Ideal number of either sex                       594    2    N    I    1    0   No   No
+                               0:50  
+                               96    Other
+                               98    Don't know
+                           (m) 99    Missing
+MV631                  NA - Problem if wife became pregnant             596    1    N    I    1    0   No   No
+                               1  Big problem
+                               2  Small problem
+                               3  No problem
+                               4  Says she can't get pregnant/not having sex
+                           (m) 9  Missing
+MV633A                 NA - Wife justified refusing sex: husband has S  597    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV633B                 Wife justified refusing sex: husband has other   598    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV633C                 NA - Wife justified refusing sex: recent birth   599    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV633D                 NA - Wife justified refusing sex: tired, not in  600    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV633E                 NA - Wife justified refusing sex: CS reason      601    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV633F                 NA - Wife justified refusing sex: CS reason      602    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV633G                 NA - Wife justified refusing sex: CS reason      603    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV634A                 NA - Wife refuses to have sex, husband has righ  604    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know, depends
+                           (m) 9  Missing
+MV634B                 NA - Wife refuses to have sex, husband has righ  605    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know, depends
+                           (m) 9  Missing
+MV634C                 NA - Wife refuses to have sex, husband has righ  606    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know, depends
+                           (m) 9  Missing
+MV634D                 NA - Wife refuses to have sex, husband has righ  607    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know, depends
+                           (m) 9  Missing
+MV714                  Currently working                                608    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV714A                 Have a job, but currently absent                 609    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV716                  Occupation                                       610    5    N    I    1    0   No   No
+                               0      Not working and didn't work in last 12 months
+                               1111   Legislators
+                               1112   Senior government officials
+                               1113   Traditional chiefs and heads of village
+                               1114   Senior officials of special-interest organizations
+                               1120   Managing directors and chief executives
+                               1211   Finance managers
+                               1212   Human resource managers
+                               1213   Policy and planning managers
+                               1219   Business services and administration managers not elsewhere classified
+                               1221   Sales and marketing managers
+                               1222   Advertising and public relations managers
+                               1223   Research and development managers
+                               1311   Agricultural and forestry production managers
+                               1312   Aquaculture and fisheries production managers
+                               1321   Manufacturing managers
+                               1322   Mining managers
+                               1323   Construction managers
+                               1324   Supply, distribution and related managers
+                               1330   Information and communications technology service managers
+                               1341   Child care services managers
+                               1342   Health services managers
+                               1343   Aged care services managers
+                               1344   Social welfare managers
+                               1345   Education managers
+                               1346   Financial and insurance services branch managers
+                               1349   Professional services managers not elsewhere classified
+                               1411   Hotel managers
+                               1412   Restaurant managers
+                               1420   Retail and wholesale trade managers
+                               1431   Sports, recreation and cultural centre managers
+                               1439   Services managers not elsewhere classified
+                               2111   Physicists and astronomers
+                               2112   Meteorologists
+                               2113   Chemists
+                               2114   Geologists and geophysicists
+                               2120   Mathematicians, actuaries and statisticians
+                               2131   Biologists, botanists, zoologists and related professionals
+                               2132   Farming, forestry and fisheries advisers
+                               2133   Environmental protection professionals
+                               2141   Industrial and production engineers
+                               2142   Civil engineers
+                               2143   Environmental engineers
+                               2144   Mechanical engineers
+                               2145   Chemical engineers
+                               2146   Mining engineers, metallurgists and related professionals
+                               2149   Engineering professionals not elsewhere classified
+                               2151   Electrical engineers
+                               2152   Electronics engineers
+                               2153   Telecommunications engineers
+                               2161   Building architects
+                               2162   Landscape architects
+                               2163   Product and garment designers
+                               2164   Town and traffic planners
+                               2165   Cartographers and surveyors
+                               2166   Graphic and multimedia designers
+                               2211   Generalist medical practitioners/Doctors
+                               2212   Specialist medical practitioners/Doctors
+                               2221   Nursing professionals
+                               2222   Midwifery professionals
+                               2230   Traditional and complementary medicine professionals
+                               2240   Paramedical practitioners
+                               2250   Veterinarians
+                               2261   Dentists
+                               2262   Pharmacists
+                               2263   Environmental and occupational health and hygiene professionals
+                               2264   Physiotherapists
+                               2265   Dieticians and nutritionists
+                               2266   Audiologists and speech therapists
+                               2267   Optometrists and ophthalmic opticians
+                               2269   Health professionals not elsewhere classified
+                               2310   University and higher education teachers
+                               2320   Vocational education teachers
+                               2330   Secondary education teachers
+                               2341   Primary school teachers
+                               2342   Early childhood educators
+                               2351   Education methods specialists
+                               2352   Special needs teachers
+                               2353   Other language teachers
+                               2354   Other music teachers
+                               2355   Other arts teachers
+                               2356   Information technology trainers
+                               2359   Teaching professionals not elsewhere classified
+                               2411   Accountants
+                               2412   Financial and investment advisers
+                               2413   Financial analysts
+                               2421   Management and organization analysts
+                               2422   Policy administration professionals
+                               2423   Personnel and careers professionals
+                               2424   Training and staff development professionals
+                               2431   Advertising and marketing professionals
+                               2432   Public relations professionals
+                               2433   Technical and medical sales professionals (excluding ICT)
+                               2434   Information and communications technology sales professionals
+                               2511   Systems analysts
+                               2512   Software developers
+                               2513   Web and multimedia developers
+                               2514   Applications programmers
+                               2519   Software and applications developers and analysts not elsewhere classifi
+                               2521   Database designers and administrators
+                               2522   Systems administrators
+                               2523   Computer network professionals
+                               2529   Database and network professionals not elsewhere classified
+                               2611   Lawyers
+                               2612   Judges
+                               2619   Legal professionals not elsewhere classified
+                               2621   Archivists and curators
+                               2622   Librarians and related information professionals
+                               2631   Economists
+                               2632   Sociologists, anthropologists and related professionals
+                               2633   Philosophers, historians and political scientists
+                               2634   Psychologists
+                               2635   Social work and counselling professionals
+                               2636   Religious professionals
+                               2641   Authors and related writers
+                               2642   Journalists
+                               2643   Translators, interpreters and other linguists
+                               2651   Visual artists
+                               2652   Musicians, singers and composers
+                               2653   Dancers and choreographers
+                               2654   Film, stage and related directors and producers
+                               2655   Actors
+                               2656   Announcers on radio, television and other media
+                               2659   Creative and performing artists not elsewhere classified
+                               3111   Chemical and physical science technicians
+                               3112   Civil engineering technicians
+                               3113   Electrical engineering technicians
+                               3114   Electronics engineering technicians
+                               3115   Mechanical engineering technicians
+                               3116   Chemical engineering technicians
+                               3117   Mining and metallurgical technicians
+                               3118   Draughtspersons
+                               3119   Physical and engineering science technicians not elsewhere classified
+                               3121   Mining supervisors
+                               3122   Manufacturing supervisors
+                               3123   Construction supervisors
+                               3131   Power production plant operators
+                               3132   Incinerator and water treatment plant operators
+                               3133   Chemical processing plant controllers
+                               3134   Petroleum and natural gas refining plant operators
+                               3135   Metal production process controllers
+                               3139   Process control technicians not elsewhere classified
+                               3141   Life science technicians (excluding medical)
+                               3142   Agricultural technicians
+                               3143   Forestry technicians
+                               3151   Ships' engineers
+                               3152   Ships' deck officers and pilots
+                               3153   Aircraft pilots and related associate professionals
+                               3154   Air traffic controllers
+                               3155   Air traffic safety electronics technicians
+                               3211   Medical imaging and therapeutic equipment technicians
+                               3212   Medical and pathology laboratory technicians
+                               3213   Pharmaceutical technicians and assistants
+                               3214   Medical and dental prosthetic technicians
+                               3221   Nursing associate professionals
+                               3222   Midwifery associate professionals
+                               3230   Traditional and complementary medicine associate professionals
+                               3240   Veterinary technicians and assistants
+                               3251   Dental assistants and therapists
+                               3252   Medical records and health information technicians
+                               3253   Community health workers
+                               3254   Dispensing opticians
+                               3255   Physiotherapy technicians and assistants
+                               3256   Medical assistants
+                               3257   Environmental and occupational health inspectors and associates
+                               3258   Ambulance workers
+                               3259   Health associate professionals not elsewhere classified
+                               3311   Securities and finance dealers and brokers
+                               3312   Credit and loans officers
+                               3313   Accounting associate professionals
+                               3314   Statistical, mathematical and related associate professionals
+                               3315   Valuers and loss assessors
+                               3321   Insurance representatives
+                               3322   Commercial sales representatives
+                               3323   Buyers
+                               3324   Trade brokers
+                               3331   Clearing and forwarding agents
+                               3332   Conference and event planners
+                               3333   Employment agents and contractors
+                               3334   Real estate agents and property managers
+                               3339   Business services agents not elsewhere classified
+                               3341   Office supervisors
+                               3342   Legal secretaries
+                               3343   Administrative and executive secretaries
+                               3344   Medical secretaries
+                               3351   Customs and border inspectors
+                               3352   Government tax and excise officials
+                               3353   Government social benefits officials
+                               3354   Government licensing officials
+                               3355   Police inspectors and detectives
+                               3359   Regulatory government associate professionals not elsewhere classified
+                               3411   Legal and related associate professionals
+                               3412   Social work associate professionals
+                               3413   Religious associate professionals
+                               3421   Athletes and sports players
+                               3422   Sports coaches, instructors and officials
+                               3423   Fitness and recreation instructors and program leaders
+                               3431   Photographers
+                               3432   Interior designers and decorators
+                               3433   Gallery, museum and library technicians
+                               3434   Chefs
+                               3435   Other artistic and cultural associate professionals
+                               3511   Information and communications technology operations technicians
+                               3512   Information and communications technology user support technicians
+                               3513   Computer network and systems technicians
+                               3514   Web technicians
+                               3521   Broadcasting and audio-visual technicians
+                               3522   Telecommunications engineering technicians
+                               4110   General office clerks
+                               4120   Secretaries (general)
+                               4131   Typists and word processing operators
+                               4132   Data entry clerks
+                               4211   Bank tellers and related clerks
+                               4212   Bookmakers, croupiers and related gaming workers
+                               4213   Pawnbrokers and money-lenders
+                               4214   Debt-collectors and related workers
+                               4221   Travel consultants and clerks
+                               4222   Contact centre information clerks
+                               4223   Telephone switchboard operators
+                               4224   Hotel receptionists
+                               4225   Enquiry clerks
+                               4226   Receptionists (general)
+                               4227   Survey and market research interviewers
+                               4229   Client information workers not elsewhere classified
+                               4311   Accounting and bookkeeping clerks
+                               4312   Statistical, finance and insurance clerks
+                               4313   Payroll clerks
+                               4321   Stock clerks
+                               4322   Production clerks
+                               4323   Transport clerks
+                               4411   Library clerks
+                               4412   Mail carriers and sorting clerks
+                               4413   Coding, proof-reading and related clerks
+                               4414   Scribes and related workers
+                               4415   Filing and copying clerks
+                               4416   Personnel clerks
+                               4419   Clerical support workers not elsewhere classified
+                               5111   Travel attendants and travel stewards
+                               5112   Transport conductors
+                               5113   Travel guides
+                               5120   Cooks
+                               5131   Waiters
+                               5132   Bartenders
+                               5141   Hairdressers
+                               5142   Beauticians and related workers
+                               5151   Cleaning and housekeeping supervisors in offices, hotels and other estab
+                               5152   Domestic housekeepers
+                               5153   Building caretakers
+                               5161   Astrologers, fortune-tellers and related workers
+                               5162   Companions and valets
+                               5163   Undertakers and embalmers
+                               5164   Pet groomers and animal care workers
+                               5165   Driving instructors
+                               5169   Personal services workers not elsewhere classified
+                               5211   Stall and market salespersons
+                               5212   Street food salespersons
+                               5221   Shop keepers
+                               5222   Shop supervisors
+                               5223   Shop sales assistants
+                               5230   Cashiers and ticket clerks
+                               5241   Fashion and other models
+                               5242   Sales demonstrators
+                               5243   Door to door salespersons
+                               5244   Contact centre salespersons
+                               5245   Service station attendants
+                               5246   Food service counter attendants
+                               5249   Sales workers not elsewhere classified
+                               5311   Child care workers
+                               5312   Teachers' aides
+                               5321   Health care assistants
+                               5322   Home-based personal care workers
+                               5329   Personal care workers in health services not elsewhere classified
+                               5411   Fire-fighters
+                               5412   Police officers
+                               5413   Prison guards
+                               5414   Security guards
+                               5419   Protective services workers not elsewhere classified
+                               6111   Field crop and vegetable growers
+                               6112   Tree and shrub crop growers
+                               6113   Gardeners, horticultural and nursery growers
+                               6114   Mixed crop growers
+                               6121   Livestock and dairy producers
+                               6122   Poultry producers
+                               6123   Apiarists and sericulturists
+                               6129   Animal producers not elsewhere classified
+                               6130   Mixed crop and animal producers
+                               6210   Forestry and related workers
+                               6221   Aquaculture workers
+                               6222   Inland and coastal waters fishery workers
+                               6223   Deep-sea fishery workers
+                               6224   Hunters and trappers
+                               6310   Subsistence crop farmers
+                               6320   Subsistence livestock farmers
+                               6330   Subsistence mixed crop and livestock farmers
+                               6340   Subsistence fishers, hunters, trappers and gatherers
+                               7111   House builders
+                               7112   Bricklayers and related workers
+                               7113   Stonemasons, stone cutters, splitters and carvers
+                               7114   Concrete placers, concrete finishers and related workers
+                               7115   Carpenters and joiners
+                               7119   Building frame and related trades workers not elsewhere classified
+                               7121   Roofers
+                               7122   Floor layers and tile setters
+                               7123   Plasterers
+                               7124   Insulation workers
+                               7125   Glaziers
+                               7126   Plumbers and pipe fitters
+                               7127   Air conditioning and refrigeration mechanics
+                               7131   Painters and related workers
+                               7132   Spray painters and varnishers
+                               7133   Building structure cleaners
+                               7211   Metal moulders and coremakers
+                               7212   Welders and flamecutters
+                               7213   Sheet-metal workers
+                               7214   Structural-metal preparers and erectors
+                               7215   Riggers and cable splicers
+                               7221   Blacksmiths, hammersmiths and forging press workers
+                               7222   Toolmakers and related workers
+                               7223   Metal working machine tool setters and operators
+                               7224   Metal polishers, wheel grinders and tool sharpeners
+                               7231   Motor vehicle mechanics and repairers
+                               7232   Aircraft engine mechanics and repairers
+                               7233   Agricultural and industrial machinery mechanics and repairers
+                               7234   Bicycle and related repairers
+                               7311   Precision-instrument makers and repairers
+                               7312   Musical instrument makers and tuners
+                               7313   Jewellery and precious-metal workers
+                               7314   Potters and related workers
+                               7315   Glass makers, cutters, grinders and finishers
+                               7316   Sign writers, decorative painters, engravers and etchers
+                               7317   Handicraft workers in wood, basketry and related materials
+                               7318   Handicraft workers in textile, leather and related materials
+                               7319   Handicraft workers not elsewhere classified
+                               7321   Pre-press technicians
+                               7322   Printers
+                               7323   Print finishing and binding workers
+                               7411   Building and related electricians
+                               7412   Electrical mechanics and fitters
+                               7413   Electrical line installers and repairers
+                               7421   Electronics mechanics and servicers
+                               7422   Information and communications technology installers and servicers
+                               7511   Butchers, fishmongers and related food preparers
+                               7512   Bakers, pastry-cooks and confectionery makers
+                               7513   Dairy-products makers
+                               7514   Fruit, vegetable and related preservers
+                               7515   Food and beverage tasters and graders
+                               7516   Tobacco preparers and tobacco products makers
+                               7521   Wood treaters
+                               7522   Cabinet-makers and related workers
+                               7523   Woodworking-machine tool setters and operators
+                               7531   Tailors, dressmakers, furriers and hatters
+                               7532   Garment and related pattern-makers and cutters
+                               7533   Sewing, embroidery and related workers
+                               7534   Upholsterers and related workers
+                               7535   Pelt dressers, tanners and fellmongers
+                               7536   Shoemakers and related workers
+                               7541   Underwater divers
+                               7542   Shotfirers and blasters
+                               7543   Product graders and testers (excluding foods and beverages)
+                               7544   Fumigators and other pest and weed controllers
+                               7549   Craft and related workers not elsewhere classified
+                               8111   Miners and quarriers
+                               8112   Mineral and stone processing plant operators
+                               8113   Well drillers and borers and related workers
+                               8114   Cement, stone and other mineral products machine operators
+                               8121   Metal processing plant operators
+                               8122   Metal finishing, plating and coating machine operators
+                               8131   Chemical products plant and machine operators
+                               8132   Photographic products machine operators
+                               8141   Rubber products machine operators
+                               8142   Plastic products machine operators
+                               8143   Paper products machine operators
+                               8151   Fibre preparing, spinning and winding machine operators
+                               8152   Weaving and knitting machine operators
+                               8153   Sewing machine operators
+                               8154   Bleaching, dyeing and fabric cleaning machine operators
+                               8155   Fur and leather preparing machine operators
+                               8156   Shoemaking and related machine operators
+                               8157   Laundry machine operators
+                               8159   Textile, fur and leather products machine operators not elsewhere classi
+                               8160   Food and related products machine operators
+                               8171   Pulp and papermaking plant operators
+                               8172   Wood processing plant operators
+                               8181   Glass and ceramics plant operators
+                               8182   Steam engine and boiler operators
+                               8183   Packing, bottling and labelling machine operators
+                               8189   Stationary plant and machine operators not elsewhere classified
+                               8211   Mechanical machinery assemblers
+                               8212   Electrical and electronic equipment assemblers
+                               8219   Assemblers not elsewhere classified
+                               8311   Locomotive engine drivers
+                               8312   Railway brake, signal and switch operators
+                               8321   Motorcycle drivers
+                               8322   Car, taxi and van drivers
+                               8331   Bus and tram drivers
+                               8332   Heavy truck and lorry drivers
+                               8341   Mobile farm and forestry plant operators
+                               8342   Earthmoving and related plant operators
+                               8343   Crane, hoist and related plant operators
+                               8344   Lifting truck operators
+                               8350   Ships' deck crews and related workers
+                               9111   Domestic cleaners and helpers
+                               9112   Cleaners and helpers in offices, hotels and other establishments
+                               9121   Hand launderers and pressers
+                               9122   Vehicle cleaners
+                               9123   Window cleaners
+                               9129   Other cleaning workers
+                               9211   Crop farm labourers
+                               9212   Livestock farm labourers
+                               9213   Mixed crop and livestock farm labourers
+                               9214   Garden and horticultural labourers
+                               9215   Forestry labourers
+                               9216   Fishery and aquaculture labourers
+                               9311   Mining and quarrying labourers
+                               9312   Civil engineering labourers
+                               9313   Building construction labourers
+                               9321   Hand packers
+                               9329   Manufacturing labourers not elsewhere classified
+                               9331   Hand and pedal vehicle drivers
+                               9332   Drivers of animal-drawn vehicles and machinery
+                               9333   Freight handlers
+                               9334   Shelf fillers
+                               9411   Fast food preparers
+                               9412   Kitchen helpers
+                               9510   Street and related service workers
+                               9520   Street vendors (excluding food)
+                               9611   Garbage and recycling collectors
+                               9612   Refuse sorters
+                               9613   Sweepers and related labourers
+                               9621   Messengers, package deliverers and luggage porters
+                               9622   Odd job persons
+                               9623   Meter readers and vending-machine collectors
+                               9624   Water and firewood collectors
+                               9629   Elementary workers not elsewhere classified
+                               110    Commissioned armed forces officers
+                               210    Non-commissioned armed forces officers
+                               310    Armed forces occupations, other ranks
+                               9996   Other
+                           (m) 99999  Missing
+MV717                  Occupation (grouped)                             615    2    N    I    1    0   No   No
+                               0   Not working
+                               1   Professional/technical/managerial
+                               2   Clerical
+                               3   Sales
+                               4   Agriculture - self employed
+                               5   Agriculture - employee
+                               6   Household and domestic
+                               7   Services
+                               8   Skilled manual
+                               9   Unskilled manual
+                               10  Armed forces
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+MV719                  NA - Works for family, others, self              617    1    N    I    1    0   No   No
+                               1  For family member
+                               2  For someone else
+                               3  Self-employed
+                           (m) 9  Missing
+MV721                  NA - Works at home or away                       618    1    N    I    1    0   No   No
+                               1  At home
+                               2  Away
+                           (m) 9  Missing
+MV731                  Worked in last 12 months                         619    1    N    I    1    0   No   No
+                               0  No
+                               1  In the past year
+                               2  Currently working
+                           (m) 9  Missing
+MV732                  Employment all year/seasonal                     620    1    N    I    1    0   No   No
+                               1  All year
+                               2  Seasonal
+                               3  Occasional
+                           (m) 9  Missing
+MV739                  Person who usually decides how to spend respond  621    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                           (m) 9  Missing
+MV740                  NA - Type of land where respondent works         622    1    N    I    1    0   No   No
+                               0  Own land
+                               1  Family land
+                               2  Someone else's land
+                               3  Rented land
+                               8  Don't know
+                           (m) 9  Missing
+MV741                  Type of earnings from respondent's work          623    1    N    I    1    0   No   No
+                               0  Not paid
+                               1  Cash only
+                               2  Cash and in-kind
+                               3  In-kind only
+                           (m) 9  Missing
+MV743A                 Person who usually decides on: respondent's hea  624    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Other
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV743B                 Person who usually decides on: large household   625    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Other
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV743C                 NA - Person who usually decides on: daily house  626    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Decision not made/not applicable
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV743D                 NA - Person who usually decides on: visits to f  627    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Decision not made/not applicable
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV743E                 NA - Person who usually decides on: food to be   628    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Decision not made/not applicable
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV743F                 NA - Person who usually decides on: deciding wh  629    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Decision not made/not applicable
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV743G                 NA - Person who usually decides on: deciding ho  630    1    N    I    1    0   No   No
+                               1  Respondent alone
+                               2  Respondent and wife/partner
+                               3  Respondent and other person
+                               4  Wife/partner alone
+                               5  Someone else
+                               6  Decision not made/not applicable
+                               8  Don't know/depends
+                           (m) 9  Missing
+MV744A                 Beating justified: wife goes out without tellin  631    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV744B                 Beating justified: wife neglects the children    632    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV744C                 Beating justified: wife argues with husband      633    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV744D                 Beating justified: wife refuses to have sex wit  634    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV744E                 Beating justified: wife burns food               635    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV745A                 Owns a house alone or jointly                    636    1    N    I    1    0   No   No
+                               0  Does not own
+                               1  Alone only
+                               2  Jointly with wife/partner only
+                               3  Jointly with someone else only
+                               4  Jointly with wife/partner and someone else
+                               5  Both alone and jointly
+                           (m) 9  Missing
+MV745B                 Owns land alone or jointly                       637    1    N    I    1    0   No   No
+                               0  Does not own
+                               1  Alone only
+                               2  Jointly with wife/partner only
+                               3  Jointly with someone else only
+                               4  Jointly with wife/partner and someone else
+                               5  Both alone and jointly
+                           (m) 9  Missing
+MV745C                 Title deed on house own by respondent            638    1    N    I    1    0   No   No
+                               0  Does not have a title deed
+                               1  Has a title deed and respondent on title
+                               2  Has a title deed but respondent not on title
+                               3  Has a title deed, don't know if respondent on title
+                               8  Don't know if has a title deed
+                           (m) 9  Missing
+MV745D                 Title deed on land own by respondent             639    1    N    I    1    0   No   No
+                               0  Does not have a title deed
+                               1  Has a title deed and respondent on title
+                               2  Has a title deed but respondent not on title
+                               3  Has a title deed, don't know if respondent on title
+                               8  Don't know if has a title deed
+                           (m) 9  Missing
+MV747A                 NA - Childbearing is a woman's concern           640    1    N    I    1    0   No   No
+                               0  Disagree
+                               1  Agree
+                               8  Don't know
+                           (m) 9  Missing
+MV747B                 NA - Important for mother/child health to get a  641    1    N    I    1    0   No   No
+                               0  Disagree
+                               1  Agree
+                               8  Don't know
+                           (m) 9  Missing
+MD121                  Respondent's father ever beat his mother         642    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV750                  Ever heard of a Sexually Transmitted Infection   643    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV751                  Ever heard of AIDS                               644    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV754BP                NA - Reduce risk of getting HIV: do not have se  645    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV754CP                Reduce risk of getting HIV: always use condoms   646    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV754DP                Reduce risk of getting HIV: have 1 sex partner   647    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV754JP                Can get HIV from mosquito bites                  648    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV754WP                Can get HIV by sharing food with person who has  649    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV756                  A healthy looking person can have HIV            650    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV761                  Condom used during last sex with most recent pa  651    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV761B                 Condom used during last sex with 2nd to most re  652    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV761C                 Condom used during last sex with 3rd to most re  653    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV762                  Source of condoms used for last sex              654    2    N    I    1    0   No   No
+                               10  PUBLIC SECTOR
+                               11  Government hospital
+                               12  Government health center
+                               13  Government health post/outreach
+                               14  Public mobile clinic
+                               15  HSA
+                               16  Public CBDA/ door to door
+                               17  Other public sector
+                               20  PRIVATE SECTOR
+                               21  Private hospital/clinic
+                               22  Private doctor's office
+                               23  Pharmacy
+                               24  Private mobile clinic
+                               25  Private CBDA/ door to door
+                               26  Other private medical sector
+                               30  NGO
+                               31  NGO: BLM
+                               32  NGO: PSI
+                               33  NGO: FPAM
+                               37  Macro
+                               38  Youth drop-in center
+                               40  OTHER SOURCE
+                               41  Shop
+                               42  Church
+                               43  Friend/relative
+                               50  CHAM/MISSION/IHAM
+                               51  CHAM/Mission/IHAM: Hospital
+                               52  CHAM/Mission/IHAM: Health center
+                               53  CHAM/Mission/IHAM: Mobile clinic
+                               54  CHAM/Mission/IHAM: CBDA/Door to door
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+MV762A                 Brand of condom used for last sex                656    2    N    I    1    0   No   No
+                               1   Chishango
+                               2   Manyuchi
+                               3   Icon gold
+                               4   Care (Female condoms)
+                               5   Public sector condoms
+                               6   Moods
+                               7   Rough rider
+                               8   Durex
+                               9   Bareback
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+MV763A                 Had any STI in last 12 months                    658    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV763B                 Had genital sore/ulcer in last 12 months         659    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV763C                 Had genital discharge in last 12 months          660    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV763D                 NA - Had CS STI in last 12 months                661    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV763E                 NA - Had CS STI in last 12 months                662    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV763F                 NA - Had CS STI in last 12 months                663    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV763G                 NA - Had CS STI in last 12 months                664    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV766A                 Number of sex partners, excluding spouse, in la  665    2    N    I    1    0   No   No
+                               0:90  
+                               98    Don't know
+                           (m) 99    Missing
+MV766B                 Number of sex partners, including spouse, in la  667    2    N    I    1    0   No   No
+                               0:94  
+                               95    95+
+                               98    Unknown
+                           (m) 99    Missing
+MV767A                 Relationship with most recent sex partner        669    2    N    I    1    0   No   No
+                               1   Spouse
+                               2   Girlfriend/fiance
+                               3   Other friend
+                               4   Casual acquaintance
+                               5   Relative
+                               6   Commercial sex worker
+                               7   Live-in partner
+                               96  Other
+                           (m) 99  Missing
+MV767B                 Relationship with 2nd to most recent sex partne  671    2    N    I    1    0   No   No
+                               1   Spouse
+                               2   Girlfriend/fiance
+                               3   Other friend
+                               4   Casual acquaintance
+                               5   Relative
+                               6   Commercial sex worker
+                               7   Live-in partner
+                               96  Other
+                           (m) 99  Missing
+MV767C                 Relationship with 3rd to most recent sex partne  673    2    N    I    1    0   No   No
+                               1   Spouse
+                               2   Girlfriend/fiance
+                               3   Other friend
+                               4   Casual acquaintance
+                               5   Relative
+                               6   Commercial sex worker
+                               7   Live-in partner
+                               96  Other
+                           (m) 99  Missing
+MV768A                 NA - Length of time had sex relations with most  675    3    N    I    1    0   No   No
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Months: 1
+                               202:298  
+                               299      Months: number missing
+                               301      Years: 1
+                               302:398  
+                               399      Years: number missing
+                           (m) 999      Missing
+MV768B                 NA - Length of time had sex relations with 2nd   678    3    N    I    1    0   No   No
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Months: 1
+                               202:298  
+                               299      Months: number missing
+                               301      Years: 1
+                               302:398  
+                               399      Years: number missing
+                           (m) 999      Missing
+MV768C                 NA - Length of time had sex relations with 3rd   681    3    N    I    1    0   No   No
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Months: 1
+                               202:298  
+                               299      Months: number missing
+                               301      Years: 1
+                               302:398  
+                               399      Years: number missing
+                           (m) 999      Missing
+MV770                  NA - Sought advice/treatment for last STI infec  684    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770A                 NA - Sought STI advice/treatment from: governme  685    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770B                 NA - Sought STI advice/treatment from: CS publi  686    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770C                 NA - Sought STI advice/treatment from: CS publi  687    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770D                 NA - Sought STI advice/treatment from: CS publi  688    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770E                 NA - Sought STI advice/treatment from: CS publi  689    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770F                 NA - Sought STI advice/treatment from: CS publi  690    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770G                 NA - Sought STI advice/treatment from: CS publi  691    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770H                 NA - Sought STI advice/treatment from: CS publi  692    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770I                 NA - Sought STI advice/treatment from: CS publi  693    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770J                 NA - Sought STI advice/treatment from: CS publi  694    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770K                 NA - Sought STI advice/treatment from: private   695    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770L                 NA - Sought STI advice/treatment from: CS priva  696    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770M                 NA - Sought STI advice/treatment from: CS priva  697    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770N                 NA - Sought STI advice/treatment from: CS priva  698    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770O                 NA - Sought STI advice/treatment from: CS priva  699    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770P                 NA - Sought STI advice/treatment from: CS priva  700    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770Q                 NA - Sought STI advice/treatment from: CS priva  701    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770R                 NA - Sought STI advice/treatment from: CS priva  702    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770S                 NA - Sought STI advice/treatment from: CS priva  703    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770T                 NA - Sought STI advice/treatment from: CS other  704    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770U                 NA - Sought STI advice/treatment from: CS other  705    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770V                 NA - Sought STI advice/treatment from: CS other  706    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770W                 NA - Sought STI advice/treatment from: CS other  707    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV770X                 NA - Sought STI advice/treatment from: other     708    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV774A                 NA - HIV transmitted during pregnancy            709    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV774B                 NA - HIV transmitted during delivery             710    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV774C                 NA - HIV transmitted by breastfeeding            711    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV775                  NA - Knows someone who has, or is suspected of   712    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV777                  NA - Would want HIV infection in family to rema  713    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV777A                 NA - Would be ashamed if someone in the family   714    1    N    I    1    0   No   No
+                               0  Disagree
+                               1  Agree
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV778                  NA - Willing to care for relative with AIDS      715    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV779                  NA - A female teacher infected with HIV, but is  716    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV780                  NA - Children should be taught about condoms to  717    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV781                  Ever been tested for HIV                         718    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV783                  NA - Know a place to get HIV test                719    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784A                 NA - Place for HIV test: government hospital     720    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784B                 NA - Place for HIV test: CS public               721    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784C                 NA - Place for HIV test: CS public               722    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784D                 NA - Place for HIV test: CS public               723    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784E                 NA - Place for HIV test: CS public               724    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784F                 NA - Place for HIV test: CS public               725    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784G                 NA - Place for HIV test: CS public               726    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784H                 NA - Place for HIV test: CS public               727    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784I                 NA - Place for HIV test: CS public               728    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784J                 NA - Place for HIV test: CS public               729    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784K                 NA - Place for HIV test: private hospital/clini  730    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784L                 NA - Place for HIV test: CS private              731    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784M                 NA - Place for HIV test: CS private              732    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784N                 NA - Place for HIV test: CS private              733    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784O                 NA - Place for HIV test: CS private              734    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784P                 NA - Place for HIV test: CS private              735    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784Q                 NA - Place for HIV test: CS private              736    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784R                 NA - Place for HIV test: CS private              737    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784S                 NA - Place for HIV test: CS other                738    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784T                 NA - Place for HIV test: CS other                739    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784U                 NA - Place for HIV test: CS other                740    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784V                 NA - Place for HIV test: CS other                741    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV784X                 NA - Place for HIV test: other                   742    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV785                  Heard about other STIs                           743    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV791                  NA - Have ever paid anyone in exchange for sex   744    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV791A                 NA - Last 12 months have given gifts or other g  745    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV791B                 NA - Have ever given gifts or other goods to ha  746    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV793                  NA - Paid for sex in last 12 months              747    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV793A                 NA - Condom used last time paid for sex in last  748    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV793B                 NA - Condom used every time paid for sex in las  749    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV820                  NA - Condom used at first sex                    750    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV822                  Wife justified asking husband to use condom if   751    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV823                  NA - Can get HIV by witchcraft or supernatural   752    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV824                  Drugs to avoid HIV transmission to baby during   753    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV825                  Would buy vegetables from vendor with HIV        754    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV826                  NA - Last time tested for HIV                    755    1    N    I    1    0   No   No
+                               1  Less than 12 months
+                               2  12-23 months
+                               3  2 years or more
+                           (m) 9  Missing
+MV826A                 Months ago most recent HIV test                  756    2    N    I    1    0   No   No
+                               0:95  
+                               96    Eight or more years
+                               98    Don't know
+                           (m) 99    Missing
+MV827                  NA - Last HIV test: on your own, offered or req  758    1    N    I    1    0   No   No
+                               1  Asked for the test
+                               2  Offered and accepted
+                               3  Required
+                           (m) 9  Missing
+MV828                  Received result from last HIV test               759    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV829                  Place where last HIV test was taken              760    2    N    I    1    0   No   No
+                               10  PUBLIC SECTOR
+                               11  Government hospital
+                               12  Government health center
+                               13  Government health post/outreach
+                               14  Public mobile clinic
+                               15  HSA
+                               16  Public CBDA/ door to door
+                               17  Other public sector
+                               20  PRIVATE SECTOR
+                               21  Private hospital/clinic
+                               22  Private doctor's office
+                               23  Pharmacy
+                               24  Private mobile clinic
+                               25  Private CBDA/ door to door
+                               26  Other private medical sector
+                               30  NGO
+                               31  NGO: BLM
+                               32  NGO: PSI
+                               33  NGO: FPAM
+                               37  Macro
+                               38  Youth drop-in center
+                               40  OTHER SOURCE
+                               41  Shop
+                               42  Church
+                               43  Friend/relative
+                               50  CHAM/MISSION/IHAM
+                               51  CHAM/Mission/IHAM: Hospital
+                               52  CHAM/Mission/IHAM: Health center
+                               53  CHAM/Mission/IHAM: Mobile clinic
+                               54  CHAM/Mission/IHAM: CBDA/Door to door
+                               96  Other
+                               98  Don't know
+MV832B                 NA - Time since last sex with 2nd to most recen  762    3    N    I    1    0   No   No
+                               100      <1 day ago
+                               101      Days: 1
+                               102:160  
+                               199      Days: number missing
+                               201      Weeks: 1
+                               202:220  
+                               299      Weeks: number missing
+                               301      Months: 1
+                               302:312  
+                               399      Months: number missing
+                               401      Years: 1
+                               995      Within last 4 weeks
+                               996      Before last birth
+                               997      Inconsistent
+                               998      Don't know
+                           (m) 999      Missing
+MV832C                 NA - Time since last sex with 3rd to most recen  765    3    N    I    1    0   No   No
+                               100      <1 day ago
+                               101      Days: 1
+                               102:160  
+                               199      Days: number missing
+                               201      Weeks: 1
+                               202:220  
+                               299      Weeks: number missing
+                               301      Months: 1
+                               302:312  
+                               399      Months: number missing
+                               401      Years: 1
+                               995      Within last 4 weeks
+                               996      Before last birth
+                               997      Inconsistent
+                               998      Don't know
+                           (m) 999      Missing
+MV833A                 NA - Used condom every time had sex with most r  768    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV833B                 NA - Used condom every time had sex with 2nd to  769    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV833C                 NA - Used condom every time had sex with 3rd to  770    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV834A                 NA - Age of most recent partner                  771    2    N    I    1    0   No   No
+                               10:94  
+                               95     95+
+                               98     Don't know
+                           (m) 99     Missing
+MV834B                 NA - Age of 2nd to most recent partner           773    2    N    I    1    0   No   No
+                               10:94  
+                               95     95+
+                               98     Don't know
+                           (m) 99     Missing
+MV834C                 NA - Age of 3rd to most recent partner           775    2    N    I    1    0   No   No
+                               10:94  
+                               95     95+
+                               98     Don't know
+                           (m) 99     Missing
+MV835A                 NA - Alcohol consumption at last sex with most   777    1    N    I    1    0   No   No
+                               0  No
+                               1  Respondent drunk only
+                               2  Partner drunk only
+                               3  Both drunk
+                               4  Neither drunk but consumed alcohol
+                           (m) 9  Missing
+MV835B                 NA - Alcohol consumption at last sex with 2nd t  778    1    N    I    1    0   No   No
+                               0  No
+                               1  Respondent drunk only
+                               2  Partner drunk only
+                               3  Both drunk
+                               4  Neither drunk but consumed alcohol
+                           (m) 9  Missing
+MV835C                 NA - Alcohol consumption at last sex with 3rd t  779    1    N    I    1    0   No   No
+                               0  No
+                               1  Respondent drunk only
+                               2  Partner drunk only
+                               3  Both drunk
+                               4  Neither drunk but consumed alcohol
+                           (m) 9  Missing
+MV836                  Total lifetime number of sex partners            780    2    N    I    1    0   No   No
+                               1:94  
+                               95    95+
+                               98    Don't know
+                           (m) 99    Missing
+MV837                  Heard of drugs to help HIV infected people live  782    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV852A                 NA - How long ago first had sex with most recen  783    3    N    I    1    0   No   No
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Weeks: 1
+                               202:298  
+                               299      Weeks: number missing
+                               301      Months: 1
+                               302:398  
+                               399      Months: number missing
+                               401      Years: 1
+                               402:498  
+                               499      Years: number missing
+                           (m) 999      Missing
+MV852B                 NA - How long ago first had sex with 2nd most r  786    3    N    I    1    0   No   No
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Weeks: 1
+                               202:298  
+                               299      Weeks: number missing
+                               301      Months: 1
+                               302:398  
+                               399      Months: number missing
+                               401      Years: 1
+                               402:498  
+                               499      Years: number missing
+                           (m) 999      Missing
+MV852C                 NA - How long ago first had sex with 3rd most r  789    3    N    I    1    0   No   No
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Weeks: 1
+                               202:298  
+                               299      Weeks: number missing
+                               301      Months: 1
+                               302:398  
+                               399      Months: number missing
+                               401      Years: 1
+                               402:498  
+                               499      Years: number missing
+                           (m) 999      Missing
+MV853A                 NA - Times in last 12 months had sex with most   792    2    N    I    1    0   No   No
+                               1:94  
+                               95    95+
+                               98    Don't know
+                           (m) 99    Missing
+MV853B                 NA - Times in last 12 months had sex with 2nd m  794    2    N    I    1    0   No   No
+                               1:94  
+                               95    95+
+                               98    Don't know
+                           (m) 99    Missing
+MV853C                 NA - Times in last 12 months had sex with 3rd m  796    2    N    I    1    0   No   No
+                               1:94  
+                               95    95+
+                               98    Don't know
+                           (m) 99    Missing
+MV856                  Knowledge and use of HIV test kits               798    1    N    I    1    0   No   No
+                               0  Never heard of HIV test kits
+                               1  Has tested with HIV test kits
+                               2  Knows test kits but never tested with them
+                               3  Knows test kits unknown if tested
+                           (m) 9  Missing
+MV857A                 Children with HIV should be allowed to attend s  799    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV857B                 NA - People hesitate to take HIV test because r  800    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV857C                 NA - People talk badly about people with or bel  801    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV857D                 NA - People with or believed to have HIV lose r  802    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV858                  NA - Would be afraid to get HIV from contact wi  803    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               2  Says he has HIV
+                               8  Don't know/not sure/depends
+                           (m) 9  Missing
+MV859                  Knowledge and attitude to PrEP to prevent getti  804    1    N    I    1    0   No   No
+                               0  Haven't heard
+                               1  Heard and approve to take it every day
+                               2  Heard, but don't approve to take it every day
+                               3  Heard, but not sure about approving its use
+                           (m) 9  Missing
+MV860M                 Month of most recent HIV test                    805    2    N    I    1    0   No   No
+                               1:12  
+                               98    Don't know
+                           (m) 99    Missing
+MV860Y                 Year of most recent HIV test                     807    4    N    I    1    0   No   No
+                               1980:2027  
+                               9998       Don't know
+                           (m) 9999       Missing
+MV860C                 Date of most recent HIV test (CMC)               811    4    N    I    1    0   No   No
+                               1080:1600  
+                               9998       Don't know
+                           (m) 9999       Missing
+MV861                  Result of HIV test                               815    1    N    I    1    0   No   No
+                               1  Positive
+                               2  Negative
+                               3  Indeterminate
+                               4  Declined to answer
+                               5  Did not receive test result
+                           (m) 9  Missing
+MV862M                 Month received first HIV test positive           816    2    N    I    1    0   No   No
+                               1:12  
+                               95    Same as most recent
+                               98    Don't know
+                           (m) 99    Missing
+MV862Y                 Year received first HIV test positive            818    4    N    I    1    0   No   No
+                               1980:2027  
+                               9995       Same as most recent
+                               9998       Don't know
+                           (m) 9999       Missing
+MV862C                 Date received first HIV test positive (CMC)      822    4    N    I    1    0   No   No
+                               1080:1600  
+                               9998       Don't know
+                           (m) 9999       Missing
+MV863                  Currently taking ARVs                            826    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+MV864                  Number of HIV tests                              827    2    N    I    1    0   No   No
+                               1:94  
+                               95    95+
+                           (m) 99    Missing
+MV865                  Disclosed HIV status to others                   829    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV866                  Respondent feels ashamed of HIV status           830    1    N    I    1    0   No   No
+                               0  Disagree
+                               1  Agree
+                           (m) 9  Missing
+MV867A                 Things happened because HIV positive status: pe  831    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV867B                 Things happened because HIV positive status: so  832    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV867C                 Things happened because HIV positive status: ve  833    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV867D                 Things happened because HIV positive status: he  834    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV867E                 Things happened because HIV positive status: he  835    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV867F                 NA - Things happened because HIV positive statu  836    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+MV867G                 NA - Things happened because HIV positive statu  837    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+SMDISTRICT             District                                         838    2    N    I    1    0   No   No
+                               1   Chitipa
+                               2   Karonga
+                               3   Nkhata Bay
+                               4   Rumphi
+                               5   Mzimba
+                               6   Likoma
+                               7   Mzuzu City
+                               8   Kasungu
+                               9   Nkhotakota
+                               10  Ntchisi
+                               11  Dowa
+                               12  Dowa (Camps)
+                               13  Salima
+                               14  Lilongwe
+                               15  Mchinji
+                               16  Dedza
+                               17  Ntcheu
+                               18  Lilongwe City
+                               19  Mangochi
+                               20  Machinga
+                               21  Zomba
+                               22  Chiradzulu
+                               23  Blantyre
+                               24  Mwanza
+                               25  Thyolo
+                               26  Mulanje
+                               27  Phalombe
+                               28  Chikwawa
+                               29  Nsanje
+                               30  Balaka
+                               31  Neno
+                               32  Zomba City
+                               33  Blantyre City
+SMCAMPS                Refugee camps                                    840    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+SMV005                 Men's sample weight for refugee camps (6 decima  841    8    N    I    1    0   No   No
+SM107                  District of previous residence                   849    2    N    I    1    0   No   No
+                               1   Chitipa
+                               2   Karonga
+                               3   Nkhatabay
+                               4   Rumphi
+                               5   Mzimba
+                               6   Likoma
+                               7   Mzuzu City
+                               8   Kasungu
+                               9   Nkhotakota
+                               10  Ntchisi
+                               11  Dowa
+                               12  Salima
+                               13  Lilongwe
+                               14  Mchinji
+                               15  Dedza
+                               16  Ntcheu
+                               17  Lilongwe City
+                               18  Mangochi
+                               19  Machinga
+                               20  Zomba
+                               21  Chiradzulu
+                               22  Blantyre
+                               23  Mwanza
+                               24  Thyolo
+                               25  Mulanje
+                               26  Phalombe
+                               27  Chikwawa
+                               28  Nsanje
+                               29  Balaka
+                               30  Neno
+                               31  Zomba City
+                               32  Blantyre City
+                               96  Outside of Malawi
+                           (m) 99  Missing
+SM617D                 Has shares in NKHONDE                            851    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,996 @@
+infix dictionary using "C:\COUNTRIES\MW72\MWHR72FL.DAT" {
+1 lines
+    str      hhid        1:   1-12  
+    str      hv000       1:  13-15  
+    long     hv001       1:  16-23  
+    int      hv002       1:  24-27  
+    int      hv003       1:  28-30  
+    int      hv004       1:  31-34  
+    long     hv005       1:  35-42  
+    byte     hv006       1:  43-44  
+    int      hv007       1:  45-48  
+    int      hv008       1:  49-52  
+    byte     hv009       1:  53-54  
+    byte     hv010       1:  55-56  
+    byte     hv011       1:  57-58  
+    byte     hv012       1:  59-60  
+    byte     hv013       1:  61-62  
+    byte     hv014       1:  63-64  
+    byte     hv015       1:  65-65  
+    byte     hv016       1:  66-67  
+    byte     hv017       1:  68-68  
+    int      hv018       1:  69-71  
+    byte     hv019       1:  72-73  
+    byte     hv020       1:  74-74  
+    int      hv021       1:  75-78  
+    int      hv022       1:  79-82  
+    byte     hv023       1:  83-84  
+    byte     hv024       1:  85-86  
+    byte     hv025       1:  87-87  
+    byte     hv026       1:  88-88  
+    byte     hv027       1:  89-89  
+    long     hv028       1:  90-97  
+    int      hv030       1:  98-100 
+    int      hv031       1: 101-103 
+    byte     hv032       1: 104-105 
+    byte     hv035       1: 106-107 
+    int      hv040       1: 108-111 
+    byte     hv041       1: 112-113 
+    byte     hv042       1: 114-114 
+    byte     hv201       1: 115-116 
+    byte     hv202       1: 117-118 
+    int      hv204       1: 119-121 
+    byte     hv205       1: 122-123 
+    byte     hv206       1: 124-124 
+    byte     hv207       1: 125-125 
+    byte     hv208       1: 126-126 
+    byte     hv209       1: 127-127 
+    byte     hv210       1: 128-128 
+    byte     hv211       1: 129-129 
+    byte     hv212       1: 130-130 
+    byte     hv213       1: 131-132 
+    byte     hv214       1: 133-134 
+    byte     hv215       1: 135-136 
+    byte     hv216       1: 137-138 
+    byte     hv217       1: 139-139 
+    byte     hv218       1: 140-141 
+    byte     hv219       1: 142-142 
+    byte     hv220       1: 143-144 
+    byte     hv221       1: 145-145 
+    byte     hv225       1: 146-146 
+    byte     hv226       1: 147-148 
+    byte     hv227       1: 149-149 
+    byte     hv228       1: 150-150 
+    byte     hv235       1: 151-151 
+    byte     hv238       1: 152-153 
+    byte     hv243a      1: 154-154 
+    byte     hv243b      1: 155-155 
+    byte     hv243c      1: 156-156 
+    byte     hv243d      1: 157-157 
+    byte     hv244       1: 158-158 
+    int      hv245       1: 159-161 
+    byte     hv246       1: 162-162 
+    byte     hv246a      1: 163-164 
+    byte     hv246b      1: 165-166 
+    byte     hv246c      1: 167-168 
+    byte     hv246d      1: 169-170 
+    byte     hv246e      1: 171-172 
+    byte     hv246f      1: 173-174 
+    byte     hv246g      1: 175-176 
+    byte     hv246h      1: 177-178 
+    byte     hv246i      1: 179-180 
+    byte     hv246j      1: 181-182 
+    byte     hv246k      1: 183-184 
+    byte     hv247       1: 185-185 
+    byte     hv253       1: 186-186 
+    byte     hv253a      1: 187-187 
+    byte     hv253b      1: 188-188 
+    byte     hv253c      1: 189-189 
+    byte     hv253d      1: 190-190 
+    byte     hv253e      1: 191-191 
+    byte     hv253f      1: 192-192 
+    byte     hv253g      1: 193-193 
+    byte     hv253h      1: 194-194 
+    byte     hv253x      1: 195-195 
+    byte     hv253z      1: 196-196 
+    byte     hv270       1: 197-197 
+    long     hv271       1: 198-205 
+    byte     hml1        1: 206-207 
+    byte     hml1a       1: 208-208 
+    byte     hml2        1: 209-210 
+    byte     shilang     1: 211-211 
+    byte     shrlang     1: 212-212 
+    byte     shtrans     1: 213-213 
+    byte     sh112a      1: 214-215 
+    byte     sh112b      1: 216-217 
+    byte     sh117b      1: 218-219 
+    byte     sh117f      1: 220-221 
+    byte     sh119a      1: 222-223 
+    byte     sh120a      1: 224-224 
+    byte     sh120b      1: 225-226 
+    byte     sh122a      1: 227-227 
+    byte     sh130aa     1: 228-228 
+    byte     sh130ab     1: 229-229 
+    byte     sh130ac     1: 230-230 
+    byte     sh130ad     1: 231-231 
+    byte     sh130ae     1: 232-232 
+    byte     sh130af     1: 233-233 
+    byte     sh130ag     1: 234-234 
+    byte     sh130ah     1: 235-235 
+    byte     sh130ai     1: 236-236 
+    byte     sh130aj     1: 237-237 
+    byte     sh130ax     1: 238-238 
+    byte     sh130d      1: 239-239 
+    byte     sh130c      1: 240-240 
+    int      shdistr     1: 241-243 
+    byte     sh131da     1: 244-244 
+    byte     sh131db     1: 245-245 
+    byte     sh131dc     1: 246-246 
+    byte     sh131dd     1: 247-247 
+    byte     sh131de     1: 248-248 
+    byte     sh131df     1: 249-249 
+    byte     sh131dg     1: 250-250 
+    byte     sh131dh     1: 251-251 
+    byte     sh131dx     1: 252-252 
+    byte     sh131ea     1: 253-253 
+    byte     sh131eb     1: 254-254 
+    byte     sh131ec     1: 255-255 
+    byte     sh131ed     1: 256-256 
+    byte     sh131ee     1: 257-257 
+    byte     sh131ef     1: 258-258 
+    byte     sh131eg     1: 259-259 
+    byte     sh131eh     1: 260-260 
+    byte     sh131ex     1: 261-261 
+    byte     hvidx_01    1: 262-263 
+    byte     hvidx_02    1: 264-265 
+    byte     hvidx_03    1: 266-267 
+    byte     hvidx_04    1: 268-269 
+    byte     hvidx_05    1: 270-271 
+    byte     hvidx_06    1: 272-273 
+    byte     hvidx_07    1: 274-275 
+    byte     hvidx_08    1: 276-277 
+    byte     hvidx_09    1: 278-279 
+    byte     hvidx_10    1: 280-281 
+    byte     hvidx_11    1: 282-283 
+    byte     hvidx_12    1: 284-285 
+    byte     hvidx_13    1: 286-287 
+    byte     hvidx_14    1: 288-289 
+    byte     hvidx_15    1: 290-291 
+    byte     hvidx_16    1: 292-293 
+    byte     hv101_01    1: 294-295 
+    byte     hv101_02    1: 296-297 
+    byte     hv101_03    1: 298-299 
+    byte     hv101_04    1: 300-301 
+    byte     hv101_05    1: 302-303 
+    byte     hv101_06    1: 304-305 
+    byte     hv101_07    1: 306-307 
+    byte     hv101_08    1: 308-309 
+    byte     hv101_09    1: 310-311 
+    byte     hv101_10    1: 312-313 
+    byte     hv101_11    1: 314-315 
+    byte     hv101_12    1: 316-317 
+    byte     hv101_13    1: 318-319 
+    byte     hv101_14    1: 320-321 
+    byte     hv101_15    1: 322-323 
+    byte     hv101_16    1: 324-325 
+    byte     hv102_01    1: 326-326 
+    byte     hv102_02    1: 327-327 
+    byte     hv102_03    1: 328-328 
+    byte     hv102_04    1: 329-329 
+    byte     hv102_05    1: 330-330 
+    byte     hv102_06    1: 331-331 
+    byte     hv102_07    1: 332-332 
+    byte     hv102_08    1: 333-333 
+    byte     hv102_09    1: 334-334 
+    byte     hv102_10    1: 335-335 
+    byte     hv102_11    1: 336-336 
+    byte     hv102_12    1: 337-337 
+    byte     hv102_13    1: 338-338 
+    byte     hv102_14    1: 339-339 
+    byte     hv102_15    1: 340-340 
+    byte     hv102_16    1: 341-341 
+    byte     hv103_01    1: 342-342 
+    byte     hv103_02    1: 343-343 
+    byte     hv103_03    1: 344-344 
+    byte     hv103_04    1: 345-345 
+    byte     hv103_05    1: 346-346 
+    byte     hv103_06    1: 347-347 
+    byte     hv103_07    1: 348-348 
+    byte     hv103_08    1: 349-349 
+    byte     hv103_09    1: 350-350 
+    byte     hv103_10    1: 351-351 
+    byte     hv103_11    1: 352-352 
+    byte     hv103_12    1: 353-353 
+    byte     hv103_13    1: 354-354 
+    byte     hv103_14    1: 355-355 
+    byte     hv103_15    1: 356-356 
+    byte     hv103_16    1: 357-357 
+    byte     hv104_01    1: 358-358 
+    byte     hv104_02    1: 359-359 
+    byte     hv104_03    1: 360-360 
+    byte     hv104_04    1: 361-361 
+    byte     hv104_05    1: 362-362 
+    byte     hv104_06    1: 363-363 
+    byte     hv104_07    1: 364-364 
+    byte     hv104_08    1: 365-365 
+    byte     hv104_09    1: 366-366 
+    byte     hv104_10    1: 367-367 
+    byte     hv104_11    1: 368-368 
+    byte     hv104_12    1: 369-369 
+    byte     hv104_13    1: 370-370 
+    byte     hv104_14    1: 371-371 
+    byte     hv104_15    1: 372-372 
+    byte     hv104_16    1: 373-373 
+    byte     hv105_01    1: 374-375 
+    byte     hv105_02    1: 376-377 
+    byte     hv105_03    1: 378-379 
+    byte     hv105_04    1: 380-381 
+    byte     hv105_05    1: 382-383 
+    byte     hv105_06    1: 384-385 
+    byte     hv105_07    1: 386-387 
+    byte     hv105_08    1: 388-389 
+    byte     hv105_09    1: 390-391 
+    byte     hv105_10    1: 392-393 
+    byte     hv105_11    1: 394-395 
+    byte     hv105_12    1: 396-397 
+    byte     hv105_13    1: 398-399 
+    byte     hv105_14    1: 400-401 
+    byte     hv105_15    1: 402-403 
+    byte     hv105_16    1: 404-405 
+    byte     hv117_01    1: 406-406 
+    byte     hv117_02    1: 407-407 
+    byte     hv117_03    1: 408-408 
+    byte     hv117_04    1: 409-409 
+    byte     hv117_05    1: 410-410 
+    byte     hv117_06    1: 411-411 
+    byte     hv117_07    1: 412-412 
+    byte     hv117_08    1: 413-413 
+    byte     hv117_09    1: 414-414 
+    byte     hv117_10    1: 415-415 
+    byte     hv117_11    1: 416-416 
+    byte     hv117_12    1: 417-417 
+    byte     hv117_13    1: 418-418 
+    byte     hv117_14    1: 419-419 
+    byte     hv117_15    1: 420-420 
+    byte     hv117_16    1: 421-421 
+    byte     hv120_01    1: 422-422 
+    byte     hv120_02    1: 423-423 
+    byte     hv120_03    1: 424-424 
+    byte     hv120_04    1: 425-425 
+    byte     hv120_05    1: 426-426 
+    byte     hv120_06    1: 427-427 
+    byte     hv120_07    1: 428-428 
+    byte     hv120_08    1: 429-429 
+    byte     hv120_09    1: 430-430 
+    byte     hv120_10    1: 431-431 
+    byte     hv120_11    1: 432-432 
+    byte     hv120_12    1: 433-433 
+    byte     hv120_13    1: 434-434 
+    byte     hv120_14    1: 435-435 
+    byte     hv120_15    1: 436-436 
+    byte     hv120_16    1: 437-437 
+    byte     hc0_1       1: 438-439 
+    byte     hc0_2       1: 440-441 
+    byte     hc0_3       1: 442-443 
+    byte     hc0_4       1: 444-445 
+    byte     hc1_1       1: 446-447 
+    byte     hc1_2       1: 448-449 
+    byte     hc1_3       1: 450-451 
+    byte     hc1_4       1: 452-453 
+    byte     hc16_1      1: 454-455 
+    byte     hc16_2      1: 456-457 
+    byte     hc16_3      1: 458-459 
+    byte     hc16_4      1: 460-461 
+    byte     hc17_1      1: 462-463 
+    byte     hc17_2      1: 464-465 
+    byte     hc17_3      1: 466-467 
+    byte     hc17_4      1: 468-469 
+    byte     hc18_1      1: 470-471 
+    byte     hc18_2      1: 472-473 
+    byte     hc18_3      1: 474-475 
+    byte     hc18_4      1: 476-477 
+    int      hc19_1      1: 478-481 
+    int      hc19_2      1: 482-485 
+    int      hc19_3      1: 486-489 
+    int      hc19_4      1: 490-493 
+    byte     hc27_1      1: 494-494 
+    byte     hc27_2      1: 495-495 
+    byte     hc27_3      1: 496-496 
+    byte     hc27_4      1: 497-497 
+    byte     hc30_1      1: 498-499 
+    byte     hc30_2      1: 500-501 
+    byte     hc30_3      1: 502-503 
+    byte     hc30_4      1: 504-505 
+    int      hc31_1      1: 506-509 
+    int      hc31_2      1: 510-513 
+    int      hc31_3      1: 514-517 
+    int      hc31_4      1: 518-521 
+    int      hc32_1      1: 522-525 
+    int      hc32_2      1: 526-529 
+    int      hc32_3      1: 530-533 
+    int      hc32_4      1: 534-537 
+    byte     hc33_1      1: 538-538 
+    byte     hc33_2      1: 539-539 
+    byte     hc33_3      1: 540-540 
+    byte     hc33_4      1: 541-541 
+    byte     hc51_1      1: 542-543 
+    byte     hc51_2      1: 544-545 
+    byte     hc51_3      1: 546-547 
+    byte     hc51_4      1: 548-549 
+    byte     hc52_1      1: 550-550 
+    byte     hc52_2      1: 551-551 
+    byte     hc52_3      1: 552-552 
+    byte     hc52_4      1: 553-553 
+    int      hc53_1      1: 554-556 
+    int      hc53_2      1: 557-559 
+    int      hc53_3      1: 560-562 
+    int      hc53_4      1: 563-565 
+    byte     hc55_1      1: 566-566 
+    byte     hc55_2      1: 567-567 
+    byte     hc55_3      1: 568-568 
+    byte     hc55_4      1: 569-569 
+    int      hc56_1      1: 570-572 
+    int      hc56_2      1: 573-575 
+    int      hc56_3      1: 576-578 
+    int      hc56_4      1: 579-581 
+    byte     hc57_1      1: 582-582 
+    byte     hc57_2      1: 583-583 
+    byte     hc57_3      1: 584-584 
+    byte     hc57_4      1: 585-585 
+    byte     hc58_1      1: 586-586 
+    byte     hc58_2      1: 587-587 
+    byte     hc58_3      1: 588-588 
+    byte     hc58_4      1: 589-589 
+    int      hc60_1      1: 590-592 
+    int      hc60_2      1: 593-595 
+    int      hc60_3      1: 596-598 
+    int      hc60_4      1: 599-601 
+    byte     hc61_1      1: 602-602 
+    byte     hc61_2      1: 603-603 
+    byte     hc61_3      1: 604-604 
+    byte     hc61_4      1: 605-605 
+    byte     hc62_1      1: 606-607 
+    byte     hc62_2      1: 608-609 
+    byte     hc62_3      1: 610-611 
+    byte     hc62_4      1: 612-613 
+    int      hc63_1      1: 614-616 
+    int      hc63_2      1: 617-619 
+    int      hc63_3      1: 620-622 
+    int      hc63_4      1: 623-625 
+    byte     hc64_1      1: 626-627 
+    byte     hc64_2      1: 628-629 
+    byte     hc64_3      1: 630-631 
+    byte     hc64_4      1: 632-633 
+    byte     hc68_1      1: 634-634 
+    byte     hc68_2      1: 635-635 
+    byte     hc68_3      1: 636-636 
+    byte     hc68_4      1: 637-637 
+    byte     sb218a_1    1: 638-638 
+    byte     sb218a_2    1: 639-639 
+    byte     sb218a_3    1: 640-640 
+    byte     sb218a_4    1: 641-641 
+    byte     sb218b_1    1: 642-642 
+    byte     sb218b_2    1: 643-643 
+    byte     sb218b_3    1: 644-644 
+    byte     sb218b_4    1: 645-645 
+    byte     sb218c_1    1: 646-646 
+    byte     sb218c_2    1: 647-647 
+    byte     sb218c_3    1: 648-648 
+    byte     sb218c_4    1: 649-649 
+    byte     sb218d_1    1: 650-650 
+    byte     sb218d_2    1: 651-651 
+    byte     sb218d_3    1: 652-652 
+    byte     sb218d_4    1: 653-653 
+    byte     sb218e_1    1: 654-654 
+    byte     sb218e_2    1: 655-655 
+    byte     sb218e_3    1: 656-656 
+    byte     sb218e_4    1: 657-657 
+    byte     sb218f_1    1: 658-658 
+    byte     sb218f_2    1: 659-659 
+    byte     sb218f_3    1: 660-660 
+    byte     sb218f_4    1: 661-661 
+    byte     sb218g_1    1: 662-662 
+    byte     sb218g_2    1: 663-663 
+    byte     sb218g_3    1: 664-664 
+    byte     sb218g_4    1: 665-665 
+    byte     sb218h_1    1: 666-666 
+    byte     sb218h_2    1: 667-667 
+    byte     sb218h_3    1: 668-668 
+    byte     sb218h_4    1: 669-669 
+    byte     sb218y_1    1: 670-670 
+    byte     sb218y_2    1: 671-671 
+    byte     sb218y_3    1: 672-672 
+    byte     sb218y_4    1: 673-673 
+    byte     sb221_1     1: 674-674 
+    byte     sb221_2     1: 675-675 
+    byte     sb221_3     1: 676-676 
+    byte     sb221_4     1: 677-677 
+    byte     sb225_1     1: 678-678 
+    byte     sb225_2     1: 679-679 
+    byte     sb225_3     1: 680-680 
+    byte     sb225_4     1: 681-681 
+    byte     sb228_1     1: 682-682 
+    byte     sb228_2     1: 683-683 
+    byte     sb228_3     1: 684-684 
+    byte     sb228_4     1: 685-685 
+    byte     hmlidx_1    1: 686-687 
+    byte     hmlidx_2    1: 688-689 
+    byte     hmlidx_3    1: 690-691 
+    byte     hmlidx_4    1: 692-693 
+    byte     hmlidx_5    1: 694-695 
+    byte     hmlidx_6    1: 696-697 
+    byte     hmlidx_7    1: 698-699 
+    byte     hml3_1      1: 700-700 
+    byte     hml3_2      1: 701-701 
+    byte     hml3_3      1: 702-702 
+    byte     hml3_4      1: 703-703 
+    byte     hml3_5      1: 704-704 
+    byte     hml3_6      1: 705-705 
+    byte     hml3_7      1: 706-706 
+    byte     hml4_1      1: 707-708 
+    byte     hml4_2      1: 709-710 
+    byte     hml4_3      1: 711-712 
+    byte     hml4_4      1: 713-714 
+    byte     hml4_5      1: 715-716 
+    byte     hml4_6      1: 717-718 
+    byte     hml4_7      1: 719-720 
+    byte     hml5_1      1: 721-721 
+    byte     hml5_2      1: 722-722 
+    byte     hml5_3      1: 723-723 
+    byte     hml5_4      1: 724-724 
+    byte     hml5_5      1: 725-725 
+    byte     hml5_6      1: 726-726 
+    byte     hml5_7      1: 727-727 
+    byte     hml6_1      1: 728-728 
+    byte     hml6_2      1: 729-729 
+    byte     hml6_3      1: 730-730 
+    byte     hml6_4      1: 731-731 
+    byte     hml6_5      1: 732-732 
+    byte     hml6_6      1: 733-733 
+    byte     hml6_7      1: 734-734 
+    byte     hml7_1      1: 735-736 
+    byte     hml7_2      1: 737-738 
+    byte     hml7_3      1: 739-740 
+    byte     hml7_4      1: 741-742 
+    byte     hml7_5      1: 743-744 
+    byte     hml7_6      1: 745-746 
+    byte     hml7_7      1: 747-748 
+    byte     hml8_1      1: 749-749 
+    byte     hml8_2      1: 750-750 
+    byte     hml8_3      1: 751-751 
+    byte     hml8_4      1: 752-752 
+    byte     hml8_5      1: 753-753 
+    byte     hml8_6      1: 754-754 
+    byte     hml8_7      1: 755-755 
+    byte     hml9_1      1: 756-757 
+    byte     hml9_2      1: 758-759 
+    byte     hml9_3      1: 760-761 
+    byte     hml9_4      1: 762-763 
+    byte     hml9_5      1: 764-765 
+    byte     hml9_6      1: 766-767 
+    byte     hml9_7      1: 768-769 
+    byte     hml10_1     1: 770-770 
+    byte     hml10_2     1: 771-771 
+    byte     hml10_3     1: 772-772 
+    byte     hml10_4     1: 773-773 
+    byte     hml10_5     1: 774-774 
+    byte     hml10_6     1: 775-775 
+    byte     hml10_7     1: 776-776 
+    byte     hml11_1     1: 777-777 
+    byte     hml11_2     1: 778-778 
+    byte     hml11_3     1: 779-779 
+    byte     hml11_4     1: 780-780 
+    byte     hml11_5     1: 781-781 
+    byte     hml11_6     1: 782-782 
+    byte     hml11_7     1: 783-783 
+    byte     hml21_1     1: 784-784 
+    byte     hml21_2     1: 785-785 
+    byte     hml21_3     1: 786-786 
+    byte     hml21_4     1: 787-787 
+    byte     hml21_5     1: 788-788 
+    byte     hml21_6     1: 789-789 
+    byte     hml21_7     1: 790-790 
+    byte     hmla_1      1: 791-792 
+    byte     hmla_2      1: 793-794 
+    byte     hmla_3      1: 795-796 
+    byte     hmla_4      1: 797-798 
+    byte     hmla_5      1: 799-800 
+    byte     hmla_6      1: 801-802 
+    byte     hmla_7      1: 803-804 
+    byte     hmlb_1      1: 805-806 
+    byte     hmlb_2      1: 807-808 
+    byte     hmlb_3      1: 809-810 
+    byte     hmlb_4      1: 811-812 
+    byte     hmlb_5      1: 813-814 
+    byte     hmlb_6      1: 815-816 
+    byte     hmlb_7      1: 817-818 
+    byte     hmlc_1      1: 819-820 
+    byte     hmlc_2      1: 821-822 
+    byte     hmlc_3      1: 823-824 
+    byte     hmlc_4      1: 825-826 
+    byte     hmlc_5      1: 827-828 
+    byte     hmlc_6      1: 829-830 
+    byte     hmlc_7      1: 831-832 
+    byte     hmld_1      1: 833-834 
+    byte     hmld_2      1: 835-836 
+    byte     hmld_3      1: 837-838 
+    byte     hmld_4      1: 839-840 
+    byte     hmld_5      1: 841-842 
+    byte     hmld_6      1: 843-844 
+    byte     hmld_7      1: 845-846 
+    byte     hmhidx_01    1: 847-848 
+    byte     hmhidx_02    1: 849-850 
+    byte     hmhidx_03    1: 851-852 
+    byte     hmhidx_04    1: 853-854 
+    byte     hmhidx_05    1: 855-856 
+    byte     hmhidx_06    1: 857-858 
+    byte     hmhidx_07    1: 859-860 
+    byte     hmhidx_08    1: 861-862 
+    byte     hmhidx_09    1: 863-864 
+    byte     hmhidx_10    1: 865-866 
+    byte     hmhidx_11    1: 867-868 
+    byte     hmhidx_12    1: 869-870 
+    byte     hmhidx_13    1: 871-872 
+    byte     hmhidx_14    1: 873-874 
+    byte     hmhidx_15    1: 875-876 
+    byte     hmhidx_16    1: 877-878 
+    byte     hml12_01    1: 879-879 
+    byte     hml12_02    1: 880-880 
+    byte     hml12_03    1: 881-881 
+    byte     hml12_04    1: 882-882 
+    byte     hml12_05    1: 883-883 
+    byte     hml12_06    1: 884-884 
+    byte     hml12_07    1: 885-885 
+    byte     hml12_08    1: 886-886 
+    byte     hml12_09    1: 887-887 
+    byte     hml12_10    1: 888-888 
+    byte     hml12_11    1: 889-889 
+    byte     hml12_12    1: 890-890 
+    byte     hml12_13    1: 891-891 
+    byte     hml12_14    1: 892-892 
+    byte     hml12_15    1: 893-893 
+    byte     hml12_16    1: 894-894 
+    byte     hml13_01    1: 895-895 
+    byte     hml13_02    1: 896-896 
+    byte     hml13_03    1: 897-897 
+    byte     hml13_04    1: 898-898 
+    byte     hml13_05    1: 899-899 
+    byte     hml13_06    1: 900-900 
+    byte     hml13_07    1: 901-901 
+    byte     hml13_08    1: 902-902 
+    byte     hml13_09    1: 903-903 
+    byte     hml13_10    1: 904-904 
+    byte     hml13_11    1: 905-905 
+    byte     hml13_12    1: 906-906 
+    byte     hml13_13    1: 907-907 
+    byte     hml13_14    1: 908-908 
+    byte     hml13_15    1: 909-909 
+    byte     hml13_16    1: 910-910 
+    byte     hml14_01    1: 911-911 
+    byte     hml14_02    1: 912-912 
+    byte     hml14_03    1: 913-913 
+    byte     hml14_04    1: 914-914 
+    byte     hml14_05    1: 915-915 
+    byte     hml14_06    1: 916-916 
+    byte     hml14_07    1: 917-917 
+    byte     hml14_08    1: 918-918 
+    byte     hml14_09    1: 919-919 
+    byte     hml14_10    1: 920-920 
+    byte     hml14_11    1: 921-921 
+    byte     hml14_12    1: 922-922 
+    byte     hml14_13    1: 923-923 
+    byte     hml14_14    1: 924-924 
+    byte     hml14_15    1: 925-925 
+    byte     hml14_16    1: 926-926 
+    byte     hml15_01    1: 927-927 
+    byte     hml15_02    1: 928-928 
+    byte     hml15_03    1: 929-929 
+    byte     hml15_04    1: 930-930 
+    byte     hml15_05    1: 931-931 
+    byte     hml15_06    1: 932-932 
+    byte     hml15_07    1: 933-933 
+    byte     hml15_08    1: 934-934 
+    byte     hml15_09    1: 935-935 
+    byte     hml15_10    1: 936-936 
+    byte     hml15_11    1: 937-937 
+    byte     hml15_12    1: 938-938 
+    byte     hml15_13    1: 939-939 
+    byte     hml15_14    1: 940-940 
+    byte     hml15_15    1: 941-941 
+    byte     hml15_16    1: 942-942 
+    byte     hml16_01    1: 943-944 
+    byte     hml16_02    1: 945-946 
+    byte     hml16_03    1: 947-948 
+    byte     hml16_04    1: 949-950 
+    byte     hml16_05    1: 951-952 
+    byte     hml16_06    1: 953-954 
+    byte     hml16_07    1: 955-956 
+    byte     hml16_08    1: 957-958 
+    byte     hml16_09    1: 959-960 
+    byte     hml16_10    1: 961-962 
+    byte     hml16_11    1: 963-964 
+    byte     hml16_12    1: 965-966 
+    byte     hml16_13    1: 967-968 
+    byte     hml16_14    1: 969-970 
+    byte     hml16_15    1: 971-972 
+    byte     hml16_16    1: 973-974 
+    byte     hml16a_01    1: 975-976 
+    byte     hml16a_02    1: 977-978 
+    byte     hml16a_03    1: 979-980 
+    byte     hml16a_04    1: 981-982 
+    byte     hml16a_05    1: 983-984 
+    byte     hml16a_06    1: 985-986 
+    byte     hml16a_07    1: 987-988 
+    byte     hml16a_08    1: 989-990 
+    byte     hml16a_09    1: 991-992 
+    byte     hml16a_10    1: 993-994 
+    byte     hml16a_11    1: 995-996 
+    byte     hml16a_12    1: 997-998 
+    byte     hml16a_13    1: 999-1000
+    byte     hml16a_14    1:1001-1002
+    byte     hml16a_15    1:1003-1004
+    byte     hml16a_16    1:1005-1006
+    byte     hml17_01    1:1007-1007
+    byte     hml17_02    1:1008-1008
+    byte     hml17_03    1:1009-1009
+    byte     hml17_04    1:1010-1010
+    byte     hml17_05    1:1011-1011
+    byte     hml17_06    1:1012-1012
+    byte     hml17_07    1:1013-1013
+    byte     hml17_08    1:1014-1014
+    byte     hml17_09    1:1015-1015
+    byte     hml17_10    1:1016-1016
+    byte     hml17_11    1:1017-1017
+    byte     hml17_12    1:1018-1018
+    byte     hml17_13    1:1019-1019
+    byte     hml17_14    1:1020-1020
+    byte     hml17_15    1:1021-1021
+    byte     hml17_16    1:1022-1022
+    byte     hml18_01    1:1023-1023
+    byte     hml18_02    1:1024-1024
+    byte     hml18_03    1:1025-1025
+    byte     hml18_04    1:1026-1026
+    byte     hml18_05    1:1027-1027
+    byte     hml18_06    1:1028-1028
+    byte     hml18_07    1:1029-1029
+    byte     hml18_08    1:1030-1030
+    byte     hml18_09    1:1031-1031
+    byte     hml18_10    1:1032-1032
+    byte     hml18_11    1:1033-1033
+    byte     hml18_12    1:1034-1034
+    byte     hml18_13    1:1035-1035
+    byte     hml18_14    1:1036-1036
+    byte     hml18_15    1:1037-1037
+    byte     hml18_16    1:1038-1038
+    byte     hml19_01    1:1039-1039
+    byte     hml19_02    1:1040-1040
+    byte     hml19_03    1:1041-1041
+    byte     hml19_04    1:1042-1042
+    byte     hml19_05    1:1043-1043
+    byte     hml19_06    1:1044-1044
+    byte     hml19_07    1:1045-1045
+    byte     hml19_08    1:1046-1046
+    byte     hml19_09    1:1047-1047
+    byte     hml19_10    1:1048-1048
+    byte     hml19_11    1:1049-1049
+    byte     hml19_12    1:1050-1050
+    byte     hml19_13    1:1051-1051
+    byte     hml19_14    1:1052-1052
+    byte     hml19_15    1:1053-1053
+    byte     hml19_16    1:1054-1054
+    byte     hml20_01    1:1055-1055
+    byte     hml20_02    1:1056-1056
+    byte     hml20_03    1:1057-1057
+    byte     hml20_04    1:1058-1058
+    byte     hml20_05    1:1059-1059
+    byte     hml20_06    1:1060-1060
+    byte     hml20_07    1:1061-1061
+    byte     hml20_08    1:1062-1062
+    byte     hml20_09    1:1063-1063
+    byte     hml20_10    1:1064-1064
+    byte     hml20_11    1:1065-1065
+    byte     hml20_12    1:1066-1066
+    byte     hml20_13    1:1067-1067
+    byte     hml20_14    1:1068-1068
+    byte     hml20_15    1:1069-1069
+    byte     hml20_16    1:1070-1070
+    byte     hml30_01    1:1071-1072
+    byte     hml30_02    1:1073-1074
+    byte     hml30_03    1:1075-1076
+    byte     hml30_04    1:1077-1078
+    byte     hml30_05    1:1079-1080
+    byte     hml30_06    1:1081-1082
+    byte     hml30_07    1:1083-1084
+    byte     hml30_08    1:1085-1086
+    byte     hml30_09    1:1087-1088
+    byte     hml30_10    1:1089-1090
+    byte     hml30_11    1:1091-1092
+    byte     hml30_12    1:1093-1094
+    byte     hml30_13    1:1095-1096
+    byte     hml30_14    1:1097-1098
+    byte     hml30_15    1:1099-1100
+    byte     hml30_16    1:1101-1102
+    byte     hml31_01    1:1103-1103
+    byte     hml31_02    1:1104-1104
+    byte     hml31_03    1:1105-1105
+    byte     hml31_04    1:1106-1106
+    byte     hml31_05    1:1107-1107
+    byte     hml31_06    1:1108-1108
+    byte     hml31_07    1:1109-1109
+    byte     hml31_08    1:1110-1110
+    byte     hml31_09    1:1111-1111
+    byte     hml31_10    1:1112-1112
+    byte     hml31_11    1:1113-1113
+    byte     hml31_12    1:1114-1114
+    byte     hml31_13    1:1115-1115
+    byte     hml31_14    1:1116-1116
+    byte     hml31_15    1:1117-1117
+    byte     hml31_16    1:1118-1118
+    byte     hml32_01    1:1119-1119
+    byte     hml32_02    1:1120-1120
+    byte     hml32_03    1:1121-1121
+    byte     hml32_04    1:1122-1122
+    byte     hml32_05    1:1123-1123
+    byte     hml32_06    1:1124-1124
+    byte     hml32_07    1:1125-1125
+    byte     hml32_08    1:1126-1126
+    byte     hml32_09    1:1127-1127
+    byte     hml32_10    1:1128-1128
+    byte     hml32_11    1:1129-1129
+    byte     hml32_12    1:1130-1130
+    byte     hml32_13    1:1131-1131
+    byte     hml32_14    1:1132-1132
+    byte     hml32_15    1:1133-1133
+    byte     hml32_16    1:1134-1134
+    byte     hml32a_01    1:1135-1135
+    byte     hml32a_02    1:1136-1136
+    byte     hml32a_03    1:1137-1137
+    byte     hml32a_04    1:1138-1138
+    byte     hml32a_05    1:1139-1139
+    byte     hml32a_06    1:1140-1140
+    byte     hml32a_07    1:1141-1141
+    byte     hml32a_08    1:1142-1142
+    byte     hml32a_09    1:1143-1143
+    byte     hml32a_10    1:1144-1144
+    byte     hml32a_11    1:1145-1145
+    byte     hml32a_12    1:1146-1146
+    byte     hml32a_13    1:1147-1147
+    byte     hml32a_14    1:1148-1148
+    byte     hml32a_15    1:1149-1149
+    byte     hml32a_16    1:1150-1150
+    byte     hml32b_01    1:1151-1151
+    byte     hml32b_02    1:1152-1152
+    byte     hml32b_03    1:1153-1153
+    byte     hml32b_04    1:1154-1154
+    byte     hml32b_05    1:1155-1155
+    byte     hml32b_06    1:1156-1156
+    byte     hml32b_07    1:1157-1157
+    byte     hml32b_08    1:1158-1158
+    byte     hml32b_09    1:1159-1159
+    byte     hml32b_10    1:1160-1160
+    byte     hml32b_11    1:1161-1161
+    byte     hml32b_12    1:1162-1162
+    byte     hml32b_13    1:1163-1163
+    byte     hml32b_14    1:1164-1164
+    byte     hml32b_15    1:1165-1165
+    byte     hml32b_16    1:1166-1166
+    byte     hml32c_01    1:1167-1167
+    byte     hml32c_02    1:1168-1168
+    byte     hml32c_03    1:1169-1169
+    byte     hml32c_04    1:1170-1170
+    byte     hml32c_05    1:1171-1171
+    byte     hml32c_06    1:1172-1172
+    byte     hml32c_07    1:1173-1173
+    byte     hml32c_08    1:1174-1174
+    byte     hml32c_09    1:1175-1175
+    byte     hml32c_10    1:1176-1176
+    byte     hml32c_11    1:1177-1177
+    byte     hml32c_12    1:1178-1178
+    byte     hml32c_13    1:1179-1179
+    byte     hml32c_14    1:1180-1180
+    byte     hml32c_15    1:1181-1181
+    byte     hml32c_16    1:1182-1182
+    byte     hml32d_01    1:1183-1183
+    byte     hml32d_02    1:1184-1184
+    byte     hml32d_03    1:1185-1185
+    byte     hml32d_04    1:1186-1186
+    byte     hml32d_05    1:1187-1187
+    byte     hml32d_06    1:1188-1188
+    byte     hml32d_07    1:1189-1189
+    byte     hml32d_08    1:1190-1190
+    byte     hml32d_09    1:1191-1191
+    byte     hml32d_10    1:1192-1192
+    byte     hml32d_11    1:1193-1193
+    byte     hml32d_12    1:1194-1194
+    byte     hml32d_13    1:1195-1195
+    byte     hml32d_14    1:1196-1196
+    byte     hml32d_15    1:1197-1197
+    byte     hml32d_16    1:1198-1198
+    byte     hml32e_01    1:1199-1199
+    byte     hml32e_02    1:1200-1200
+    byte     hml32e_03    1:1201-1201
+    byte     hml32e_04    1:1202-1202
+    byte     hml32e_05    1:1203-1203
+    byte     hml32e_06    1:1204-1204
+    byte     hml32e_07    1:1205-1205
+    byte     hml32e_08    1:1206-1206
+    byte     hml32e_09    1:1207-1207
+    byte     hml32e_10    1:1208-1208
+    byte     hml32e_11    1:1209-1209
+    byte     hml32e_12    1:1210-1210
+    byte     hml32e_13    1:1211-1211
+    byte     hml32e_14    1:1212-1212
+    byte     hml32e_15    1:1213-1213
+    byte     hml32e_16    1:1214-1214
+    byte     hml32f_01    1:1215-1215
+    byte     hml32f_02    1:1216-1216
+    byte     hml32f_03    1:1217-1217
+    byte     hml32f_04    1:1218-1218
+    byte     hml32f_05    1:1219-1219
+    byte     hml32f_06    1:1220-1220
+    byte     hml32f_07    1:1221-1221
+    byte     hml32f_08    1:1222-1222
+    byte     hml32f_09    1:1223-1223
+    byte     hml32f_10    1:1224-1224
+    byte     hml32f_11    1:1225-1225
+    byte     hml32f_12    1:1226-1226
+    byte     hml32f_13    1:1227-1227
+    byte     hml32f_14    1:1228-1228
+    byte     hml32f_15    1:1229-1229
+    byte     hml32f_16    1:1230-1230
+    byte     hml32g_01    1:1231-1231
+    byte     hml32g_02    1:1232-1232
+    byte     hml32g_03    1:1233-1233
+    byte     hml32g_04    1:1234-1234
+    byte     hml32g_05    1:1235-1235
+    byte     hml32g_06    1:1236-1236
+    byte     hml32g_07    1:1237-1237
+    byte     hml32g_08    1:1238-1238
+    byte     hml32g_09    1:1239-1239
+    byte     hml32g_10    1:1240-1240
+    byte     hml32g_11    1:1241-1241
+    byte     hml32g_12    1:1242-1242
+    byte     hml32g_13    1:1243-1243
+    byte     hml32g_14    1:1244-1244
+    byte     hml32g_15    1:1245-1245
+    byte     hml32g_16    1:1246-1246
+    byte     hml33_01    1:1247-1247
+    byte     hml33_02    1:1248-1248
+    byte     hml33_03    1:1249-1249
+    byte     hml33_04    1:1250-1250
+    byte     hml33_05    1:1251-1251
+    byte     hml33_06    1:1252-1252
+    byte     hml33_07    1:1253-1253
+    byte     hml33_08    1:1254-1254
+    byte     hml33_09    1:1255-1255
+    byte     hml33_10    1:1256-1256
+    byte     hml33_11    1:1257-1257
+    byte     hml33_12    1:1258-1258
+    byte     hml33_13    1:1259-1259
+    byte     hml33_14    1:1260-1260
+    byte     hml33_15    1:1261-1261
+    byte     hml33_16    1:1262-1262
+    str      hml34_01    1:1263-1267
+    str      hml34_02    1:1268-1272
+    str      hml34_03    1:1273-1277
+    str      hml34_04    1:1278-1282
+    str      hml34_05    1:1283-1287
+    str      hml34_06    1:1288-1292
+    str      hml34_07    1:1293-1297
+    str      hml34_08    1:1298-1302
+    str      hml34_09    1:1303-1307
+    str      hml34_10    1:1308-1312
+    str      hml34_11    1:1313-1317
+    str      hml34_12    1:1318-1322
+    str      hml34_13    1:1323-1327
+    str      hml34_14    1:1328-1332
+    str      hml34_15    1:1333-1337
+    str      hml34_16    1:1338-1342
+    byte     hml35_01    1:1343-1343
+    byte     hml35_02    1:1344-1344
+    byte     hml35_03    1:1345-1345
+    byte     hml35_04    1:1346-1346
+    byte     hml35_05    1:1347-1347
+    byte     hml35_06    1:1348-1348
+    byte     hml35_07    1:1349-1349
+    byte     hml35_08    1:1350-1350
+    byte     hml35_09    1:1351-1351
+    byte     hml35_10    1:1352-1352
+    byte     hml35_11    1:1353-1353
+    byte     hml35_12    1:1354-1354
+    byte     hml35_13    1:1355-1355
+    byte     hml35_14    1:1356-1356
+    byte     hml35_15    1:1357-1357
+    byte     hml35_16    1:1358-1358
+    byte     idxhml_1    1:1359-1360
+    byte     idxhml_2    1:1361-1362
+    byte     idxhml_3    1:1363-1364
+    byte     idxhml_4    1:1365-1366
+    byte     idxhml_5    1:1367-1368
+    byte     idxhml_6    1:1369-1370
+    byte     idxhml_7    1:1371-1372
+    byte     sh123a_1    1:1373-1373
+    byte     sh123a_2    1:1374-1374
+    byte     sh123a_3    1:1375-1375
+    byte     sh123a_4    1:1376-1376
+    byte     sh123a_5    1:1377-1377
+    byte     sh123a_6    1:1378-1378
+    byte     sh123a_7    1:1379-1379
+    byte     sh123b_1    1:1380-1381
+    byte     sh123b_2    1:1382-1383
+    byte     sh123b_3    1:1384-1385
+    byte     sh123b_4    1:1386-1387
+    byte     sh123b_5    1:1388-1389
+    byte     sh123b_6    1:1390-1391
+    byte     sh123b_7    1:1392-1393
+    byte     sh123c_1    1:1394-1394
+    byte     sh123c_2    1:1395-1395
+    byte     sh123c_3    1:1396-1396
+    byte     sh123c_4    1:1397-1397
+    byte     sh123c_5    1:1398-1398
+    byte     sh123c_6    1:1399-1399
+    byte     sh123c_7    1:1400-1400
+    byte     sh123d_1    1:1401-1401
+    byte     sh123d_2    1:1402-1402
+    byte     sh123d_3    1:1403-1403
+    byte     sh123d_4    1:1404-1404
+    byte     sh123d_5    1:1405-1405
+    byte     sh123d_6    1:1406-1406
+    byte     sh123d_7    1:1407-1407
+    byte     sh123e_1    1:1408-1408
+    byte     sh123e_2    1:1409-1409
+    byte     sh123e_3    1:1410-1410
+    byte     sh123e_4    1:1411-1411
+    byte     sh123e_5    1:1412-1412
+    byte     sh123e_6    1:1413-1413
+    byte     sh123e_7    1:1414-1414
+    byte     sh123f_1    1:1415-1415
+    byte     sh123f_2    1:1416-1416
+    byte     sh123f_3    1:1417-1417
+    byte     sh123f_4    1:1418-1418
+    byte     sh123f_5    1:1419-1419
+    byte     sh123f_6    1:1420-1420
+    byte     sh123f_7    1:1421-1421
+    byte     sh125a_1    1:1422-1422
+    byte     sh125a_2    1:1423-1423
+    byte     sh125a_3    1:1424-1424
+    byte     sh125a_4    1:1425-1425
+    byte     sh125a_5    1:1426-1426
+    byte     sh125a_6    1:1427-1427
+    byte     sh125a_7    1:1428-1428
+    byte     sh127a_1    1:1429-1429
+    byte     sh127a_2    1:1430-1430
+    byte     sh127a_3    1:1431-1431
+    byte     sh127a_4    1:1432-1432
+    byte     sh127a_5    1:1433-1433
+    byte     sh127a_6    1:1434-1434
+    byte     sh127a_7    1:1435-1435
+    int      sh127b_1    1:1436-1439
+    int      sh127b_2    1:1440-1443
+    int      sh127b_3    1:1444-1447
+    int      sh127b_4    1:1448-1451
+    int      sh127b_5    1:1452-1455
+    int      sh127b_6    1:1456-1459
+    int      sh127b_7    1:1460-1463
+    byte     sh128_1     1:1464-1465
+    byte     sh128_2     1:1466-1467
+    byte     sh128_3     1:1468-1469
+    byte     sh128_4     1:1470-1471
+    byte     sh128_5     1:1472-1473
+    byte     sh128_6     1:1474-1475
+    byte     sh128_7     1:1476-1477
+    byte     sh128a_1    1:1478-1478
+    byte     sh128a_2    1:1479-1479
+    byte     sh128a_3    1:1480-1480
+    byte     sh128a_4    1:1481-1481
+    byte     sh128a_5    1:1482-1482
+    byte     sh128a_6    1:1483-1483
+    byte     sh128a_7    1:1484-1484
+    int      sh128b_1    1:1485-1488
+    int      sh128b_2    1:1489-1492
+    int      sh128b_3    1:1493-1496
+    int      sh128b_4    1:1497-1500
+    int      sh128b_5    1:1501-1504
+    int      sh128b_6    1:1505-1508
+    int      sh128b_7    1:1509-1512
+}

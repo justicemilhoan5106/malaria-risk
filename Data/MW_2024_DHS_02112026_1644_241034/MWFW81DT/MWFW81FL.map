@@ -1,0 +1,157 @@
+                                                   MWFW81FL                                                   
+                                                MWFW81FL_DICT                                                 
+
+                                             MWFW81FL.DCF                                                     
+                                    Last Modified:  1/13/2026  12:46:45 PM                                    
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+LEVEL_1                       Level 1                                                                         
+  FWRECORD                      Fieldworker record                                               Yes    1   40
+Level: Level 1                                         Record: Fieldworker record
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+FW101             (id) Fieldworker code                                   1    4    N    I    1    0   No  Yes
+                         (record type)                                    0    0   AN    I    1    0   No   No
+FW000                  Country code and phase                             5    3   AN    I    1    0   No   No
+FW102                  Fieldworker region of residence                    8    2    N    I    1    0   No   No
+                               1   Chitipa
+                               2   Karonga
+                               3   Nkhatabay
+                               4   Rumphi
+                               5   Mzimba
+                               6   Likoma
+                               7   Mzuzu City
+                               8   Kasungu
+                               9   Nkhotakota
+                               10  Ntchisi
+                               11  Dowa
+                               12  Salima
+                               13  Lilongwe
+                               14  Mchinji
+                               15  Dedza
+                               16  Ntcheu
+                               17  Lilongwe City
+                               18  Mangochi
+                               19  Machinga
+                               20  Zomba
+                               21  Chiradzulu
+                               22  Blantyre
+                               23  Mwanza
+                               24  Thyolo
+                               25  Mulanje
+                               26  Phalombe
+                               27  Chikwawa
+                               28  Nsanje
+                               29  Balaka
+                               30  Neno
+                               31  Zomba City
+                               32  Blantyre City
+FW103                  Fieldworker type of place of residence            10    1    N    I    1    0   No   No
+                               1  City
+                               2  Town
+                               3  Rural
+FW104                  Fieldworker age                                   11    2    N    I    1    0   No   No
+                               15:65  
+FW105                  Fieldworker sex                                   13    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+FW106                  Fieldworker marital status                        14    1    N    I    1    0   No   No
+                               1  Currently married
+                               2  Living with a man/woman
+                               3  Widowed
+                               4  Divorced
+                               5  Separated
+                               6  Never married or lived with a man/woman
+FW107                  Fieldworker number of living children             15    2    N    I    1    0   No   No
+                               0:24  
+FW108                  Fieldworker ever had a child who died             17    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+FW109                  Highest level of school attended by fieldworker   18    1    N    I    1    0   No   No
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+FW110                  Highest grade/form/year at that level completed   19    2    N    I    1    0   No   No
+                               0     Less than one year at level
+                               1:15  
+FW110A                 Received clinical, medical, or laboratory train   21    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+FW110B                 Current occupational category or qualification?   22    2    N    I    1    0   No   No
+                               1   Medical doctor
+                               2   Assistant medical officer
+                               3   Clinical officer
+                               4   Assistant clinical officer
+                               5   Registered nurse/midwife
+                               6   Enrolled nurse/midwife
+                               7   Nurse assistant/attendant
+                               8   Laboratory scientist
+                               9   Laboratory technologist
+                               10  Laboratory technician
+                               11  Laboratory assistant
+                               95  No technical qualification
+                               96  Other
+FW111                  Fieldworker religion                              24    2    N    I    1    0   No   No
+                               1   Catholic
+                               2   Ccap
+                               3   Anglican
+                               4   Seven days/baptist
+                               5   Pentacostal
+                               6   Other christian
+                               7   Muslim
+                               8   No religion
+                               9   Muslim
+                               96  Other
+FW112                  Fieldworker Ethnicity                             26    2    N    I    1    0   No   No
+                               1   Chewa
+                               2   Tumbuka
+                               3   Lomwe
+                               4   Tonga
+                               5   Yao
+                               6   Sena
+                               7   Nkhonde
+                               8   Ngoni
+                               9   Mang'anja
+                               96  Other
+FW113A                 Chichewa                                          28    1   AN    I    1    0   No   No
+                               A  Chichewa
+FW113B                 English                                           29    1   AN    I    1    0   No   No
+                               B  English
+FW113C                 Yao                                               30    1   AN    I    1    0   No   No
+                               C  Yao
+FW113D                 Tumbuka                                           31    1   AN    I    1    0   No   No
+                               D  Tumbuka
+FW113Y                 No other language                                 32    1   AN    I    1    0   No   No
+                               Y  No other language
+FW114                  Fieldworker's mother tongue/native language       33    2    N    I    1    0   No   No
+                               1   Chichewa
+                               2   English
+                               3   Yao
+                               4   Tumbuka
+                               96  Other
+FW115A                 Has fieldworker ever worked on a DHS prior to t   35    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+FW115B                 Has fieldworker ever worked on an MIS prior to    36    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+FW115C                 Has fieldworker ever worked on any other survey   37    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+FW116                  Was fieldworker working for implementing agency   38    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+FW117                  Is fieldworker a permanent or temporary employe   39    1    N    I    1    0   No   No
+                               1  Permanent
+                               2  Temporary
+FW118                  Does fieldworker has any comments                 40    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

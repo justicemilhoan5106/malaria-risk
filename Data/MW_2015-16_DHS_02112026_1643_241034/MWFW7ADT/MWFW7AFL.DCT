@@ -1,0 +1,26 @@
+infix dictionary using "C:\COUNTRIES\MW7A\MWFW7AFL.DAT" {
+1 lines
+    int      fw101       1:   1-4   
+    str      fw000       1:   5-7   
+    byte     fw102       1:   8-9   
+    byte     fw103       1:  10-10  
+    byte     fw104       1:  11-12  
+    byte     fw105       1:  13-13  
+    byte     fw106       1:  14-14  
+    byte     fw107       1:  15-16  
+    byte     fw108       1:  17-17  
+    byte     fw109       1:  18-18  
+    byte     fw110       1:  19-20  
+    byte     fw111       1:  21-22  
+    byte     fw112       1:  23-24  
+    byte     fw113       1:  25-26  
+    str      fw114a      1:  27-27  
+    str      fw114b      1:  28-28  
+    str      fw114c      1:  29-29  
+    str      fw114x      1:  30-30  
+    str      fw114y      1:  31-31  
+    byte     fw115       1:  32-32  
+    byte     fw116       1:  33-33  
+    byte     fw117       1:  34-34  
+    byte     fw118       1:  35-35  
+}

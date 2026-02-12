@@ -1,0 +1,132 @@
+﻿                                                   MWFW7AFL
+                                                MWFW7AFL_DICT
+
+                                    C:\Countries\MW7A\FWDATA\MWFW7AFL.DCF
+                                    Last Modified:  4/24/2018  10:21:09 AM
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+LEVEL_1                       Level 1
+  FWRECORD                      Fieldworker record                                               Yes    1   35
+Level: Level 1                                         Record: Fieldworker record
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+                         (record type)                                    0    0   AN    I    1    0   No   No
+FW101             (id) Fieldworker code                                   1    4    N    I    1    0   No   No
+FW000                  Country code and phase                             5    3   AN    I    1    0   No   No
+FW102                  Fieldworker region of residence                    8    2    N    I    1    0   No   No
+                               1   Northern
+                               2   Central
+                               3   Southern
+                           (m) 99  Missing
+FW103                  Fieldworker type of place of residence            10    1    N    I    1    0   No   No
+                               1  CIty
+                               2  Town
+                               3  Rural
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW104                  Fieldworker age                                   11    2    N    I    1    0   No   No
+                               15:65  
+                           (m) 99     Missing
+                          (na)        Not applicable
+FW105                  Fieldworker sex                                   13    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW106                  Fieldworker marital status                        14    1    N    I    1    0   No   No
+                               1  Currently married
+                               2  Living with a man/woman
+                               3  Widowed
+                               4  Divorced
+                               5  Separated
+                               6  Never married or lived with a man/woman
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW107                  Fieldworker number of living children             15    2    N    I    1    0   No   No
+                               0:24  
+                           (m) 99    Missing
+                          (na)       Not applicable
+FW108                  Fieldworker ever had a child who died             17    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW109                  Highest level of school attended by fieldworker   18    1    N    I    1    0   No   No
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW110                  Highest grade/form/year at that level completed   19    2    N    I    1    0   No   No
+                               0     Less than one year at level
+                               1:15  
+                           (m) 99    Missing
+                          (na)       Not applicable
+FW111                  Fieldworker religion                              21    2    N    I    1    0   No   No
+                               1   Catholic
+                               2   CCAP
+                               3   Anglican
+                               4   Seventh Day Adventist / Baptist
+                               5   Other Christian
+                               6   Muslin
+                               95  No religion
+                               96  Other
+                           (m) 99  Missing
+                          (na)     Not applicable
+FW112                  Fieldworker ethnicity                             23    2    N    I    1    0   No   No
+                               1   Chewa
+                               2   Tumbuka
+                               3   Lomwe
+                               4   Tonga
+                               5   Yao
+                               6   Sena
+                               7   Nkhonde
+                               8   Ngoni
+                               96  Other
+                           (m) 99  Missing
+                          (na)     Not applicable
+FW113                  Fieldworker mother's tongue/native language       25    2    N    I    1    0   No   No
+                               1   Chichewa
+                               2   Tumbuka
+                               96  Other
+                           (m) 99  Missing
+                          (na)     Not applicable
+FW114A                 English                                           27    1   AN    I    1    0   No   No
+                               A  English
+FW114B                 Chichewa                                          28    1   AN    I    1    0   No   No
+                               B  Chichewa
+FW114C                 Tumbuka                                           29    1   AN    I    1    0   No   No
+                               C  Tumbuka
+FW114X                 Other language                                    30    1   AN    I    1    0   No   No
+                               X  Other language
+FW114Y                 No other language                                 31    1   AN    I    1    0   No   No
+                               Y  No other language
+FW115                  Have fieldworker ever worked on a DHS             32    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW116                  Have fieldworker ever worked on any other surve   33    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW117                  Was fieldworker working for agency at the time    34    1    N    I    1    0   No   No
+                               1  Yes, [Implementing agency 1]
+                               2  Yes, [Implementing agency 2]
+                               3  No
+                           (m) 9  Missing
+                          (na)    Not applicable
+FW118                  Is fieldworker permanent or te temporary employ   35    1    N    I    1    0   No   No
+                               1  Permanent
+                               2  Temporary
+                           (m) 9  Missing
+                          (na)    Not applicable
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

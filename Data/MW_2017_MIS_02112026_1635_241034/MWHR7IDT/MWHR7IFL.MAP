@@ -1,0 +1,1203 @@
+                                                   MWHR7IFL                                                   
+                                                MWHR7IFL_DICT                                                 
+
+                                        MWHR7IFL.DCF                                                          
+                                    Last Modified:  12/14/2018  3:13:15 PM                                    
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+HOUSEHOLD                     HOUSEHOLD                                                                       
+  RECORD1                       RECORD1                                                          Yes    1  2086
+Level: HOUSEHOLD                                       Record: RECORD1
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+HHID              (id) Case Identification                                1   12   AN    I    1    0   No   No
+                         (record type)                                    0    0   AN    I    1    0   No   No
+HV000                  Country code and phase                            13    3   AN    I    1    0   No   No
+HV001                  Cluster number                                    16    6    N    I    1    0   No   No
+HV002                  Household number                                  22    6    N    I    1    0   No   No
+HV003                  Respondent's line number (answering Household q   28    3    N    I    1    0   No   No
+                               0      Incomplete household
+                               1:999  
+HV004                  Ultimate area unit                                31    4    N    I    1    0   No   No
+HV005                  Household sample weight (6 decimals)              35    8    N    I    1    0   No   No
+HV006                  Month of interview                                43    2    N    I    1    0   No   No
+                               1:12  
+HV007                  Year of interview                                 45    4    N    I    1    0   No   No
+                               2015:2025  
+HV008                  Date of interview (CMC)                           49    4    N    I    1    0   No   No
+HV008A                 Date of interview Century Day Code (CDC)          53    5    N    I    1    0   No   No
+HV009                  Number of household members                       58    2    N    I    1    0   No   No
+                               0:90  
+HV010                  Number of eligible women in household             60    2    N    I    1    0   No   No
+                               0:20  
+HV011                  NA - Number of eligible men in household          62    2    N    I    1    0   No   No
+                               0:20  
+HV012                  Number of de jure members                         64    2    N    I    1    0   No   No
+                               0:90  
+HV013                  Number of de facto members                        66    2    N    I    1    0   No   No
+                               0:90  
+HV014                  Number of children 5 and under (de jure)          68    2    N    I    1    0   No   No
+                               0:20  
+HV015                  Result of household interview                     70    1    N    I    1    0   No   No
+                               1  Completed
+                               2  No Household member/no competent member at home
+                               3  Entire Household absent for extended period of time
+                               4  Postponed
+                               5  Refused
+                               6  Dwelling vacant or address not a dwelling
+                               7  Dwelling destroyed
+                               8  Dwelling not found
+                               9  Other
+HV016                  Day of interview                                  71    2    N    I    1    0   No   No
+                               1:31  
+HV017                  Number of visits                                  73    1    N    I    1    0   No   No
+                               1:8  
+                           (m) 9    Missing
+HV018                  Interviewer identification                        74    5    N    I    1    0   No   No
+HV019                  NA - Keyer identification                         79    3    N    I    1    0   No   No
+HV020                  Ever-married sample                               82    1    N    I    1    0   No   No
+                               0  All woman sample
+                               1  Ever married sample
+HV021                  Primary sampling unit                             83    4    N    I    1    0   No   No
+HV022                  Sample strata for sampling errors                 87    4    N    I    1    0   No   No
+                               1  North, urban
+                               2  North, rural
+                               3  Central, urban
+                               4  Central, rural
+                               5  South, urban
+                               6  South, rural
+HV023                  Stratification used in sample design              91    2    N    I    1    0   No   No
+                               1  North, urban
+                               2  North, rural
+                               3  Central, urban
+                               4  Central, rural
+                               5  South, urban
+                               6  South, rural
+HV024                  Region                                            93    2    N    I    1    0   No   No
+                               1  North
+                               2  Central
+                               3  South
+HV025                  Type of place of residence                        95    1    N    I    1    0   No   No
+                               1  Urban
+                               2  Rural
+HV026                  NA - Place of residence                           96    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  Small city
+                               2  Town
+                               3  Countryside
+                           (m) 9  Missing
+HV027                  NA - Household selected for male interview        97    1    N    I    1    0   No   No
+                               0  Not selected
+                               1  Men's survey
+                               2  Husband's survey
+HV028                  NA - Household weight for male subsample (6 dec   98    8    N    I    1    0   No   No
+HV030                  Field supervisor                                 106    5    N    I    1    0   No   No
+HV031                  NA - Field editor                                111    5    N    I    1    0   No   No
+HV032                  NA - Office editor                               116    3    N    I    1    0   No   No
+HV035                  Number of eligible children for height and weig  119    2    N    I    1    0   No   No
+                               0:20  
+HV040                  Cluster altitude in meters                       121    4    N    I    1    0   No   No
+                           (m) 9999  Missing
+HV041                  NA - Total adults measured                       125    2    N    I    1    0   No   No
+                               0:20  
+HV042                  Household selected for hemoglobin                127    1    N    I    1    0   No   No
+                               0  Not selected
+                               1  Selected
+HV045A                 Language of questionnaire                        128    3    N    I    1    0   No   No
+                               1  English
+                               2  Chichewa
+                               3  Tumbuka
+                               6  Other
+HV045B                 Language of interview                            131    3    N    I    1    0   No   No
+                               1  English
+                               2  Chichewa
+                               3  Tumbuka
+                               6  Other
+HV045C                 Native language of respondent                    134    3    N    I    1    0   No   No
+                               1  English
+                               2  Chichewa
+                               3  Tumbuka
+                               6  Other
+HV046                  Translator used                                  137    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+HV801                  Time interview started (hhmm - 24 hour clock)    138    4    N    I    1    0   No   No
+                               500:2330  
+                           (m) 9999      Missing
+HV802                  Time interview ended (hhmm - 24 hour clock)      142    4    N    I    1    0   No   No
+                               500:2330  
+                           (m) 9999      Missing
+HV803                  Length of interview in minutes                   146    2    N    I    1    0   No   No
+                               0:94  
+                               95    95+
+                               96    2+ visits
+                               97    Inconsistent
+                           (m) 99    Missing
+HV804                  Number of visits for biomarker                   148    1    N    I    1    0   No   No
+                               1:8  
+                           (m) 9    Missing
+HV807D                 Day of biomarker visit                           149    2    N    I    1    0   No   No
+                               1:31  
+HV807M                 Month of biomarker visit                         151    2    N    I    1    0   No   No
+                               1:12  
+HV807Y                 Year of biomarker visit                          153    4    N    I    1    0   No   No
+                               2015:2025  
+HV807C                 Date of biomarker (CMC)                          157    4    N    I    1    0   No   No
+HV807A                 Date of biomarker Century Day Code (CDC)         161    5    N    I    1    0   No   No
+HV201                  Source of drinking water                         166    2    N    I    1    0   No   No
+                               10  PIPED WATER
+                               11  Piped into dwelling
+                               12  Piped to yard/plot
+                               13  Piped to neighbor
+                               14  Public tap/standpipe
+                               20  TUBE WELL WATER
+                               21  Tube well or borehole
+                               30  DUG WELL (OPEN/PROTECTED)
+                               31  Protected well
+                               32  Unprotected well
+                               40  SURFACE FROM SPRING
+                               41  Protected spring
+                               42  Unprotected spring
+                               43  River/dam/lake/ponds/stream/canal/irrigation channel
+                               51  Rainwater
+                               61  Tanker truck
+                               62  Cart with small tank
+                               71  Bottled water
+                               72  Water sachets
+                               96  Other
+                           (m) 99  Missing
+HV202                  NA - Source of non-drinking water                168    2    N    I    1    0   No   No
+                               10  PIPED WATER
+                               11  Piped into dwelling
+                               12  Piped to yard/plot
+                               13  Piped to neighbor
+                               14  Public tap/standpipe
+                               20  TUBE WELL WATER
+                               21  Tube well or borehole
+                               30  DUG WELL (OPEN/PROTECTED)
+                               31  Protected well
+                               32  Unprotected well
+                               40  SURFACE FROM SPRING
+                               41  Protected spring
+                               42  Unprotected spring
+                               43  River/dam/lake/ponds/stream/canal/irrigation channel
+                               51  Rainwater
+                               61  Tanker truck
+                               62  Cart with small tank
+                               71  Bottled water
+                               96  Other
+                           (m) 99  Missing
+HV201A                 NA - Water not available for at least a day las  170    1    N    I    1    0   No   No
+                               0  No, not interrupted for a full day
+                               1  Yes, interrupted for a full day or more
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+HV204                  Time to get to water source (minutes)            171    3    N    I    1    0   No   No
+                               0:500  
+                               996    On premises
+                               998    Don't know
+                           (m) 999    Missing
+                          (na)        Not applicable
+HV205                  Type of toilet facility                          174    2    N    I    1    0   No   No
+                               10  FLUSH TOILET
+                               11  Flush to piped sewer system
+                               12  Flush to septic tank
+                               13  Flush to pit latrine
+                               14  Flush to somewhere else
+                               15  Flush, don't know where
+                               20  PIT TOILET LATRINE
+                               21  Ventilated Improved Pit latrine (VIP)
+                               22  Pit latrine with slab
+                               23  Pit latrine without slab/open pit
+                               30  NO FACILITY
+                               31  No facility/bush/field
+                               41  Composting toilet
+                               42  Bucket toilet
+                               43  Hanging toilet/latrine
+                               96  Other
+                           (m) 99  Missing
+HV206                  Has electricity                                  176    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV207                  Has radio                                        177    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV208                  Has television                                   178    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV209                  Has refrigerator                                 179    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV210                  Has bicycle                                      180    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV211                  Has motorcycle/scooter                           181    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV212                  Has car/truck                                    182    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV213                  Main floor material                              183    2    N    I    1    0   No   No
+                               11  Earth/sand
+                               12  Dung
+                               21  Wood planks
+                               22  Palm/bamboo
+                               31  Parquet or polished wood
+                               32  Vinyl or asphalt strips
+                               33  Ceramic tiles
+                               34  Cement
+                               35  Carpet
+                               96  Other
+HV214                  Main wall material                               185    2    N    I    1    0   No   No
+                               11  No walls
+                               12  Cane/palm/trunks
+                               13  Dirt
+                               21  Bamboo with mud
+                               22  Stone with mud
+                               23  Uncovered adobe
+                               24  Plywood
+                               25  Cardboard
+                               26  Reused wood
+                               31  Cement
+                               32  Stone with lime/cement
+                               33  Bricks
+                               34  Cement blocks
+                               35  Covered adobe
+                               36  Wood planks/shingles
+                               96  Other
+HV215                  Main roof material                               187    2    N    I    1    0   No   No
+                               11  No roof
+                               12  Thatch/palm leaf
+                               13  Sod
+                               21  Rustic mat
+                               22  Palm/bamboo
+                               23  Wood planks
+                               24  Cardboard
+                               31  Metal
+                               32  Wood
+                               33  Calamine/cement fiber
+                               34  Ceramic tiles
+                               35  Cement
+                               36  Roofing shingles
+                               96  Other
+HV216                  Number of rooms used for sleeping                189    2    N    I    1    0   No   No
+                               0:24  
+                           (m) 99    Missing
+HV217                  Relationship structure                           191    1    N    I    1    0   No   No
+                               0  No adults
+                               1  One adult
+                               2  Two adults, opposite sex
+                               3  Two adults, same sex
+                               4  Three+ related adults
+                               5  Unrelated adults
+HV218                  Line number of head of household                 192    2    N    I    1    0   No   No
+                               1:90  
+HV219                  Sex of head of household                         194    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+                           (m) 9  Missing
+HV220                  Age of head of household                         195    2    N    I    1    0   No   No
+                               0:96  
+                               97    97+
+                               98    Don't know
+                           (m) 99    Missing
+HV221                  Has telephone (land-line)                        197    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV225                  Share toilet with other households               198    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV226                  Type of cooking fuel                             199    2    N    I    1    0   No   No
+                               1   Electricity
+                               2   LPG
+                               3   Natural gas
+                               4   Biogas
+                               5   Kerosene
+                               6   Coal, lignite
+                               7   Charcoal
+                               8   Wood
+                               9   Straw/shrubs/grass
+                               10  Agricultural crop
+                               11  Animal dung
+                               95  No food cooked in house
+                               96  Other
+                           (m) 99  Missing
+HV227                  Has mosquito bed net for sleeping                201    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV228                  Children under 5 slept under mosquito bed net l  202    1    N    I    1    0   No   No
+                               0  No
+                               1  All children
+                               2  Some children
+                               3  No net in household
+                           (m) 9  Missing
+                          (na)    Not applicable
+HV235                  Location of source for water                     203    1    N    I    1    0   No   No
+                               1  In own dwelling
+                               2  In own yard/plot
+                               3  Elsewhere
+                           (m) 9  Missing
+                          (na)    Not applicable
+HV238                  Number of households sharing toilet              204    2    N    I    1    0   No   No
+                               2:9  
+                               95   10 or more households
+                               98   Don't know
+                           (m) 99   Missing
+                          (na)      Not applicable
+HV243A                 Has mobile telephone                             206    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV243B                 Has watch                                        207    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV243C                 Has animal-drawn cart                            208    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV243D                 Has boat with a motor                            209    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV243E                 Has a computer                                   210    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV244                  Owns land usable for agriculture                 211    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV245                  Hectares of agricultural land (1 decimal)        212    3    N    I    1    0   No   No
+                               0:949  
+                               950    95 or more
+                               998    Unknown
+                           (m) 999    Missing
+                          (na)        Not applicable
+HV246                  Owns livestock, herds or farm animals            215    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV246A                 Owns cattle                                      216    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246B                 Owns cows/ bulls                                 218    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246C                 Owns horses/ donkeys/ mules                      220    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246D                 Owns goats                                       222    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246E                 Owns sheep                                       224    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246F                 Owns chickens/poultry                            226    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246G                 Owns pigs                                        228    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246H                 Owns rabbits                                     230    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246I                 NA - Owns CS                                     232    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246J                 NA - Owns CS                                     234    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV246K                 NA - Owns CS                                     236    2    N    I    1    0   No   No
+                               0     None
+                               1:94  
+                               95    95 or more
+                               98    Unknown
+                           (m) 99    Missing
+                          (na)       Not applicable
+HV247                  Has bank account                                 238    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV270                  Wealth index combined                            239    1    N    I    1    0   No   No
+                               1  Poorest
+                               2  Poorer
+                               3  Middle
+                               4  Richer
+                               5  Richest
+HV271                  Wealth index factor score combined (5 decimals)  240    8    N    I    1    0   No   No
+HV270A                 Wealth index for urban/rural                     248    1    N    I    1    0   No   No
+                               1  Poorest
+                               2  Poorer
+                               3  Middle
+                               4  Richer
+                               5  Richest
+HV271A                 Wealth index factor score for urban/rural (5 de  249    8    N    I    1    0   No   No
+HML1                   Number of mosquito bed nets                      257    2    N    I    1    0   No   No
+                               0:97  
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+HML1A                  Number of mosquito bed nets with specific infor  259    1    N    I    1    0   No   No
+                               0:7  
+                          (na)      Not applicable
+HML2                   Number of children under mosquito bed net previ  260    2    N    I    1    0   No   No
+                               0:50  
+                           (m) 99    Missing
+                          (na)       Not applicable
+SH109A                 Number of separate rooms in household            262    2    N    I    1    0   No  Yes
+                               0   Rooms
+                               1   Rooms
+                               2   Rooms
+                               3   Rooms
+                               4   Rooms
+                               5   Rooms
+                               6   Rooms
+                               7   Rooms
+                               8   Rooms
+                               9   Rooms
+                               10  Rooms
+                               11  Rooms
+                               12  Rooms
+                               13  Rooms
+                               14  Rooms
+                               15  Rooms
+                               16  Rooms
+                               17  Rooms
+                               18  Rooms
+                               19  Rooms
+                               20  Rooms
+                               21  Rooms
+                               22  Rooms
+                               23  Rooms
+                               24  Rooms
+SH109B                 Number of separate sleeping places               264    2    N    I    1    0   No  Yes
+                               0   Places
+                               1   Places
+                               2   Places
+                               3   Places
+                               4   Places
+                               5   Places
+                               6   Places
+                               7   Places
+                               8   Places
+                               9   Places
+                               10  Places
+                               11  Places
+                               12  Places
+                               13  Places
+                               14  Places
+                               15  Places
+                               16  Places
+                               17  Places
+                               18  Places
+                               19  Places
+                               20  Places
+                               21  Places
+                               22  Places
+                               23  Places
+                               24  Places
+SH114G                 Koloboyi                                         266    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+SH114H                 Paraffin lamp                                    267    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+SH114I                 Bed with a mattress                              268    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+SH114J                 Torch                                            269    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+SH114K                 Sofa set                                         270    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+SH134                  Ever sold or given away a mosquito net           271    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+SH135                  Preferred color of mosquito net                  272    1    N    I    1    0   No  Yes
+                               1  Blue
+                               2  Green
+                               3  Red
+                               4  White
+                               5  Black
+                               6  Other
+                               8  DK/no preference
+SH136                  Preferred shape of mosquito net                  273    1    N    I    1    0   No  Yes
+                               1  Conical
+                               2  Rectangular
+                               8  DK/No preference
+SH137A                 Reason for preference of conical-shaped net: ea  274    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137B                 Reason for preference of conical-shaped net: ea  275    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137C                 Reason for preference of conical-shaped net: ea  276    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137D                 Reason for preference of conical-shaped net: be  277    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137E                 Reason for preference of conical-shaped net: ta  278    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137F                 Reason for preference of conical-shaped net: mo  279    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137G                 Reason for preference of conical-shaped net: lo  280    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137H                 Reason for preference of conical-shaped net: st  281    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH137X                 Reason for preference of conical-shaped net: ot  282    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138A                 Reason for preference of rectangular-shaped net  283    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138B                 Reason for preference of rectangular-shaped net  284    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138C                 Reason for preference of rectangular-shaped net  285    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138D                 Reason for preference of rectangular-shaped net  286    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138E                 Reason for preference of rectangular-shaped net  287    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138F                 Reason for preference of rectangular-shaped net  288    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138G                 Reason for preference of rectangular-shaped net  289    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138H                 Reason for preference of rectangular-shaped net  290    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SH138X                 Reason for preference of rectangular-shaped net  291    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+IDXH4                  Index to Household Schedule                      292    2    N    I   17    0   No   No
+                               1:90  
+SH06AD                 Day of birth                                     326    2    N    I   17    0   No   No
+                               1:31  
+                               98    Don't know
+SH06AM                 Month of birth                                   360    2    N    I   17    0   No   No
+                               1   January
+                               2   February
+                               3   March
+                               4   April
+                               5   May
+                               6   June
+                               7   July
+                               8   August
+                               9   September
+                               10  October
+                               11  November
+                               12  December
+                               98  DK month
+SH06AY                 Year of birth                                    394    4    N    I   17    0   No   No
+                               1900:2017  
+                               9998       Don't know
+HVIDX                  Line number                                      462    2    N    I   17    0   No   No
+                               1:90  
+HV101                  Relationship to head                             496    2    N    I   17    0   No   No
+                               1   Head
+                               2   Wife or husband
+                               3   Son/daughter
+                               4   Son/daughter-in-law
+                               5   Grandchild
+                               6   Parent
+                               7   Parent-in-law
+                               8   Brother/sister
+                               9   Co-spouse
+                               10  Other relative
+                               11  Adopted/foster child
+                               12  Not related
+                               13  Niece/nephew by blood
+                               14  Niece/nephew by marriage
+                               98  Don't know
+                           (m) 99  Missing
+HV102                  Usual resident                                   530    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV103                  Slept last night                                 547    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HV104                  Sex of household member                          564    1    N    I   17    0   No   No
+                               1  Male
+                               2  Female
+                           (m) 9  Missing
+HV105                  Age of household members                         581    2    N    I   17    0   No   No
+                               0:94  
+                               95    95+
+                               98    Don't know
+                           (m) 99    Missing
+HV117                  Eligibility for female interview                 615    1    N    I   17    0   No   No
+                               0  Not eligible
+                               1  Eligible
+                          (na)    Not applicable
+HV118                  NA - Eligibility for male interview              632    1    N    I   17    0   No   No
+                               0  Not eligible
+                               1  Eligible
+                          (na)    Not applicable
+HV120                  Children eligibility for height/weight and hemo  649    1    N    I   17    0   No   No
+                               0  Not eligible
+                               1  Eligible
+                          (na)    Not applicable
+HC0                    Index to Household Schedule                      666    2    N    I    5    0   No   No
+                               1:90  
+HC1                    Child's age in months                            676    2    N    I    5    0   No   No
+                               0:60  
+HC1A                   Child's age in days                              686    5    N    I    5    0   No   No
+                               0:2500  
+HC16                   Day of birth                                     711    2    N    I    5    0   No   No
+                               1:31  
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+HC17                   Date measured (day)                              721    2    N    I    5    0   No   No
+                               1:31  
+                          (na)       Not applicable
+HC18                   Date measured (month)                            731    2    N    I    5    0   No   No
+                               1:12  
+                          (na)       Not applicable
+HC19                   Date measured (year)                             741    4    N    I    5    0   No   No
+                               2015:2025  
+                          (na)            Not applicable
+HC20                   Century Day Code (CDC) of measurement            761    5    N    I    5    0   No   No
+HC21                   NA - Fieldworker measurer code                   786    5    N    I    5    0   No   No
+HC27                   Sex                                              811    1    N    I    5    0   No   No
+                               1  Male
+                               2  Female
+                           (m) 9  Missing
+HC30                   Month of birth                                   816    2    N    I    5    0   No   No
+                               1:12  
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+HC31                   Year of birth                                    826    4    N    I    5    0   No   No
+                               2012:2025  
+                               9997       Inconsistent
+                               9998       Don't know
+                           (m) 9999       Missing
+                          (na)            Not applicable
+HC32                   Date of birth (CMC)                              846    4    N    I    5    0   No   No
+HC32A                  Century Day Code (CDC) of birth                  866    5    N    I    5    0   No   No
+HC33                   Completeness of HC32 information                 891    1    N    I    5    0   No   No
+                               0  Month, year and day
+                               1  Month and year - information complete
+                               2  Month and age - year imputed
+                               3  Year and age - month imputed
+                               5  Year - age/month imputed
+                               6  Age - year/month imputed
+                               7  Month - age/year imputed
+                               8  None - all imputed
+                          (na)    Not applicable
+HC51                   Line number of parent/caretaker                  896    2    N    I    5    0   No   No
+                               0     Not in household
+                               1:50  
+                           (m) 99    Missing
+                          (na)       Not applicable
+HC52                   Read consent statement - hemoglobin              906    1    N    I    5    0   No   No
+                               1  Granted
+                               2  Refused
+                               3  Not present/other
+                           (m) 9  Missing
+                          (na)    Not applicable
+HC53                   Hemoglobin level (g/dl - 1 decimal)              911    3    N    I    5    0   No   No
+                               10:990  
+                               994     Not present
+                               995     Refused
+                               996     Other
+                           (m) 999     Missing
+                          (na)         Not applicable
+HC55                   Result of measurement - hemoglobin               926    1    N    I    5    0   No   No
+                               0  Measured
+                               3  Not present/other
+                               4  Refused
+                               6  Other
+                           (m) 9  Missing
+                          (na)    Not applicable
+HC56                   Hemoglobin level adjusted for altitude (g/dl -   931    3    N    I    5    0   No   No
+                               39:187  
+                               997     Inconsistent
+                           (m) 999     Missing
+                          (na)         Not applicable
+HC57                   Anemia level                                     946    1    N    I    5    0   No   No
+                               1  Severe
+                               2  Moderate
+                               3  Mild
+                               4  Not anemic
+                           (m) 9  Missing
+                          (na)    Not applicable
+HC58                   NA - Agrees to referral - anemia                 951    1    N    I    5    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+HC60                   Mother's line number (woman's questionnaire)     956    3    N    I    5    0   No   No
+                               1:50  
+                               993   Mother not de facto
+                               994   Incomplete woman's interview
+                               995   Not in household
+                           (m) 999   Missing
+                          (na)       Not applicable
+HC61                   Mother's highest educational level               971    1    N    I    5    0   No   No
+                               0  No education
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+                               8  Don't know
+                           (m) 9  Missing
+HC62                   Mother's highest year of education               976    2    N    I    5    0   No   No
+                               0:8  
+                               98   Don't know
+                           (m) 99   Missing
+                          (na)      Not applicable
+HC63                   Preceding birth interval (months)                986    3    N    I    5    0   No   No
+                           (m) 999  Missing
+                          (na)      Not applicable
+HC64                   Birth order number                              1001    2    N    I    5    0   No   No
+                               1:20  
+                           (m) 99    Missing
+HC68                   Mother's highest educational level (for prelimi 1011    1    N    I    5    0   No   No
+                               0  No education
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+HMLIDX                 Mosquito Bed Net Designation Number             1016    2    N    I    7    0   No   No
+HML3                   Net observed by interviewer                     1030    1    N    I    7    0   No   No
+                               1  Observed hanging
+                               2  Observed not hanging/packaged
+                               3  Not observed
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML4                   Months ago net obtained                         1037    2    N    I    7    0   No   No
+                               0:36  
+                               96    More than 3 years ago
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+HML5                   NA - Net treated with insecticide when bought   1051    1    N    I    7    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML6                   Net treatment status                            1058    1    N    I    7    0   No   No
+                               0  Not pretreated
+                               1  Pretreated, permanent treatment
+                               2  Pretreated, requiring future treatment
+                               3  Not pretreated, came with kit and treated at home
+                               4  Pretreated, treatment type not known
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML7                   Brand of net                                    1065    2    N    I    7    0   No   No
+                               11  Dawaplus
+                               12  Duranet
+                               13  Interceptor
+                               14  Lifenet
+                               15  Magnet
+                               16  Olyset
+                               17  Olyset plus
+                               18  Permanet 2.0
+                               19  Permanet 3.0
+                               20  Royal sentry
+                               21  Yorkool
+                               26  Other/Don't know brand (LLIN)
+                               96  Other brand
+                               98  DK brand
+                           (m) 99  Missing
+                          (na)     Not applicable
+HML8                   NA - Net treated since receiving                1079    1    N    I    7    0   No   No
+                               0  No
+                               1  Yes
+                               2  Permanent/LLIN net
+                               8  Not sure
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML9                   NA - Time since last re-treatment (months)      1086    2    N    I    7    0   No   No
+                               0:36  
+                               95    25+ months ago
+                               96    More than 3 years ago
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+HML10                  Insecticide-Treated Net (ITN)                   1100    1    N    I    7    0   No   No
+                               0  No, don't know
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML11                  Number of persons who slept under this net      1107    1    N    I    7    0   No   No
+                               0:4  
+                               5    5+
+                           (m) 9    Missing
+                          (na)      Not applicable
+HML21                  Someone slept under this net last night         1114    1    N    I    7    0   No   No
+                               0  No
+                               1  Yes
+                               8  Not sure (DK)
+                           (m) 9  Missing
+                          (na)    Not applicable
+HMLA                   Line number of person who slept in this net     1121    2    N    I    7    0   No   No
+                               0     No one
+                               1:50  
+                           (m) 99    Missing
+                          (na)       Not applicable
+HMLB                   Line number of person who slept in this net     1135    2    N    I    7    0   No   No
+                               1:50  
+                           (m) 99    Missing
+                          (na)       Not applicable
+HMLC                   Line number of person who slept in this net     1149    2    N    I    7    0   No   No
+                               1:50  
+                           (m) 99    Missing
+                          (na)       Not applicable
+HMLD                   Line number of person who slept in this net     1163    2    N    I    7    0   No   No
+                               1:50  
+                          (na)       Not applicable
+HMLE                   NA - Line number of person who slept in this ne 1177    2    N    I    7    0   No   No
+                               1:50  
+                          (na)       Not applicable
+HML22                  Obtained net from campaign, antenatal or immuni 1191    1    N    I    7    0   No   No
+                               0  No
+                               1  Yes, 2015-16 Mass Campaign
+                               2  Yes, antenatal care
+                               3  Yes, immunization visit
+                               4  Yes, at birth
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML23                  Place where net was obtained                    1198    2    N    I    7    0   No   No
+                               11  Government hospital
+                               12  Government health center
+                               13  Government health post
+                               21  Private health facility
+                               30  Other sources
+                               31  Pharmacy
+                               32  Shop/market
+                               33  CHW
+                               34  Religious institution
+                               35  School
+                               36  Workplace
+                               37  CHAM / mission
+                               38  Relative / friends
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+                          (na)     Not applicable
+SH121A                 Holes in mosquito net                           1212    1    N    I    7    0   No   No
+                               0  No
+                               1  Yes
+SH121B                 Observed color of mosquito net                  1219    2    N    I    7    0   No  Yes
+                               1   Green
+                               2   Dark blue
+                               3   Light blue
+                               4   Red
+                               5   Black
+                               6   White
+                               96  Other
+SH121C                 Observed shape of mosquito net                  1233    1    N    I    7    0   No  Yes
+                               1  Conical
+                               2  Rectangular
+                               6  Other
+SH121D                 Net altered to a conical net                    1240    1    N    I    7    0   No   No
+                               0  No
+                               1  Yes
+                               3  Not sure
+SH121E                 Number of nets used to make a conical net       1247    1    N    I    7    0   No   No
+                               1  One net
+                               2  Two nets
+                               3  Three or more nets
+HMHIDX                 Index to Household Schedule                     1254    2    N    I   17    0   No   No
+                               1:90  
+HML12                  Type of Mosquito Bed Net(s) person slept under  1288    1    N    I   17    0   No   No
+                               0  Did not sleep under a net
+                               1  Only treated (ITN) nets
+                               2  Both treated (ITN) and untreated nets
+                               3  Only untreated nets
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML13                  Net Designation Number (HMLIDX) for 1st net per 1305    1    N    I   17    0   No   No
+                               0    Did not sleep under net
+                               1:7  
+                          (na)      Not applicable
+HML14                  Net Designation Number (HMLIDX) for 2nd net per 1322    1    N    I   17    0   No   No
+                               1:7  
+                          (na)      Not applicable
+HML15                  NA - Net Designation Number (HMLIDX) for 3rd ne 1339    1    N    I   17    0   No   No
+                               1:7  
+                          (na)      Not applicable
+HML16                  Corrected age from Individual file              1356    2    N    I   17    0   No   No
+                               0:96  
+                               97    97+
+                               98    Don't know
+                           (m) 99    Missing
+HML16A                 Age in months (for children)                    1390    2    N    I   17    0   No   No
+HML17                  Flag for age from Individual file               1424    1    N    I   17    0   No   No
+                               0  No data from Individual file
+                               1  Month and year - information complete
+                               2  Month and age - year imputed
+                               3  Year and age - month imputed
+                               4  Year and age - year ignored
+                               5  Year - age/month imputed
+                               6  Age - year/month imputed
+                               7  Month - age/year imputed
+                               8  None - all imputed
+                          (na)    Not applicable
+HML18                  Pregnancy status from Individual file           1441    1    N    I   17    0   No   No
+                               0  Not pregnant, don't know
+                               1  Pregnant
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML19                  Person slept under an ever-treated net          1458    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+HML20                  Person slept under an LLIN net                  1475    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+HML30                  NA - Line number of parent/caretaker (for malar 1492    2    N    I   17    0   No   No
+                               0     Not in household
+                               1:50  
+                          (na)       Not applicable
+HML31                  Read consent statement for malaria              1526    1    N    I   17    0   No   No
+                               1  Granted
+                               2  Parent/other responsible refused
+                               3  Respondent refused
+                               4  Adult/parent not present
+                               5  Minor not present
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32                  Final result of malaria from blood smear test   1543    1    N    I   17    0   No   No
+                               0  Negative
+                               1  Positive
+                               6  Test undetermined
+                               7  Sample not found in lab database
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32A                 Presence of species: falciparum (Pf)            1560    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32B                 Presence of species: malariae (Pm)              1577    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32C                 Presence of species: ovale (Po)                 1594    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32D                 Presence of species: vivax (Pv)                 1611    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32E                 Presence of species: CS                         1628    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32F                 NA - Presence of species: CS                    1645    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML32G                 NA - Presence of species: CS                    1662    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML33                  Result of malaria measurement                   1679    1    N    I   17    0   No   No
+                               0  Measured
+                               3  Not present
+                               4  Refused
+                               6  Other
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML34                  Bar code for blood smear sample                 1696    5   AN    I   17    0   No   No
+                               99993  Sample damaged/insufficient/not found in lab
+                               99994  Not present
+                               99995  Refused
+                               99996  Other
+                               ?      Missing
+HML35                  Result of malaria rapid test                    1781    1    N    I   17    0   No   No
+                               0  Negative
+                               1  Positive
+                               6  Other
+                           (m) 9  Missing
+                          (na)    Not applicable
+HML36                  Fieldworker measurer code for malaria           1798    5    N    I   17    0   No   No
+SB114                  Result code of malaria RDT                      1883    1    N    I   17    0   No   No
+                               1  Tested
+                               2  Not present
+                               3  Refused
+                               6  Other
+SB115                  Result of malaria rapid test                    1900    1    N    I   17    0   No   No
+                               1  Positive, Pf
+                               2  Positive, PAN
+                               3  Positive, Pf and PAN
+                               4  Negative
+                               6  Other
+SB118A                 Illness or symptoms: extreme weakness           1917    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118B                 Illness or symptoms: heart problems             1934    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118C                 Illness or symptoms: loss of consciousness      1951    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118D                 Illness or symptoms: rapid breathing            1968    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118E                 Illness or symptoms: seizures                   1985    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118F                 Illness or symptoms: bleeding                   2002    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118G                 Illness or symptoms: jaundice or yellow skin    2019    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB118H                 Illness or symptoms: dark urine                 2036    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB121                  Taken ACT for malaria treatment in the past two 2053    1    N    I   17    0   No   No
+                               0  No
+                               1  Yes
+SB125                  Accepted medicine                               2070    1    N    I   17    0   No   No
+                               1  Accepted medicine
+                               2  Refused
+                               6  Other
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

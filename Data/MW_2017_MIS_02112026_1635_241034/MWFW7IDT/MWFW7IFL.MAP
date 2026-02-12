@@ -1,0 +1,136 @@
+﻿                                                   MWFW7IFL
+                                                MWFW7IFL_DICT
+
+                                    C:\Countries\MW7Q\FWDATA\MWFW7IFL.DCF
+                                     Last Modified:  2/9/2018  2:11:55 PM
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+LEVEL_1                       Level 1
+  FWRECORD                      Fieldworker record                                               Yes    1   46
+Level: Level 1                                         Record: Fieldworker record
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+                         (record type)                                    0    0   AN    I    1    0   No   No
+FW101             (id) Fieldworker code                                   1    4    N    I    1    0   No   No
+FW000                  Country code and phase                             5    3   AN    I    1    0   No   No
+FW102                  Fieldworker region of residence                    8    2    N    I    1    0   No   No
+                               1  Northern
+                               2  Central
+                               3  Southern
+FW103                  Fieldworker type of place of residence            10    1    N    I    1    0   No   No
+                               1  CIty
+                               2  Town
+                               3  Rural
+                          (na)    Not applicable
+FW104                  Fieldworker age                                   11    2    N    I    1    0   No   No
+                               15:65  
+                          (na)        Not applicable
+FW105                  Fieldworker sex                                   13    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+                          (na)    Not applicable
+FW106                  Fieldworker marital status                        14    1    N    I    1    0   No   No
+                               1  Currently married
+                               2  Living with a man/woman
+                               3  Widowed
+                               4  Divorced
+                               5  Separated
+                               6  Never married or lived with a man/woman
+                          (na)    Not applicable
+FW107                  Fieldworker number of living children             15    2    N    I    1    0   No   No
+                               0:24  
+                          (na)       Not applicable
+FW108                  Fieldworker ever had a child who died             17    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                          (na)    Not applicable
+FW109                  Highest level of school attended by fieldworker   18    1    N    I    1    0   No   No
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+                          (na)    Not applicable
+FW110                  Highest grade/form/year at that level completed   19    2    N    I    1    0   No   No
+                               0    Less than one year at level
+                               1:8  
+                          (na)      Not applicable
+FW111                  Fieldworker religion                              21    2    N    I    1    0   No   No
+                               1   Catholic
+                               2   CCAP
+                               3   Anglican
+                               4   Seventh day advent./baptist
+                               5   Other Christian
+                               6   Muslim
+                               95  No religion
+                               96  Other
+FW112                  Fieldworker ethnicity                             23    3    N    I    1    0   No   No
+                               1   Chewa
+                               2   Tumbuka
+                               3   Lomwe
+                               4   Tonga
+                               5   Yao
+                               6   Sena
+                               7   Nkhonde
+                               8   Ngoni
+                               96  Other
+FW113A                 Chewa                                             26    1   AN    I    1    0   No   No
+                               A  Chewa
+FW113B                 Tumbuka                                           27    1   AN    I    1    0   No   No
+                               B  Tumbuka
+FW113C                 English                                           28    1   AN    I    1    0   No   No
+                               C  English
+FW113D                 Language D                                        29    1   AN    I    1    0   No   No
+                               D  Language D
+FW113E                 Language E                                        30    1   AN    I    1    0   No   No
+                               E  Language E
+FW113F                 Language F                                        31    1   AN    I    1    0   No   No
+                               F  Language F
+FW113G                 Language G                                        32    1   AN    I    1    0   No   No
+                               G  Language G
+FW113H                 Language H                                        33    1   AN    I    1    0   No   No
+                               H  Language H
+FW113I                 Language I                                        34    1   AN    I    1    0   No   No
+                               I  Language I
+FW113J                 Language J                                        35    1   AN    I    1    0   No   No
+                               J  Language J
+FW113K                 Language K                                        36    1   AN    I    1    0   No   No
+                               K  Language K
+FW113L                 Language L                                        37    1   AN    I    1    0   No   No
+                               L  Language L
+FW113M                 Language M                                        38    1   AN    I    1    0   No   No
+                               M  Language M
+FW113X                 Other language                                    39    1   AN    I    1    0   No   No
+                               X  Other language
+FW113Y                 No other language                                 40    1   AN    I    1    0   No   No
+                               Y  No other language
+FW114                  Fieldworker's mother tongue/native language       41    2    N    I    1    0   No   No
+                               1   Chewa
+                               2   Tumbuka
+                               96  Other
+                          (na)     Not applicable
+FW115                  Has fieldworker ever worked on a DHS              43    1    N    I    1    0   No   No
+                               1  Yes, MIS
+                               2  Yes, DHS
+                               3  Yes, MIS and DHS
+                               4  No
+                          (na)    Not applicable
+FW116                  Has fieldworker ever worked on any other survey   44    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                          (na)    Not applicable
+FW117                  Was fieldworker working for agency at the time    45    1    N    I    1    0   No   No
+                               1  Yes, NMCP
+                               2  Yes, other MOH
+                               3  No
+                          (na)    Not applicable
+FW118                  Is fieldworker permanent or te temporary employ   46    1    N    I    1    0   No   No
+                               1  Permanent
+                               2  Temporary
+                          (na)    Not applicable
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

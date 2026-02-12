@@ -1,0 +1,2270 @@
+                                                   MWKR72FL                                                   
+                                                MWKR72FL_DICT                                                 
+
+                                        MWKR72FL.DCF                                                          
+                                    Last Modified:  8/27/2020  2:22:53 PM                                     
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+HOUSEHOLD                     HOUSEHOLD                                                                       
+  RECORD1                       RECORD1                                                          Yes    1  618
+Level: HOUSEHOLD                                       Record: RECORD1
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+CASEID            (id) Case Identification                                1   15   AN    I    1    0   No   No
+HIDX              (id) Index to birth history                            16    1    N    I    1    0   No   No
+                               1:6  
+                         (record type)                                    0    0   AN    I    1    0   No   No
+V000                   Country code and phase                            17    3   AN    I    1    0   No   No
+V001                   Cluster number                                    20    8    N    I    1    0   No   No
+V002                   Household number                                  28    4    N    I    1    0   No   No
+V003                   Respondent's line number                          32    3    N    I    1    0   No   No
+V004                   Ultimate area unit                                35    4    N    I    1    0   No   No
+V005                   Women's individual sample weight (6 decimals)     39    8    N    I    1    0   No   No
+V006                   Month of interview                                47    2    N    I    1    0   No   No
+                               1:12  
+V007                   Year of interview                                 49    4    N    I    1    0   No   No
+                               2010:2015  
+V008                   Date of interview (CMC)                           53    4    N    I    1    0   No   No
+V009                   Respondent's month of birth                       57    2    N    I    1    0   No   No
+                               1:12  
+                          (na)       Not applicable
+V010                   Respondent's year of birth                        59    4    N    I    1    0   No   No
+                               1964:1999  
+                          (na)            Not applicable
+V011                   Date of birth (CMC)                               63    4    N    I    1    0   No   No
+V012                   Respondent's current age                          67    2    N    I    1    0   No   No
+                               15:49  
+                          (na)        Not applicable
+V013                   Age in 5-year groups                              69    1    N    I    1    0   No   No
+                               1  15-19
+                               2  20-24
+                               3  25-29
+                               4  30-34
+                               5  35-39
+                               6  40-44
+                               7  45-49
+                          (na)    Not applicable
+V014                   Completeness of age information                   70    1    N    I    1    0   No   No
+                               1  Month and year - information complete
+                               2  Month and age - year imputed
+                               3  Year and age - month imputed
+                               4  Year and age - year ignored
+                               5  Year - age/month imputed
+                               6  Age - year/month imputed
+                               7  Month - age/year imputed
+                               8  None - all imputed
+                          (na)    Not applicable
+V015                   Result of individual interview                    71    1    N    I    1    0   No   No
+                               1  Completed
+                               2  Not at home
+                               3  Postponed
+                               4  Refused
+                               5  Partially completed
+                               6  Respondent incapacitated
+                               7  Other
+V016                   Day of interview                                  72    2    N    I    1    0   No   No
+                               1:31  
+V019A                  Number of calendar columns                        74    1    N    I    1    0   No   No
+                               0    No calendar
+                               1:9  
+                          (na)      Not applicable
+V020                   Ever-married sample                               75    1    N    I    1    0   No   No
+                               0  All woman sample
+                               1  Ever married sample
+V021                   Primary sampling unit                             76    4    N    I    1    0   No   No
+V022                   Sample strata for sampling errors                 80    4    N    I    1    0   No   No
+                               1   Chitipa-rural
+                               2   Chitipa-urban
+                               3   Karonga-rural
+                               4   Karonga-urban
+                               5   Nkhatabay-rural
+                               6   Rumphi-rural
+                               7   Rumphi-urban
+                               8   Mzimba-rural
+                               9   Mzuzu City-urban
+                               10  Kasungu-rural
+                               11  Kasungu-urban
+                               12  Nkhota kota-rural
+                               13  Nkhota kota-urban
+                               14  Ntchisi-rural
+                               15  Dowa-rural
+                               16  Salima-rural
+                               17  Salima-urban
+                               18  Lilongwe-rural
+                               19  Mchinji-rural
+                               20  Dedza-rural
+                               21  Dedza-urban
+                               22  Ntcheu-rural
+                               23  Lilongwe City-urban
+                               24  Mangochi-rural
+                               25  Mangochi-urban
+                               26  Machinga-rural
+                               27  Machinga-urban
+                               28  Zomba-rural
+                               29  Chiradzulu-rural
+                               30  Blantyre-rural
+                               31  Thyolo-rural
+                               32  Mulanje-rural
+                               33  Phalombe-rural
+                               34  Chikwawa-rural
+                               35  Chikwawa-urban
+                               36  Nsanje-rural
+                               37  Balaka-rural
+                               38  Zomba City-uban
+                               39  Blantyre City-urban
+V023                   Stratification used in sample design              84    2    N    I    1    0   No   No
+                               1   Chitipa-rural
+                               2   Chitipa-urban
+                               3   Karonga-rural
+                               4   Karonga-urban
+                               5   Nkhatabay-rural
+                               6   Rumphi-rural
+                               7   Rumphi-urban
+                               8   Mzimba-rural
+                               9   Mzuzu City-urban
+                               10  Kasungu-rural
+                               11  Kasungu-urban
+                               12  Nkhota kota-rural
+                               13  Nkhota kota-urban
+                               14  Ntchisi-rural
+                               15  Dowa-rural
+                               16  Salima-rural
+                               17  Salima-urban
+                               18  Lilongwe-rural
+                               19  Mchinji-rural
+                               20  Dedza-rural
+                               21  Dedza-urban
+                               22  Ntcheu-rural
+                               23  Lilongwe City-urban
+                               24  Mangochi-rural
+                               25  Mangochi-urban
+                               26  Machinga-rural
+                               27  Machinga-urban
+                               28  Zomba-rural
+                               29  Chiradzulu-rural
+                               30  Blantyre-rural
+                               31  Thyolo-rural
+                               32  Mulanje-rural
+                               33  Phalombe-rural
+                               34  Chikwawa-rural
+                               35  Chikwawa-urban
+                               36  Nsanje-rural
+                               37  Balaka-rural
+                               38  Zomba City-uban
+                               39  Blantyre City-urban
+V024                   Region                                            86    2    N    I    1    0   No   No
+                               1  Northern
+                               2  Central
+                               3  Southern
+V025                   Type of place of residence                        88    1    N    I    1    0   No   No
+                               1  Urban
+                               2  Rural
+V026                   NA - De facto place of residence                  89    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  Small city
+                               2  Town
+                               3  Countryside
+                           (m) 9  Missing
+V027                   Number of visits                                  90    1    N    I    1    0   No   No
+                               1:8  
+                           (m) 9    Missing
+V028                   Interviewer identification                        91    3    N    I    1    0   No   No
+                           (m) 999  Missing
+V029                   NA - Keyer identification                         94    2    N    I    1    0   No   No
+                           (m) 99  Missing
+V030                   Field supervisor                                  96    3    N    I    1    0   No   No
+                           (m) 999  Missing
+                          (na)      Not applicable
+V031                   NA - Field editor                                 99    3    N    I    1    0   No   No
+                           (m) 999  Missing
+                          (na)      Not applicable
+V032                   NA - Office editor                               102    2    N    I    1    0   No   No
+                           (m) 99  Missing
+                          (na)     Not applicable
+V034                   NA - Line number of husband                      104    2    N    I    1    0   No   No
+                               0     Husband not in household
+                               1:90  
+                           (m) 99    Missing
+                          (na)       Not applicable
+V040                   Cluster altitude in meters                       106    4    N    I    1    0   No   No
+                           (m) 9999  Missing
+V042                   Household selected for hemoglobin                110    1    N    I    1    0   No   No
+                               0  Not selected
+                               1  Selected
+                          (na)    Not applicable
+V044                   NA - Selected for Domestic Violence module       111    1    N    I    1    0   No   No
+                               0  Woman not selected
+                               1  Woman selected and interviewed
+                               2  Woman selected, but privacy not possible
+                               3  Woman selected, but not interviewed
+                          (na)    Not applicable
+V101                   Region                                           112    2    N    I    1    0   No   No
+                               1  Northern
+                               2  Central
+                               3  Southern
+V102                   Type of place of residence                       114    1    N    I    1    0   No   No
+                               1  Urban
+                               2  Rural
+V106                   Highest educational level                        115    1    N    I    1    0   No   No
+                               0  No education
+                               1  Primary
+                               2  Secondary
+                               3  Higher
+                           (m) 9  Missing
+V107                   Highest year of education                        116    2    N    I    1    0   No   No
+                               0     No years completed at level V106
+                               1:15  
+                           (m) 99    Missing
+                          (na)       Not applicable
+V113                   Source of drinking water                         118    2    N    I    1    0   No   No
+                               10  PIPED WATER
+                               11  Piped into dwelling
+                               12  Piped to yard/plot
+                               13  Public tap/standpipe
+                               20  TUBE WELL WATER
+                               21  Tube well or borehole
+                               30  DUG WELL (OPEN/PROTECTED)
+                               31  Protected well
+                               32  Unprotected well
+                               40  SURFACE WATER
+                               41  Protected spring
+                               42  Unprotected spring
+                               43  River/dam/lake/ponds/stream/canal/irrigation channel
+                               51  Rainwater
+                               61  Tanker truck
+                               62  Cart with small tank
+                               71  Bottled water
+                               96  Other
+                               97  Not a dejure resident
+                           (m) 99  Missing
+V115                   Time to get to water source                      120    3    N    I    1    0   No   No
+                               0:900  
+                               996    On premises
+                               997    Not a dejure resident
+                               998    Don't know
+                           (m) 999    Missing
+                          (na)        Not applicable
+V116                   Type of toilet facility                          123    2    N    I    1    0   No   No
+                               10  FLUSH TOILET
+                               11  Flush to piped sewer system
+                               12  Flush to septic tank
+                               13  Flush to pit latrine
+                               14  Flush to somewhere else
+                               15  Flush, don't know where
+                               20  PIT TOILET LATRINE
+                               21  Ventilated Improved Pit latrine (VIP)
+                               22  Pit latrine with slab
+                               23  Pit latrine without slab/open pit
+                               30  NO FACILITY
+                               31  No facility/bush/field
+                               41  Composting toilet
+                               42  Bucket toilet
+                               43  Hanging toilet/latrine
+                               96  Other
+                               97  Not a dejure resident
+                           (m) 99  Missing
+V119                   Household has: electricity                       125    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V120                   Household has: radio                             126    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V121                   Household has: television                        127    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V122                   Household has: refrigerator                      128    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V123                   Household has: bicycle                           129    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V124                   Household has: motorcycle/scooter                130    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V125                   Household has: car/truck                         131    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V127                   Main floor material                              132    2    N    I    1    0   No   No
+                               10  NATURAL
+                               11  Earth, sand
+                               12  Dung
+                               20  RUDIMENTARY
+                               21  Wood planks
+                               22  Palm, bamboo
+                               23  Broken bricks
+                               30  FINISHED
+                               31  Parquet, polished wood
+                               32  Vinyl, asphalt strips
+                               33  Ceramic tiles
+                               34  Cement
+                               35  Carpet
+                               96  Other
+                               97  Not a dejure resident
+                           (m) 99  Missing
+V128                   Main wall material                               134    2    N    I    1    0   No   No
+                               10  NATURAL
+                               11  No walls
+                               12  Cane / palm / trunks
+                               13  Dirt
+                               20  RUDIMENTARY
+                               21  Bamboo/tree trunks with mud
+                               22  Stone with mud
+                               23  Plywood
+                               24  Cardboard
+                               25  Reused wood
+                               30  FINISHED
+                               31  Cement
+                               32  Stone with lime / cement
+                               33  Burnt bricks
+                               34  Unburnt bricks
+                               35  Cement blocks
+                               36  Wood planks / shingles
+                               96  Other
+                               97  Not a dejure resident
+                           (m) 99  Missing
+V129                   Main roof material                               136    2    N    I    1    0   No   No
+                               10  NATURAL
+                               11  No roof
+                               12  Thatch / palm leaf
+                               20  RUDIMENTARY
+                               21  Rustic mat
+                               22  Palm / bamboo / grass
+                               23  Wood planks
+                               24  Cardboard
+                               30  FINISHED
+                               31  Iron sheets
+                               32  Wood
+                               33  Calamine / cement fiber
+                               34  Ceramic tiles
+                               35  Cement
+                               36  Roofing shingles
+                               96  Other
+                               97  Not a dejure resident
+                           (m) 99  Missing
+V130                   Religion                                         138    2    N    I    1    0   No   No
+                               1   Catholic
+                               2   CCAP
+                               3   Anglican
+                               4   Seventh day advent./ Baptist
+                               5   Other christian
+                               6   Muslim
+                               7   No religion
+                               96  Other
+                           (m) 99  Missing
+V131                   Ethnicity                                        140    3    N    I    1    0   No   No
+                               1    Chewa
+                               2    Tumbuka
+                               3    Lomwe
+                               4    Tonga
+                               5    Yao
+                               6    Sena
+                               7    Nkhonde
+                               8    Ngoni
+                               996  Other
+                           (m) 999  Missing
+V133                   Education in single years                        143    2    N    I    1    0   No   No
+                               0:20  
+                               97    Inconsistent
+                           (m) 99    Missing
+V134                   NA - De facto place of residence                 145    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  Small city
+                               2  Town
+                               3  Countryside
+                           (m) 9  Missing
+V135                   Usual resident or visitor                        146    1    N    I    1    0   No   No
+                               1  Usual resident
+                               2  Visitor
+                           (m) 9  Missing
+V136                   Number of household members (listed)             147    2    N    I    1    0   No   No
+V137                   Number of children 5 and under in household (de  149    2    N    I    1    0   No   No
+V138                   Number of eligible women in household (de facto  151    2    N    I    1    0   No   No
+V139                   De jure region of residence                      153    2    N    I    1    0   No   No
+                               0   Abroad
+                               1   Northern
+                               2   Central
+                               3   Southern
+                               97  Not dejure resident
+                           (m) 99  Missing
+V140                   De jure type of place of residence               155    1    N    I    1    0   No   No
+                               0  Abroad
+                               1  Urban
+                               2  Rural
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V141                   NA - De jure place of residence                  156    1    N    I    1    0   No   No
+                               0  Capital, large city
+                               1  City
+                               2  Town
+                               3  Countryside
+                               4  Abroad
+                               7  Not a dejure resident
+                           (m) 9  Missing
+V149                   Educational attainment                           157    1    N    I    1    0   No   No
+                               0  No education
+                               1  Incomplete primary
+                               2  Complete primary
+                               3  Incomplete secondary
+                               4  Complete secondary
+                               5  Higher
+                           (m) 9  Missing
+V150                   Relationship to household head                   158    2    N    I    1    0   No   No
+                               1   Head
+                               2   Wife or husband
+                               3   Son/daughter
+                               4   Son/daughter-in-law
+                               5   Grandchild
+                               6   Parent
+                               7   Parent-in-law
+                               8   Brother/sister
+                               9   Co-spouse
+                               10  Other relative
+                               11  Adopted/foster child
+                               12  Not related
+                               13  Niece/nephew by blood
+                               14  Niece/nephew by marriage
+                               98  Don't know
+                           (m) 99  Missing
+V151                   Sex of household head                            160    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+V152                   Age of household head                            161    2    N    I    1    0   No   No
+                               0:96  
+                               97    97+
+                               98    Don't know
+                           (m) 99    Missing
+V153                   Household has: telephone (land-line)             163    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+AWFACTT                All woman factor - total                         164    5    N    I    1    0   No   No
+                          (na)        Not applicable
+AWFACTU                All woman factor - urban/rural                   169    5    N    I    1    0   No   No
+                          (na)        Not applicable
+AWFACTR                All woman factor - regional                      174    5    N    I    1    0   No   No
+                          (na)        Not applicable
+AWFACTE                All woman factor - educational                   179    5    N    I    1    0   No   No
+                          (na)        Not applicable
+AWFACTW                All woman factor - wealth index                  184    5    N    I    1    0   No   No
+                          (na)        Not applicable
+V155                   Literacy                                         189    1    N    I    1    0   No   No
+                               0  Cannot read at all
+                               1  Able to read only parts of sentence
+                               2  Able to read whole sentence
+                               3  No card with required language
+                               4  Blind/visually impaired
+                           (m) 9  Missing
+V160                   Toilet facilities shared with other households   190    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               7  Not a dejure resident
+                           (m) 9  Missing
+                          (na)    Not applicable
+V161                   Type of cooking fuel                             191    2    N    I    1    0   No   No
+                               1   Electricity
+                               2   LPG/ natural gas
+                               4   Biogas
+                               5   Kerosene
+                               6   Coal, lignite
+                               7   Charcoal
+                               8   Wood
+                               9   Straw/shrubs/grass
+                               11  Animal dung
+                               95  No food cooked in house
+                               96  Other
+                               97  Not a dejure resident
+                           (m) 99  Missing
+V190                   Wealth index                                     193    1    N    I    1    0   No   No
+                               1  Poorest
+                               2  Poorer
+                               3  Middle
+                               4  Richer
+                               5  Richest
+                          (na)    Not applicable
+V191                   Wealth index factor score (5 decimals)           194    8    N    I    1    0   No   No
+                          (na)           Not applicable
+ML101                  Type of mosquito bed net(s) slept under last ni  202    1    N    I    1    0   No   No
+                               0  No net
+                               1  Only treated nets
+                               2  Both treated and untreated nets
+                               3  Only untreated nets
+                           (m) 9  Missing
+                          (na)    Not applicable
+V201                   Total children ever born                         203    2    N    I    1    0   No   No
+                               0:20  
+V202                   Sons at home                                     205    2    N    I    1    0   No   No
+                               0:20  
+V203                   Daughters at home                                207    2    N    I    1    0   No   No
+                               0:20  
+V204                   Sons elsewhere                                   209    2    N    I    1    0   No   No
+                               0:20  
+V205                   Daughters elsewhere                              211    2    N    I    1    0   No   No
+                               0:20  
+V206                   Sons who have died                               213    2    N    I    1    0   No   No
+                               0:20  
+V207                   Daughters who have died                          215    2    N    I    1    0   No   No
+                               0:20  
+V208                   Births in last five years                        217    1    N    I    1    0   No   No
+                               0    No births
+                               1:6  
+V209                   Births in past year                              218    1    N    I    1    0   No   No
+                               0    No births
+                               1:4  
+V210                   Births in month of interview                     219    1    N    I    1    0   No   No
+                               0:4  
+V213                   Currently pregnant                               220    1    N    I    1    0   No   No
+                               0  No or unsure
+                               1  Yes
+V214                   Duration of current pregnancy                    221    2    N    I    1    0   No   No
+                               1:10  
+                          (na)       Not applicable
+V218                   Number of living children                        223    2    N    I    1    0   No   No
+                               0:20  
+V219                   Living children + current pregnancy              225    2    N    I    1    0   No   No
+                               0:20  
+V220                   Living children + current pregnancy (grouped)    227    1    N    I    1    0   No   No
+                               0:5  
+                               6    6+
+V222                   Last birth to interview (months)                 228    3    N    I    1    0   No   No
+                          (na)      Not applicable
+V223                   Completeness of current pregnancy information    231    1    N    I    1    0   No   No
+                               7  Month - exact date
+                               8  None - date placed
+                          (na)    Not applicable
+V224                   Entries in birth history                         232    2    N    I    1    0   No   No
+                               0:20  
+V237                   Birth between last and interview                 234    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+V238                   Births in last three years                       235    1    N    I    1    0   No   No
+                               0:4  
+V417                   Entries in maternity table                       236    1    N    I    1    0   No   No
+                               0:6  
+V418                   Entries in health table                          237    1    N    I    1    0   No   No
+                               0:6  
+V419                   Entries in height/weight table                   238    1    N    I    1    0   No   No
+                               0:6  
+V459                   Have mosquito bed net for sleeping (from househ  239    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+V460                   Children under 5 slept under mosquito bed net l  240    1    N    I    1    0   No   No
+                               0  No
+                               1  All children
+                               2  Some children
+                               3  No net in household
+                           (m) 9  Missing
+                          (na)    Not applicable
+V461                   Respondent slept under mosquito bed net          241    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+BIDX                   Birth column number                              242    2    N    I    1    0   No   No
+                               1:20  
+BORD                   Birth order number                               244    2    N    I    1    0   No   No
+                               1:20  
+B0                     Child is twin                                    246    1    N    I    1    0   No   No
+                               0  Single birth
+                               1  1st of multiple
+                               2  2nd of multiple
+                               3  3rd of multiple
+                               4  4th of multiple
+                               5  5th of multiple
+B1                     Month of birth                                   247    2    N    I    1    0   No   No
+                               1:12  
+B2                     Year of birth                                    249    4    N    I    1    0   No   No
+                               2008:2014  
+B3                     Date of birth (CMC)                              253    4    N    I    1    0   No   No
+B4                     Sex of child                                     257    1    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+B5                     Child is alive                                   258    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+B6                     NA - Age at death                                259    3    N    I    1    0   No   No
+                               100      Died on day of birth
+                               101      Days: 1
+                               102:198  
+                               199      Days: number missing
+                               201      Months: 1
+                               202:298  
+                               299      Months: number missing
+                               301      Years: 1
+                               302:398  
+                               399      Years: number missing
+                               997      Inconsistent
+                               998      Don't know
+                           (m) 999      Missing
+                          (na)          Not applicable
+B7                     NA - Age at death (months, imputed)              262    3    N    I    1    0   No   No
+                               0:420  
+                          (na)        Not applicable
+B8                     Current age of child                             265    2    N    I    1    0   No   No
+                               0:40  
+                          (na)       Not applicable
+B9                     Child lives with whom                            267    1    N    I    1    0   No   No
+                               0  Respondent
+                               1  Father
+                               2  Other relative
+                               3  Someone else
+                               4  Lives elsewhere
+                           (m) 9  Missing
+                          (na)    Not applicable
+B10                    Completeness of information                      268    1    N    I    1    0   No   No
+                               1  Month and year - information complete
+                               2  Month and age - year imputed
+                               3  Year and age - month imputed
+                               4  Year and age - year ignored
+                               5  Year - age/month imputed
+                               6  Age - year/month imputed
+                               7  Month - age/year imputed
+                               8  None - all imputed
+B11                    Preceding birth interval (months)                269    3    N    I    1    0   No   No
+                          (na)      Not applicable
+B12                    Succeeding birth interval (months)               272    3    N    I    1    0   No   No
+                          (na)      Not applicable
+B13                    NA - Flag for age at death                       275    1    N    I    1    0   No   No
+                               0  No flag
+                               1  > interview
+                               2  < breastfeeding
+                               3  < age supplemented
+                               4  < first breastfed
+                               5  < last vaccination
+                               6  Outside range
+                               7  Imputed, units given
+                               8  Imputed, no units
+                          (na)    Not applicable
+B15                    Live birth between births                        276    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+B16                    Child's line number in household                 277    2    N    I    1    0   No   No
+                               0     Not listed in household
+                               1:75  
+                           (m) 99    Missing
+                          (na)       Not applicable
+MIDX                   Index to Birth History                           279    1    N    I    1    0   No   No
+                               1:6  
+M2A                    Prenatal: doctor                                 280    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2B                    Prenatal: nurse/ midwife                         281    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2C                    Prenatal: patient attendant                      282    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2D                    Prenatal: HAS                                    283    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2E                    NA - Prenatal: CS health professional            284    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2F                    NA - Prenatal: CS health professional            285    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2G                    Prenatal: traditional birth attendant            286    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2H                    NA - Prenatal: CS other person                   287    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2I                    NA - Prenatal: CS other person                   288    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2J                    NA - Prenatal: CS other person                   289    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2K                    Prenatal: other                                  290    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2L                    NA - Prenatal: CS other                          291    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2M                    NA - Prenatal: CS other                          292    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+M2N                    Prenatal: no one                                 293    1    N    I    1    0   No   No
+                               0  No: some care
+                               1  Yes: no care
+                           (m) 9  Missing
+                          (na)    Not applicable
+M14                    Number of antenatal visits during pregnancy      294    2    N    I    1    0   No   No
+                               0     No antenatal visits
+                               1:40  
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+M49A                   During pregnancy took: SP/fansidar for malaria   296    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49B                   During pregnancy took: chloroquine for malaria   297    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49C                   NA - During pregnancy took: CS drug for malaria  298    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49D                   NA - During pregnancy took: CS drug for malaria  299    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49E                   NA - During pregnancy took: CS drug for malaria  300    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49F                   NA - During pregnancy took: CS drug for malaria  301    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49G                   NA - During pregnancy took: CS drug for malaria  302    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49X                   During pregnancy took: other drug for malaria    303    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49Z                   During pregnancy took: don't know                304    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes: don't know which drug taken
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+M49Y                   During pregnancy took: no drug for malaria       305    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, took no drug
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+H22                    Had fever in last two weeks                      306    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+H31                    NA - Had cough in last two weeks                 307    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, last 24 hours
+                               2  Yes, last two weeks
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32A                   Fever/cough: government hospital                 308    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32B                   Fever/cough: Government health center            309    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32C                   Fever/cough: Government health post/ outreach    310    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32D                   Fever/cough: Mobile clinic                       311    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32E                   Fever/cough: Public HSA                          312    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32F                   Fever/cough: Other public                        313    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32G                   Fever/cough: Cham/mission hospital               314    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32H                   Fever/cough: Cham/mission center                 315    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32I                   NA - Fever/cough: CS public sector               316    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32J                   Fever/cough: private hospital/ clinic            317    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32K                   Fever/cough: private pharmacy                    318    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32L                   Fever/cough: private doctor                      319    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32M                   Fever/cough: Private mobile clinic               320    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32N                   Fever/cough: Private HSA                         321    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32O                   Fever/cough: Other private medical               322    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32P                   NA - Fever/cough: CS private medical             323    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32Q                   NA - Fever/cough: CS private medical             324    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32R                   NA - Fever/cough: CS private medical             325    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32S                   Fever/cough: Shop                                326    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32T                   Fever/cough: Traditional practitioner            327    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32U                   Fever/cough: BLM                                 328    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32V                   Fever/cough: Macro                               329    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32W                   Fever/cough: Youth drop in centre                330    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32X                   Fever/cough: other                               331    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32Y                   Fever/cough: no treatment                        332    1    N    I    1    0   No   No
+                               0  No: received treatment
+                               1  Yes: no treatment
+                           (m) 9  Missing
+                          (na)    Not applicable
+H32Z                   Fever/cough: medical treatment                   333    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37A                   SP/Fansidar taken for fever/cough                334    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37B                   Chloroquine taken for fever/cough                335    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37C                   Amodiaquine taken for fever/cough                336    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37D                   Quinine taken for fever/cough                    337    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37E                   AA/ASAQ (combined with amodiaquine and artesuna  338    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37F                   LA (Coatrem)                                     339    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37G                   Artesunate                                       340    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37H                   Other antimalarial taken for fever/cough         341    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37I                   Antibiotic pill/syrup taken for fever/cough      342    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37J                   Antibiotic injection taken for fever/cough       343    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37K                   Aspirin taken for fever/cough                    344    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37L                   Acetaminophen/paracetamol/panadol taken for fev  345    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37M                   Ibuprofen taken for fever/cough                  346    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37N                   NA - CS other taken for fever/cough              347    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37O                   NA - CS other for fever/cough                    348    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37P                   NA - CS other for fever/cough                    349    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37X                   Other taken for fever/cough                      350    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37Y                   Nothing taken for fever/cough                    351    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, nothing taken
+                           (m) 9  Missing
+                          (na)    Not applicable
+H37Z                   Don't know if or what was taken for fever/cough  352    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+H46A                   Place first sought treatment for fever           353    2    N    I    1    0   No   No
+                               10  PUBLIC SECTOR
+                               11  Government hospital
+                               12  Government health center
+                               13  Government health post/ outreach
+                               14  Mobile clinic
+                               15  Public HSA
+                               16  Other public
+                               17  Cham/mission hospital
+                               18  Cham/mission center
+                               20  PRIVATE SECTOR
+                               21  Private hospital, clinic
+                               22  Pharmacy
+                               23  Private doctor
+                               24  Private mobile clinic
+                               25  Private HSA
+                               26  Other private medical
+                               30  OTHER
+                               31  BLM
+                               32  Macro
+                               33  Youth drop in centre
+                               34  Shop
+                               35  Traditional practitioner
+                               96  Other
+                           (m) 99  Missing
+                          (na)     Not applicable
+H46B                   NA - Days after fever sought advice or treatmen  355    2    N    I    1    0   No   No
+                               0     Same day
+                               1:90  
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+H47                    Blood taken from child's finger/heel for testin  357    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+HWIDX                  Index to Birth History                           358    1    N    I    1    0   No   No
+                               1:6  
+HW1                    Child's age in months                            359    2    N    I    1    0   No   No
+                          (na)     Not applicable
+HW16                   Day of birth of child                            361    2    N    I    1    0   No   No
+                               1:31  
+                               97    Inconsistent
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+HW17                   Date measured (day)                              363    2    N    I    1    0   No   No
+                               1:31  
+                          (na)       Not applicable
+HW18                   Date measured (month)                            365    2    N    I    1    0   No   No
+                               1:12  
+                          (na)       Not applicable
+HW19                   Date measured (year)                             367    4    N    I    1    0   No   No
+                               2010:2015  
+                          (na)            Not applicable
+HW51                   Line number of parent/caretaker                  371    2    N    I    1    0   No   No
+                               0     Not in household
+                               1:50  
+                           (m) 99    Missing
+                          (na)       Not applicable
+HW52                   Read consent statement - hemoglobin              373    1    N    I    1    0   No   No
+                               1  Granted
+                               2  Refused
+                           (m) 9  Missing
+                          (na)    Not applicable
+HW53                   Hemoglobin level (g/dl - 1 decimal)              374    3    N    I    1    0   No   No
+                               10:990  
+                               994     Not present
+                               995     Refused
+                               996     Other
+                           (m) 999     Missing
+                          (na)         Not applicable
+HW55                   Result of measurement - hemoglobin               377    1    N    I    1    0   No   No
+                               0  Measured
+                               1  Dead
+                               3  Not present
+                               4  Refused
+                               6  Other
+                               7  No measurement found in household
+                           (m) 9  Missing
+                          (na)    Not applicable
+HW56                   Hemoglobin level adjusted for altitude (g/dl -   378    4    N    I    1    0   No   No
+                           (m) 9999  Missing
+                          (na)       Not applicable
+HW57                   Anemia level                                     382    1    N    I    1    0   No   No
+                               1  Severe
+                               2  Moderate
+                               3  Mild
+                               4  Not anemic
+                           (m) 9  Missing
+                          (na)    Not applicable
+IDXML                  Index to Birth History                           383    1    N    I    1    0   No   No
+                               1:6  
+ML0                    Type of mosquito bed net(s) child slept under l  384    1    N    I    1    0   No   No
+                               0  No net
+                               1  Only treated nets
+                               2  Both treated and untreated nets
+                               3  Only untreated nets
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML1                    Number of times took fansidar during pregnancy   385    2    N    I    1    0   No   No
+                               0:97  
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+ML2                    Source of antimalarial during pregnancy          387    1    N    I    1    0   No   No
+                               1  Antenatal visit
+                               2  Another facility visit
+                               6  Other source
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML11                   NA - Child has fever/cough now                   388    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, fever only
+                               2  Yes, cough only
+                               3  Both fever and cough
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML12                   NA - Child has had convulsions in last 2 weeks   389    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13A                  Fansidar taken for fever/cough                   390    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13B                  Chloroquine taken for fever/cough                391    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13C                  Amodiaquine taken for fever/cough                392    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13D                  Quinine taken for fever/cough                    393    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13E                  AA/ASAQ (combined amodaiquine and artesunate)    394    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13F                  LA (coartem)                                     395    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13G                  Artesunate                                       396    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13H                  Other antimalarial taken for fever/cough         397    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13I                  Antibiotic pill/syrup taken for fever/cough      398    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13J                  Antibiotic injection taken for fever/cough       399    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13K                  Aspirin taken for fever/cough                    400    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13L                  Acetaminophen/paracetamol/panadol taken for fev  401    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13M                  Ibuprofen taken for fever/cough                  402    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13N                  NA - CS other taken for fever/cough              403    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13O                  NA - CS other taken for fever/cough              404    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13P                  NA - CS other taken for fever/cough              405    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13X                  Other taken for fever/cough                      406    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13Y                  Nothing taken for fever/cough                    407    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, nothing taken
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML13Z                  Don't know if or what was taken for fever/cough  408    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes, don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML14A                  NA - Injection given for fever/convulsion***     409    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML14B                  NA - Suppository given for fever/convulsion***   410    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML14Y                  NA - No suppository or injection given for feve  411    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML14Z                  NA - Don't know if suppository or injection giv  412    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML15A                  Timing of start of fansidar                      413    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML15B                  Number of days child took fansidar               414    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML15C                  First source for fansidar                        415    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML16A                  Timing of start of chloroquine                   416    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML16B                  Number of days child took chloroquine            417    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML16C                  First source for chloroquine                     418    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML17A                  NA - Timing of start of amodiaquine              419    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML17B                  NA - Number of days child took amodiaquine       420    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML17C                  NA - First source for amodiaquine                421    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML18A                  Timing of start of quinine                       422    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML18B                  Number of days child took quinine                423    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML18C                  First source for quinine                         424    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19A                  NA - For fever/convulsion: consulted traditiona  425    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19B                  NA - For fever/convulsion: gave tepid sponging*  426    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19C                  NA - For fever/convulsion: gave herbs***         427    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19D                  NA - For fever/convulsion: CS***                 428    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19E                  NA - For fever/convulsion: CS***                 429    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19F                  NA - For fever/convulsion: CS***                 430    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19X                  NA - For fever/convulsion: other***              431    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19Y                  NA - For fever/convulsion: gave/did nothing***   432    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML19Z                  NA - For fever/convulsion: don't know if someth  433    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML20A                  Timing of start of combination with artemisinin  434    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML20B                  Number of days child took combination with arte  435    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML20C                  First source for combination with artemisinin    436    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML21A                  Timing of start of CS antimalarial use           437    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML21B                  Number of days child took CS antimalarial        438    1    N    I    1    0   No   No
+                               0:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML21C                  First source for CS antimalarial                 439    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML22A                  NA - Timing of start of CS antimalarial use      440    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML22B                  NA - Number of days child took CS antimalarial   441    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML22C                  NA - First source for CS antimalarial            442    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML23A                  NA - Timing of start of other anti-malarial use  443    1    N    I    1    0   No   No
+                               0  Same day as fever/cough
+                               1  Next day
+                               2  2 days after
+                               3  3+ days after
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML23B                  NA - Number of days child took other anti-malar  444    1    N    I    1    0   No   No
+                               1:6  
+                               7    7+ days
+                               8    Don't know
+                           (m) 9    Missing
+                          (na)      Not applicable
+ML23C                  NA - First source for other anti-malarial        445    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+ML24C                  NA - First source for antibiotic pill/syrup      446    1    N    I    1    0   No   No
+                               0  Other source
+                               1  At home
+                               2  Goverment health facility/ worker
+                               3  Private health facility/ worker
+                               4  Shop
+                               6  Other
+                               8  Don't know
+                           (m) 9  Missing
+                          (na)    Not applicable
+SDISTR                 District                                         447    3    N    I    1    0   No   No
+                               101  Chitipa
+                               102  Karonga
+                               103  Nkhatabay
+                               104  Rumphi
+                               105  Mzimba
+                               107  Mzuzu City
+                               201  Kasungu
+                               202  Nkhota kota
+                               203  Ntchisi
+                               204  Dowa
+                               205  Salima
+                               206  Lilongwe
+                               207  Mchinji
+                               208  Dedza
+                               209  Ntcheu
+                               210  Lilongwe city
+                               301  Mangochi
+                               302  Manchinga
+                               303  Zomba
+                               304  Chiradzulu
+                               305  Blantyre
+                               307  Thyolo
+                               308  Mulanje
+                               309  Phalombe
+                               310  Chikwawa
+                               311  Nsanje
+                               312  Balaka
+                               314  Zomba city
+                               315  Blantyre city
+SILANG                 Language of interivew                            450    1    N    I    1    0   No   No
+                               1  Chichewa
+                               2  Tumbuka
+                               3  Yao
+                               4  English
+                               6  Other
+SRLANG                 Native language of respondent                    451    1    N    I    1    0   No   No
+                               1  Chichewa
+                               2  Tumbuka
+                               3  Yao
+                               4  English
+                               6  Other
+STRANS                 Translator used                                  452    1    N    I    1    0   No   No
+                               1  Not at all
+                               2  Sometime
+                               3  All the time
+S210                   Total children born in last six years            453    2    N    I    1    0   No   No
+                               0:10  
+                          (na)       Not applicable
+S501                   Heard of malaria                                 455    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502A                  Knows main malaria symptoms: fever               456    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502B                  Knows main malaria symptoms: chills              457    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502C                  Knows main malaria symptoms: headache            458    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502D                  Knows main malaria symptoms: Nausea/vomiting     459    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502E                  Knows main malaria symptoms: Diarrhea            460    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502F                  Knows main malaria symptoms: Dizziness           461    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502G                  Knows main malaria symptoms: Loss of appetite    462    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502H                  Knows main malaria symptoms: Body ache or joint  463    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502I                  Knows main malaria symptoms: Pale eyes           464    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502J                  Knows main malaria symptoms: Salty-tasting palm  465    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502K                  Knows main malaria symptoms: Feeling weak        466    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502L                  Knows main malaria symptoms: Refuse to eat or d  467    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502X                  Knows main malaria symptoms: other               468    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S502Z                  Knows main malaria symptoms: does not know any   469    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503A                  Cause of malaria: Mosquitoe bites                470    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503B                  Cause of malaria: Eating immature sugarcane      471    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503C                  Cause of malaria: Eating cold sima               472    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503D                  Cause of malaria: Eating dirty food              473    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503E                  Cause of malaria: Drinking dirty water           474    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503F                  Cause of malaria: Geating soaked in rain         475    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503G                  Cause of malaria: Cold or changing weather       476    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503H                  Cause of malaria: Witchcraft                     477    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503X                  Cause of malaria: other                          478    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S503Z                  Cause of malaria: does not know any              479    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504A                  Ways to protect self from malaria: Sleep under   480    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504B                  Ways to protect self from malaria: Sleep under   481    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504C                  Ways to protect self from malaria: Use mosquito  482    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504D                  Ways to protect self from malaria: Avoid mosqui  483    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504E                  Ways to protect self from malaria: Take prevent  484    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504F                  Ways to protect self from malaria: Spray house   485    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504G                  Ways to protect self from malaria: Use mosquito  486    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504H                  Ways to protect self from malaria: Cut grass ar  487    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504I                  Ways to protect self from malaria: Fill in pudd  488    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504J                  Ways to protect self from malaria: Keep house a  489    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504K                  Ways to protect self from malaria: Burn leaves   490    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504L                  Ways to protect self from malaria: Avoid drinki  491    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504M                  Ways to protect self from malaria: Avoid eating  492    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504N                  Ways to protect self from malaria: Put screens   493    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504O                  Ways to protect self from malaria: Avoid gettin  494    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504X                  Ways to protect self from malaria: other         495    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S504Z                  Ways to protect self from malaria: does not kno  496    1    N    I    1    0   No   No
+                               0  No: knows something
+                               1  Yes: does not know any
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505A                  Danger signs of malaria: Seizure/convulsions     497    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505B                  Danger signs of malaria: Fainting                498    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505C                  Danger signs of malaria: Any fever               499    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505D                  Danger signs of malaria: High fever              500    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505E                  Danger signs of malaria: Stiff neck              501    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505F                  Danger signs of malaria: Feeling weak            502    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505G                  Danger signs of malaria: Not active              503    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505H                  Danger signs of malaria: Chills/shivering        504    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505I                  Danger signs of malaria: Unable to eat           505    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505J                  Danger signs of malaria: Vomiting                506    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505K                  Danger signs of malaria: Crying all the time     507    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505L                  Danger signs of malaria: Restless                508    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505M                  Danger signs of malaria: Diarrhea                509    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505X                  Danger signs of malaria: Other                   510    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S505Z                  Danger signs of malaria: Don't know              511    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506A                  People most affected by malaria: children        512    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506B                  People most affected by malaria: adults          513    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506C                  People most affected by malaria: pregnant women  514    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506D                  People most affected by malaria: elderly         515    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506E                  People most affected by malaria: everyone        516    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506X                  People most affected by malaria: other           517    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S506Z                  People most affected by malaria: does not know   518    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S507                   Seen or heard messages about malaria in past si  519    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508A                  Where seen or heard malaria messages: Govt. cli  520    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508B                  Where seen or heard malaria messages: Community  521    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508C                  Where seen or heard malaria messages: Friends/f  522    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508D                  Where seen or heard malaria messages: Workplace  523    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508E                  Where seen or heard malaria messages: Drama gro  524    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508F                  Where seen or heard malaria messages: Peer educ  525    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508G                  Where seen or heard malaria messages: Poster/bi  526    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508H                  Where seen or heard malaria messages: Televisio  527    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508I                  Where seen or heard malaria messages: Radio      528    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508J                  Where seen or heard malaria messages: Newspaper  529    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508X                  Where seen or heard malaria messages: Other      530    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S508Z                  Where seen or heard malaria messages: Don't kno  531    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S509                   Number of months since last time heard or saw t  532    1    N    I    1    0   No   No
+                               0:6  Months ago
+                          (na)      
+S510A                  Type of malaria messages heard or saw: Malaria   533    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510B                  Type of malaria messages heard or saw: Malaria   534    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510C                  Type of malaria messages heard or saw: Mosquito  535    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510D                  Type of malaria messages heard or saw: Sleeping  536    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510F                  Type of malaria messages heard or saw: Who shou  537    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510G                  Type of malaria messages heard or saw: Seek tre  538    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510J                  Type of malaria messages heard or saw: Seek tre  539    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510K                  Type of malaria messages heard or saw: Importan  540    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510L                  Type of malaria messages heard or saw: Not plas  541    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510M                  Type of malaria messages heard or saw: Environm  542    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510X                  Type of malaria messages heard or saw: Other     543    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S510Z                  Type of malaria messages heard or saw: Don't kn  544    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S511                   Provided with information on malaria at  home    545    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                          (na)    NA
+S512A                  Person who provided information on malaria at h  546    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S512B                  Person who provided information on malaria at h  547    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S512C                  Person who provided information on malaria at h  548    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S512D                  Person who provided information on malaria at h  549    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S512E                  Person who provided information on malaria at h  550    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S512X                  Person who provided information on malaria at h  551    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S512Z                  Person who provided information on malaria at h  552    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S513                   Time since someone visited to provide infromati  553    2    N    I    1    0   No   No
+                               0:95  
+                          (na)       NA
+S514A                  Type of messages provided at home: Malaria is d  555    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514B                  Type of messages provided at home: Malaria can   556    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514C                  Type of messages provided at home: Mosquito spr  557    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514D                  Type of messages provided at home: Sleeping und  558    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514F                  Type of messages provided at home: Who should s  559    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514G                  Type of messages provided at home: Seek treatme  560    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514J                  Type of messages provided at home: Seek treatme  561    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514K                  Type of messages provided at home: Importance o  562    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514L                  Type of messages provided at home: Not plasteri  563    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514M                  Type of messages provided at home: Environmenta  564    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514X                  Type of messages provided at home: Other         565    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S514Z                  Type of messages provided at home: Don't know    566    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S516                   Community health worker ever helped hang the mo  567    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                          (na)    NA
+S517                   Any mosquito net in household used for any reas  568    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                          (na)    NA
+S518A                  Purpose of net usage other than sleeping: Fishi  569    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S518B                  Purpose of net usage other than sleeping: Cover  570    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S518C                  Purpose of net usage other than sleeping: Windo  571    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S518D                  Purpose of net usage other than sleeping: Cloth  572    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S518X                  Purpose of net usage other than sleeping: Other  573    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+S518Z                  Purpose of net usage other than sleeping: Don't  574    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                           (m) 9  Missing
+                          (na)    Not applicable
+IDX95                  Index to Birth History                           575    1    N    I    1    0   No   No
+                               1:6  
+S307                   Number of times took fansidar /SP during pregna  576    2    N    I    1    0   No   No
+                               0:97  
+                               98    Don't know
+                           (m) 99    Missing
+                          (na)       Not applicable
+S309A                  Took SP/Fansidar during: Antenatal visit         578    1    N    I    1    0   No  Yes
+                               0  No
+                               1  Yes
+                               8  Don't know
+S309B                  Took SP/Fansidar during: Another facility visit  579    1    N    I    1    0   No  Yes
+                               0  No
+                               1  Yes
+                               8  Don't know
+S309C                  Took SP/Fansidar during: Other source            580    1    N    I    1    0   No  Yes
+                               0  No
+                               1  Yes
+                               8  Don't know
+S310A                  Times took SP/Fansidar or Novidar SP under dire  581    2    N    I    1    0   No  Yes
+                               1:20  
+                               98    Don't know /remember
+S310B                  Took Cotrimoxazole Preventive Therapy (CPT) dur  583    1    N    I    1    0   No  Yes
+                               0  No
+                               1  Yes
+                               8  Don't know
+S310C                  How long took Cotrimoxazole during pregnancy -   584    3    N    I    1    0   No  Yes
+                               0:900  
+                               998    Don't know
+                           (m) 999    Missing
+S310                   Took SP/Fansidar under direct observation by th  587    1    N    I    1    0   No   No
+                               1  Direct observation
+                               2  At home
+                               3  Elsewhere
+                          (na)    NA
+S422C                  Purchased LA/Coartem                             588    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                          (na)    NA
+S422D                  Amount paid for LA/Coartem                       589    5    N    I    1    0   No   No
+                               1:99990  
+                               99998    Don't know
+                          (na)          NA
+S404A                  Days ago fever started                           594    2    N    I    1    0   No   No
+                               0:14  
+                          (na)       NA
+S406A                  Number of days after fever began sought treatme  596    1    N    I    1    0   No   No
+                               0  Same day
+                               1  Next day
+                               2  2 days after fever
+                               3  3 days or more after fever
+                               8  Don't know
+                          (na)    Not applicable
+S406B                  Amount spent on treatment                        597    5    N    I    1    0   No   No
+                               1:99990  
+                               99995    Free
+                               99998    Don't know
+                          (na)          NA
+S406C                  Amount spent on drugs                            602    5    N    I    1    0   No   No
+                               1:99990  
+                               99995    Free
+                               99998    Don't know
+                          (na)          NA
+S408A                  Distance from house to facility                  607    1    N    I    1    0   No   No
+                               1  Less than 15 KM
+                               2  15 KM +
+                          (na)    NA
+S408B                  Amount spent on transport to/from facility       608    5    N    I    1    0   No   No
+                               1:99990  
+                               99995    Free
+                               99998    Don't know
+                          (na)          NA
+S408D                  Number of days taken off work in order to care   613    2    N    I    1    0   No   No
+                               0     None
+                               1:14  
+                          (na)       NA
+S409A                  Blood tested for malaria                         615    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                          (na)    NA
+S409B                  Test result told to respondent                   616    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                          (na)    NA
+S409C                  Child still sick with fever                      617    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                               8  Don't know
+                          (na)    NA
+S429                   Child was admitted to hospital in the last 12 m  618    1    N    I    1    0   No   No
+                               0  No
+                               1  Yes
+                          (na)    NA
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,13 @@
+infix dictionary using "C:\COUNTRIES\MW7A-OTHER BIOMARKER\HIV\MWAR7AFL.DAT" {
+1 lines
+    long     hivclust    1:   1-8   
+    int      hivnumb     1:   9-12  
+    int      hivline     1:  13-15  
+    str      hiv01       1:  16-21  
+    long     hiv02       1:  22-27  
+    byte     hiv03       1:  28-28  
+    long     hiv05       1:  29-36  
+    byte     hiv06       1:  37-37  
+    byte     hiv07       1:  38-38  
+    byte     hiv08       1:  39-39  
+}
