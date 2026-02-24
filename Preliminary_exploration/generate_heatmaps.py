@@ -1,12 +1,13 @@
 """
 Generate Malaria Prevalence Heatmaps for Malawi
-Creates maps showing malaria prevalence by survey cluster for each year
+Creates choropleth maps showing malaria prevalence by district for each year
 """
 
 import pandas as pd
 import geopandas as gpd
 import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
+import matplotlib.patheffects as path_effects
 from pathlib import Path
 import numpy as np
 import warnings
@@ -15,7 +16,12 @@ warnings.filterwarnings('ignore')
 # Directories
 DATA_DIR = Path(r"c:\Users\zacha\Documents\malaria-risk\Data")
 OUTPUT_DIR = Path(r"c:\Users\zacha\Documents\malaria-risk\Preliminary_exploration\heatmaps")
+BOUNDARY_DIR = Path(r"c:\Users\zacha\Documents\malaria-risk\Preliminary_exploration\malawi_map")
 OUTPUT_DIR.mkdir(exist_ok=True)
+
+# Load district boundaries (GADM Level 1 = 28 districts)
+DISTRICTS_SHP = BOUNDARY_DIR / "gadm41_MWI_1.shp"
+COUNTRY_SHP = BOUNDARY_DIR / "gadm41_MWI_0.shp"
 
 # Survey configurations
 SURVEYS = {
@@ -320,26 +326,298 @@ def create_comparison_map():
     return output_file
 
 
+def load_district_boundaries():
+    """Load Malawi district boundaries from GADM shapefile"""
+    districts = gpd.read_file(DISTRICTS_SHP)
+    country = gpd.read_file(COUNTRY_SHP)
+    return districts, country
+
+
+def create_choropleth_map(survey_name, survey_config, districts, country):
+    """Create a choropleth map showing malaria prevalence by district"""
+    print(f"\nProcessing choropleth for {survey_name}...")
+    
+    try:
+        gdf, df = load_survey_data(survey_config)
+    except FileNotFoundError as e:
+        print(f"  Skipping: {e}")
+        return None
+    
+    # Find merge keys
+    geo_cluster_col = None
+    for col in ['DHSCLUST', 'DHSID', 'CLUSTER']:
+        if col in gdf.columns:
+            geo_cluster_col = col
+            break
+    
+    csv_cluster_col = None
+    for col in ['DHSCLUST', 'DHSID', 'CLUSTER']:
+        if col in df.columns:
+            csv_cluster_col = col
+            break
+    
+    # Get prevalence column
+    prev_col = survey_config['prevalence_col']
+    if prev_col not in df.columns:
+        prev_cols = [c for c in df.columns if 'Prevalence' in c]
+        prev_col = prev_cols[-1] if prev_cols else None
+    
+    if not prev_col:
+        print(f"  No prevalence column found!")
+        return None
+    
+    # Merge cluster data with prevalence
+    merged = gdf.merge(df[[csv_cluster_col, prev_col]], 
+                       left_on=geo_cluster_col, 
+                       right_on=csv_cluster_col, 
+                       how='left')
+    
+    # Handle missing data
+    merged[prev_col] = merged[prev_col].replace(-9999, np.nan)
+    
+    # Filter valid coordinates
+    if 'LATNUM' in merged.columns:
+        merged = merged[(merged['LATNUM'] != 0) & (merged['LONGNUM'] != 0)]
+    
+    # Ensure CRS match
+    merged = merged.set_crs(districts.crs, allow_override=True)
+    
+    # Spatial join: assign each cluster to a district
+    clusters_with_district = gpd.sjoin(merged, districts[['NAME_1', 'geometry']], 
+                                        how='left', predicate='within')
+    
+    # Aggregate prevalence by district (mean)
+    district_prevalence = clusters_with_district.groupby('NAME_1')[prev_col].mean().reset_index()
+    district_prevalence.columns = ['NAME_1', 'prevalence']
+    
+    # Merge back to district boundaries
+    districts_data = districts.merge(district_prevalence, on='NAME_1', how='left')
+    
+    print(f"  Districts with data: {districts_data['prevalence'].notna().sum()}/{len(districts_data)}")
+    print(f"  Prevalence range: {districts_data['prevalence'].min():.1%} - {districts_data['prevalence'].max():.1%}")
+    
+    # Create figure
+    fig, ax = plt.subplots(1, 1, figsize=(10, 14))
+    
+    # Color settings
+    cmap = plt.cm.RdYlGn_r  # Red = high, Green = low
+    vmin, vmax = 0, 0.6
+    
+    # Plot country outline first (for Lake Malawi effect)
+    country.plot(ax=ax, color='lightblue', edgecolor='none')
+    
+    # Plot districts with prevalence data
+    districts_data.plot(
+        column='prevalence',
+        ax=ax,
+        cmap=cmap,
+        vmin=vmin,
+        vmax=vmax,
+        edgecolor='black',
+        linewidth=0.5,
+        legend=True,
+        legend_kwds={
+            'label': 'Malaria Prevalence',
+            'orientation': 'horizontal',
+            'shrink': 0.6,
+            'pad': 0.02,
+            'format': '%.0%%'
+        },
+        missing_kwds={'color': 'lightgray', 'label': 'No data'}
+    )
+    
+    # Add district labels
+    for idx, row in districts_data.iterrows():
+        centroid = row.geometry.centroid
+        ax.annotate(
+            row['NAME_1'],
+            xy=(centroid.x, centroid.y),
+            ha='center',
+            va='center',
+            fontsize=6,
+            fontweight='bold',
+            color='black',
+            path_effects=[
+                path_effects.withStroke(linewidth=2, foreground='white')
+            ]
+        )
+    
+    # Title and labels
+    mean_prev = districts_data['prevalence'].mean()
+    ax.set_title(f"Malaria Prevalence by District\n{survey_name} (Mean: {mean_prev:.1%})", 
+                 fontsize=14, fontweight='bold')
+    ax.set_xlabel('Longitude', fontsize=10)
+    ax.set_ylabel('Latitude', fontsize=10)
+    ax.set_aspect('equal')
+    
+    # Remove axis for cleaner look
+    ax.set_axis_off()
+    
+    plt.tight_layout()
+    
+    # Save
+    output_file = OUTPUT_DIR / f"malaria_choropleth_{survey_name.replace('-', '_').replace(' ', '_')}.png"
+    plt.savefig(output_file, dpi=150, bbox_inches='tight', facecolor='white')
+    plt.close()
+    
+    print(f"  Saved: {output_file}")
+    return output_file
+
+
+def create_choropleth_comparison(districts, country):
+    """Create comparison of all years as choropleth maps"""
+    print("\nCreating choropleth comparison map...")
+    
+    fig, axes = plt.subplots(2, 3, figsize=(16, 18))
+    axes = axes.flatten()
+    
+    cmap = plt.cm.RdYlGn_r
+    vmin, vmax = 0, 0.6
+    
+    for idx, (survey_name, survey_config) in enumerate(SURVEYS.items()):
+        if idx >= 5:
+            break
+        
+        ax = axes[idx]
+        
+        try:
+            gdf, df = load_survey_data(survey_config)
+            
+            # Find merge keys
+            geo_cluster_col = None
+            for col in ['DHSCLUST', 'DHSID', 'CLUSTER']:
+                if col in gdf.columns:
+                    geo_cluster_col = col
+                    break
+            
+            csv_cluster_col = None
+            for col in ['DHSCLUST', 'DHSID', 'CLUSTER']:
+                if col in df.columns:
+                    csv_cluster_col = col
+                    break
+            
+            prev_col = survey_config['prevalence_col']
+            if prev_col not in df.columns:
+                prev_cols = [c for c in df.columns if 'Prevalence' in c]
+                prev_col = prev_cols[-1] if prev_cols else None
+            
+            if not prev_col:
+                ax.text(0.5, 0.5, 'No data', ha='center', va='center', transform=ax.transAxes)
+                ax.set_title(survey_name)
+                continue
+            
+            # Merge and process
+            merged = gdf.merge(df[[csv_cluster_col, prev_col]], 
+                               left_on=geo_cluster_col, 
+                               right_on=csv_cluster_col, 
+                               how='left')
+            merged[prev_col] = merged[prev_col].replace(-9999, np.nan)
+            
+            if 'LATNUM' in merged.columns:
+                merged = merged[(merged['LATNUM'] != 0) & (merged['LONGNUM'] != 0)]
+            
+            merged = merged.set_crs(districts.crs, allow_override=True)
+            
+            # Spatial join and aggregate
+            clusters_with_district = gpd.sjoin(merged, districts[['NAME_1', 'geometry']], 
+                                                how='left', predicate='within')
+            district_prevalence = clusters_with_district.groupby('NAME_1')[prev_col].mean().reset_index()
+            district_prevalence.columns = ['NAME_1', 'prevalence']
+            districts_data = districts.merge(district_prevalence, on='NAME_1', how='left')
+            
+            # Plot
+            country.plot(ax=ax, color='lightblue', edgecolor='none')
+            districts_data.plot(
+                column='prevalence',
+                ax=ax,
+                cmap=cmap,
+                vmin=vmin,
+                vmax=vmax,
+                edgecolor='black',
+                linewidth=0.3,
+                missing_kwds={'color': 'lightgray'}
+            )
+            
+            mean_prev = districts_data['prevalence'].mean()
+            ax.set_title(f"{survey_name}\nMean: {mean_prev:.1%}", fontsize=11, fontweight='bold')
+            ax.set_axis_off()
+            ax.set_aspect('equal')
+            
+        except Exception as e:
+            ax.text(0.5, 0.5, f'Error: {str(e)[:30]}', ha='center', va='center', 
+                    transform=ax.transAxes, fontsize=10)
+            ax.set_title(survey_name)
+    
+    # Hide the 6th subplot
+    axes[5].axis('off')
+    
+    # Add colorbar
+    sm = plt.cm.ScalarMappable(cmap=cmap, norm=mcolors.Normalize(vmin=vmin, vmax=vmax))
+    sm.set_array([])
+    cbar = fig.colorbar(sm, ax=axes, orientation='horizontal', fraction=0.04, pad=0.06, shrink=0.6)
+    cbar.set_label('Malaria Prevalence (PfPR)', fontsize=12)
+    cbar.ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x, p: f'{x:.0%}'))
+    
+    fig.suptitle('Malaria Prevalence by District Across Malawi Over Time', 
+                 fontsize=16, fontweight='bold', y=0.98)
+    
+    plt.tight_layout(rect=[0, 0.05, 1, 0.95])
+    
+    output_file = OUTPUT_DIR / "malaria_choropleth_comparison.png"
+    plt.savefig(output_file, dpi=150, bbox_inches='tight', facecolor='white')
+    plt.close()
+    
+    print(f"  Saved: {output_file}")
+    return output_file
+
+
 def main():
     print("=" * 60)
-    print("  Generating Malaria Prevalence Heatmaps for Malawi")
+    print("  Generating Malaria Prevalence Maps for Malawi")
     print("=" * 60)
     
-    # Create individual maps
+    # Load district boundaries
+    print("\nLoading district boundaries...")
+    districts, country = load_district_boundaries()
+    print(f"  Loaded {len(districts)} districts")
+    
+    # Create choropleth maps (district-level)
+    print("\n" + "-" * 40)
+    print("  Creating CHOROPLETH maps (by district)")
+    print("-" * 40)
+    
+    for survey_name, survey_config in SURVEYS.items():
+        try:
+            create_choropleth_map(survey_name, survey_config, districts, country)
+        except Exception as e:
+            print(f"  Error with {survey_name}: {e}")
+            import traceback
+            traceback.print_exc()
+    
+    # Create choropleth comparison
+    try:
+        create_choropleth_comparison(districts, country)
+    except Exception as e:
+        print(f"  Error creating choropleth comparison: {e}")
+    
+    # Also create point maps for reference
+    print("\n" + "-" * 40)
+    print("  Creating POINT maps (by cluster)")
+    print("-" * 40)
+    
     for survey_name, survey_config in SURVEYS.items():
         try:
             create_heatmap(survey_name, survey_config)
         except Exception as e:
             print(f"  Error with {survey_name}: {e}")
     
-    # Create comparison map
     try:
         create_comparison_map()
     except Exception as e:
-        print(f"  Error creating comparison map: {e}")
+        print(f"  Error creating point comparison: {e}")
     
     print("\n" + "=" * 60)
-    print(f"  Heatmaps saved to: {OUTPUT_DIR}")
+    print(f"  All maps saved to: {OUTPUT_DIR}")
     print("=" * 60)
 
 
