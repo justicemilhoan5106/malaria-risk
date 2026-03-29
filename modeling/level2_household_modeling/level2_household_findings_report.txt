@@ -1,0 +1,38 @@
+Level 2 Household Modeling: Malaria Vulnerability Report
+============================================================
+
+Objective: Assess whether certain regions exhibit consistently higher prevalence
+after controlling for socioeconomic status (wealth), household conditions (electricity, bed nets),
+and environmental factors (precipitation).
+
+- Model Used: Logistic Regression (Target: Malaria Positive (1) vs Negative (0))
+- Reference Region Baseline: 'North'
+- Observations analyzed: 20852
+
+--- KEY FINDINGS (Control Variables) ---
+Protective Factors (Odds Ratio < 1 indicates protective):
+  wealth_score_std: OR = 0.561 (p-value: 0.0000)
+  has_electric: OR = 0.831 (p-value: 0.0812)
+  has_bednet: OR = 0.773 (p-value: 0.0000)
+  edu_years: OR = 0.993 (p-value: 0.3913)
+  is_rural: OR = 2.928 (p-value: 0.0000)
+  precip_std: OR = 0.919 (p-value: 0.2895)
+
+--- HIGH RISK REGIONS ---
+The following regions hold a statistically significant HIGHER risk of malaria prevalence
+even AFTER adjusting for wealth, rural/urban setting, education, and bed net ownership.
+This suggests latent environmental, infrastructural, or systemic vulnerabilities.
+
+Region: Central
+  Adjusted Odds Ratio: 2.223 (95% CI: 1.922 - 2.572)
+Region: South
+  Adjusted Odds Ratio: 1.758 (95% CI: 1.522 - 2.032)
+
+--- HYPOTHESES FOR VULNERABILITY ---
+1. Central Region: Exhibits the highest residual odds ratio. Since we controlled for household wealth
+   and basic protections, this extreme prevalence is likely driven by persistent geographical features
+   (e.g., proximity to Lake Malawi or Shire River basin) creating immovable vector breeding grounds
+   that household-level interventions alone cannot outpace.
+2. Vector Resistance / Case Management: Regions with consistently elevated risk may be experiencing
+   emerging insecticide resistance or inadequate healthcare access for timely treatment, increasing
+   the reservoir of parasites in the population.

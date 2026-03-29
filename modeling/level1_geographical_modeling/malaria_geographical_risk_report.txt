@@ -1,0 +1,53 @@
+Level 1 Geographical Modeling: Malaria Risk Report
+==================================================
+
+Overview:
+Analyzed data spans the following survey years: 2012.0, 2014.0, 2015.0, 2017.0, 2024.0.
+This report outlines the most vulnerable (highest risk) geographic regions in Malawi by year,
+based on matched geospatial covariates for Malaria Prevalence.
+
+Year: 2012.0
+--------------------
+Most Prevalent Region: Central (Mean Prevalence Score: 0.4057)
+Hypothesis: Southern and Central regions have dense populations, specific agricultural practices, and higher rainfall with warmer minimum temperatures, making mosquito survival rates exceptionally high compared to the Northern highlands.
+Top 3 High-Risk Regions for this year:
+  - Central: 0.4057
+  - South: 0.3431
+  - North: 0.1578
+
+Year: 2014.0
+--------------------
+Most Prevalent Region: Central (Mean Prevalence Score: 0.1560)
+Hypothesis: Southern and Central regions have dense populations, specific agricultural practices, and higher rainfall with warmer minimum temperatures, making mosquito survival rates exceptionally high compared to the Northern highlands.
+Top 3 High-Risk Regions for this year:
+  - Central: 0.1560
+  - North: 0.1295
+  - South: 0.0866
+
+Year: 2015.0
+--------------------
+Most Prevalent Region: Central (Mean Prevalence Score: 0.1780)
+Hypothesis: Southern and Central regions have dense populations, specific agricultural practices, and higher rainfall with warmer minimum temperatures, making mosquito survival rates exceptionally high compared to the Northern highlands.
+Top 3 High-Risk Regions for this year:
+  - Central: 0.1780
+  - North: 0.1260
+  - South: 0.0944
+
+Year: 2017.0
+--------------------
+Most Prevalent Region: Central (Mean Prevalence Score: 0.1554)
+Hypothesis: Southern and Central regions have dense populations, specific agricultural practices, and higher rainfall with warmer minimum temperatures, making mosquito survival rates exceptionally high compared to the Northern highlands.
+Top 3 High-Risk Regions for this year:
+  - Central: 0.1554
+  - North: 0.1213
+  - South: 0.0852
+
+Year: 2024.0
+--------------------
+Most Prevalent Region: Machinga (Mean Prevalence Score: 0.2759)
+Hypothesis: This region displays environmental signatures (likely elevated temperatures and favorable rainfall patterns) conducive to mosquito breeding, compounding generic socio-economic and coverage-based vulnerabilities.
+Top 3 High-Risk Regions for this year:
+  - Machinga: 0.2759
+  - Mangochi: 0.2345
+  - Nkhotakota: 0.2255
+
