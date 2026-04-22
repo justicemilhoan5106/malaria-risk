@@ -1,0 +1,8 @@
+Between-cluster log-odds variance (tau^2, residual): 0.0001
+Between-cluster log-odds SD       (tau,  residual): 0.0100
+Residual ICC (logit-link)                 : 0.0000
+NULL model tau^2                          : 0.2227
+NULL model tau                            : 0.4719
+NULL model ICC                            : 0.0634
+% cluster variance explained             : 100.0%
+Number of clusters                        : 1,110

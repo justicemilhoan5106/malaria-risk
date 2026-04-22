@@ -1,0 +1,6 @@
+Cross-validated ROC-AUC (cluster-grouped 5-fold): 0.755
+Cross-validated PR-AUC                          : 0.430
+In-sample ROC-AUC                               : 0.842
+In-sample PR-AUC                                : 0.619
+Modeling rows                                   : 10,860
+Positives                                       : 2,335
